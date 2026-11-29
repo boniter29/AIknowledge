@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每周复盘 11/23 - 11/29</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0d1117;color:#c9d1d9;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;padding:24px 16px 64px}
+.wrap{max-width:720px;margin:0 auto}
+.hero{padding:8px 0 22px;border-bottom:1px solid #21262d}
+.kicker{font-size:12px;letter-spacing:.22em;color:#6e7681;text-transform:uppercase}
+h1{font-size:26px;line-height:1.4;margin:12px 0 10px;color:#f0f6fc;font-weight:700}
+.range{font-size:14px;color:#8b949e}
+.thesis{margin:20px 0 4px;padding:16px 18px;border-left:3px solid #58a6ff;background:#11161d;border-radius:0 10px 10px 0;font-size:15px;color:#e6edf3}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 8px}
+.chip{background:#151b23;border:1px solid #232c36;border-radius:8px;padding:7px 10px;font-size:11.5px;display:flex;flex-direction:column;gap:2px;min-width:88px}
+.cd{color:#6e7681;font-variant-numeric:tabular-nums}
+.ct{color:#8b949e}
+.tabs{display:flex;gap:6px;margin:26px 0 0;border-bottom:1px solid #21262d;position:sticky;top:0;background:#0d1117;padding-top:6px;z-index:5}
+.tab{flex:1;padding:11px 6px;text-align:center;font-size:13.5px;color:#8b949e;background:none;border:none;border-bottom:2px solid transparent;cursor:pointer;font-family:inherit}
+.tab.on{color:#f0f6fc;font-weight:600}
+.tab[data-t="biz"].on{border-color:#58a6ff}
+.tab[data-t="diary"].on{border-color:#f78166}
+.tab[data-t="silence"].on{border-color:#d2a8ff}
+.panel{display:none;padding:24px 0 0}
+.panel.on{display:block}
+.panel h2{font-size:13px;letter-spacing:.12em;color:#6e7681;font-weight:600;margin:0 0 18px}
+p{font-size:16px;margin:0 0 18px;color:#c9d1d9}
+strong{color:#f0f6fc;font-weight:600}
+ul{list-style:none;margin:0 0 18px}
+li{font-size:15px;padding:12px 14px;margin-bottom:10px;background:#11161d;border-radius:10px;border-left:2px solid #30363d;color:#b8c0c8}
+.biz-accent li{border-left-color:#58a6ff}
+.diary-accent li{border-left-color:#f78166}
+.silence-accent li{border-left-color:#d2a8ff}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid #21262d;font-size:12px;color:#6e7681;line-height:1.9}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero">
+<div class="kicker">Weekly Review / Pro</div>
+<h1>价值记不进账的那一周</h1>
+<div class="range">2026.11.23 &mdash; 11.29 &middot; 七天，十四份日复盘</div>
+<div class="thesis">如果本周只记一件事：不必再把价值讲得更漂亮。选一条线压过七成门槛，把基线、口径、验收对象在立项时就写进方案，然后把模型兜底上线当成这件事的第一步。</div>
+<div class="chips"><div class="chip"><span class="cd">11/23 一</span><span class="ct">六个会一个病根</span></div><div class="chip"><span class="cd">11/24 二</span><span class="ct">能不能代替人</span></div><div class="chip"><span class="cd">11/25 三</span><span class="ct">压成能考核的块</span></div><div class="chip"><span class="cd">11/26 四</span><span class="ct">业务跑到产线</span></div><div class="chip"><span class="cd">11/27 五</span><span class="ct">价值论证不清晰</span></div><div class="chip"><span class="cd">11/28 六</span><span class="ct">断崖式门槛</span></div><div class="chip"><span class="cd">11/29 日</span><span class="ct">配额被限流</span></div></div>
+</div>
+<div class="tabs">
+<button class="tab on" data-t="biz">商业版</button>
+<button class="tab" data-t="diary">日记版</button>
+<button class="tab" data-t="silence">沉默板</button>
+</div>
+<div class="panel on biz-accent" id="p-biz"><h2>本周交叉线索</h2><p>本周定调：问题从「说不清价值」一路降级到「价值记不进账」，周末落成一道断崖。</p>
+<p>线索一，价值论证的四次降级。周一六个会共用同一个病根：制度按模板章条写、汇报按功能模块讲、培训材料一上来就自述产品能力，起点全是「我们做了什么」，终点都不是「对方遇到什么问题」。改说法花掉两个小时会议加几十条消息，这笔成本不立项、不排期、不进任何人的周报。周二口径换成「能不能代替人」，白皮书同一天压上来，群里那句「不要写得太 AI」点破了要害：生产成本趋零之后，稀缺的只剩愿意署名的判断。周三把大东西压成能考核的小块，价值观变行为条目、战略变五个业务域，代价是他在要求别人「别乱编」的同一个下午，发现一百五十九个场景被压成了十五个。周五复盘把这个病正式命名为「价值论证不清晰」，同一天腾讯把同一道题换算成「自动化任务等于 7×24 小时」——我们讲模型选择，他们讲替你上班。周六收口：省下来的时间会被组织自动回填，替代五成看不到，做到七成依然看不到，断崖式门槛。四天之内，同一个问题从讲不清，降级到算不清，再降级到记不上账。</p>
+<p>线索二，位置的迁移。周一还在改说法，周四上午那场九十六分钟的会已经证明业务跑到了前面——全司七八成视频出自他们部门，去年就把 AI 接进了生产流程，分成主视频、种草视频和 TVC。中午那五条要求的第五条是唯一交作业的：demo 要抽象成几套生产模板和流程，并且理解模板为什么这么设计。同一天下午面到一个什么都不缺、也不需要这个坑的人，招聘的难点于是换了位置——不是筛人，是岗位在市场上没有坐标。傍晚一场两分二十三秒的短会，是他这一周第一次把带人当成一件要花时间的事：睡眠空间组不能交给一个毕业一两年的人独自扛。</p>
+<p>线索三，稳定性从技术项升格为前置条件。周日一场会都没有，AI 这笔账却露了两面。本月算力累计十四万七千四百七十三元，被官方一句限流卡住，群里原话是「下周上个模型兜底策略才行，太被动了」。同一天订单群里五次提问换来五次「暂时无法处理」，全部转人工，AI 成功率零，工单完成率百分之百。成本曲线按天走，价值曲线按门槛跳，两条线的时间尺度根本不同，中间那一段永远难看。所以兜底不是技术优化，它是价值论证的前置条件：没有它，所有投入产出的话都建在「供应商今天不抽风」这一个假设上。</p>
+<p>如果本周只记一件事：不必再把价值讲得更漂亮。选一条线压过七成门槛，把基线、口径、验收对象在立项时就写进方案，然后把模型兜底上线当成这件事的第一步。三件都不做，下个月同一个复盘会再开一次，说法还是这些。</p></div>
+<div class="panel diary-accent" id="p-diary"><h2>一个人的一周</h2><p>周一他一天开了六个会，最要紧的那句话是别人转述来的：这个制度到底想干嘛，解决什么问题。他在私聊里回，我写的可能还没 AI 好，后来又补一句，手写真的会比 opus 4.6 好吗。这话是真心。这一周他都在把说过的事重新说一遍，说给 CEO，说给业务方，说给刚加入的人。这件事不出活，也写不进周报。</p>
+<p>周三是一整天的培训。那句「培训中，有事留言，急事电联」替他发了八次消息。下午把「主动」划成能数清的条目，一边听一边走神：上午那张怎么解释都行的卡片，和下午这张必须填满的表，是同一天里的两个东西。晚上还有七十七分钟的面试，候选人讲到一半自己停下来，说一急就越说越急。散会后他去找 YIYI 的车，一个说在正门，一个说在里边的正门，来回对了三遍，靠「瑞幸对面」才接上头。整整一天都在练把话说清楚，最后能说清的只有瑞幸对面。</p>
+<p>周四傍晚那场会只有两分二十三秒。他说话比这一天任何一场都慢，说到「我以前可能觉得，这个事情他为什么没做」，话没说完自己就停了。到家先看了一眼猫，没什么精神，他把水碗挪近了一点。</p>
+<p>周五一百分钟的会，人一个个走，业务的人先走，采购的走，最后只剩他们部门的几个。他在群里发了句「这个会开到最后就只剩我们部门的在了」，后面跟三个点，是没写完的一句话。中午那句背靠背、背水一战说得有点大，但那天的确有那种感觉。</p>
+<p>周六他自己写，两条短句，一段很长的聊天记录。承认省下来的时间被组织收回去了，有点泄气，那些力气好像白花了；也有一点轻松，至少不用再猜是不是方法错了。晚上收拾桌子，翻出这周的洁敏车费，六趟九十块，一趟十五，谁坐谁没坐清楚得很。他想，AI 的账要是也能这样记就好了。</p>
+<p>周日零点四十，他往那个只有自己的对话框里发了一个文件，《奇点之后-正片》，一个字没配。醒来是一串机器的报数，零条，零条，比前一天少四成。上午他读到第三次降级：人知道自己不是智商最高的物种，读到「作为一种更高」断掉了，语音转文字常这样。十一点多他把七张截图发给自己，对方说感觉被冲碎了，他回，标准在人的手上。这句话白天在方案里写过，在群里说过，到夜里对着截图，才发现它对自己也算数。睡前最后一句是对方发的，今天不想上课；他回，那就不上课啦。</p></div>
+<div class="panel silence-accent" id="p-silence"><h2>未完成与没解决</h2><ul><li><strong>黑客松三人成队，周一之后就没了声音。</strong> 周一明确记下「通过的名单里到现在只有我一个人，凑够三个人才能成一队，凑不够我也就不去了」。此后六天没有任何推进记录。这不是放弃，是没人正式说不去。</li><li><strong>AI 天地改版停在第二屏。</strong> 周一兴奋拉了三家参照，周三提了五条具体要求，还发现口径从 159 缩到 15。之后整周没再动。「用户进来要办哪三件事」这一格依然空着，加问答框、加视频专区都还是在七堆材料上做装修。</li><li><strong>数字分身卡在一句没人敢答的话上。</strong> 周四会上被当面点破：你讲的是抽象的东西，邻家小姐姐到底要处理什么知识，你还没明确。项目三周验收，这一条至今无主。</li><li><strong>模型兜底只是「下周上」，没有排期和责任人。</strong> 周日才提出，还停在「上个兜底策略才行，太被动了」。限流一次产品就停，停下来那段时间不进任何报表。</li><li><strong>文心的带人计划开了头，没有计划。</strong> 周四两分二十三秒谈到要让平级同事一起带，对方说先聊一聊看哪里不足。之后没有下文。</li><li><strong>团队上下文更新，问了两次，答案还没出来。</strong> 周一问「这几周是不是只有文鑫一个人更新」，周三有动作，YIYI 申请了代码仓权限、米酒两笔结项批了，但「为什么只有一个人在动」这个问题本身没解开。同一天他还在说年会要退后一步。</li><li><strong>双周报的交付日，最后两位晚了一小时四十分和两小时十分。</strong> 整条流程里只有「催」这件事需要人，而催这件事，他一周做了两次。</li></ul></div>
+<footer>
+数据来源：Notion Writing Projects &middot; 每日复盘 商业版 7 份 / 日记版 7 份<br>
+生成于 2026-11-29 21:00 CST
+</footer>
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(b){
+  b.addEventListener('click', function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+    document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    document.getElementById('p-' + b.dataset.t).classList.add('on');
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
