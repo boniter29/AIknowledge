@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-11-29</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:19px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff;font-weight:600}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4;font-weight:600}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026年11月29日 星期日</div>
+    <h1 class="title">每日复盘 · 2026-11-29</h1>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>76</b><span>群消息</span></div>
+    <div class="stat"><b>0</b><span>场AI听记</span></div>
+    <div class="stat"><b>14.7万</b><span>本月算力</span></div>
+    <div class="stat"><b>5</b><span>AI转人工单</span></div>
+  </div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">商业复盘版</div>
+    <div class="headline">钱能按月算，可用性算不出来</div>
+    <article><p><strong>周日一场会都没有，AI 这笔账却在这一天露了两面。钱已经按月计出来了，可用性还挂在别人的配额上。</strong></p>
+<p>上午九点，AI 路由平台的日报照常进群。11 月 28 日净消耗 3048.87 元，九万一千多次请求，十亿 token，比前一天少了四成，本月累计到十四万七千四百七十三元。这些数字现在每天早上出现一次，出现在一个叫 AI 费用同频的群里，没有人回复。同一时段，库存分类账同步完成，盘库 0 条，接收 0 条，IECM 配送和退货各 0 条，海外报障群两次报今日告警 0。周日没人上班，机器人照常值班，说的全是零。</p>
+<p>下午五点那条消息最实。heven 在费用群里说，700 万这么快就被限流。他问能不能登微软后台看看，世威发了两张后台截图，跟着一句，那就是足够配额，但是官方限制了。heven 接了下半句，下周上个模型兜底策略才行，太被动了。</p>
+<p>「太被动了」是今天最硬的一句话。周六我把卡点写成断崖式门槛，替代五成看不到，做到七成还是看不到。今天补上了另一半。成本这条曲线按天走，价值那条按门槛跳，两条线的时间尺度根本不同，中间那一段永远难看。而在这两条线下面还垫着一层没人讨论的东西，稳定性。配额在账面上够，官方一句限流，产品就停。停下来的那段时间不进任何报表，只进使用者的记忆。</p>
+<p>同一件事在另一个群里演了一整天。订单货审财审群里，小容、初晴、志雄BB、林林发、小欣先后把问题丢给小林AI-IT必答。五次的回答一模一样，AI 助手暂时无法处理您的请求，请稍后再试，然后转成工单派给啊匡，工单编码从 T202611290135 排到 T202611290320。下午一点五十二、三点十六、四点二十六、四点半，一张张标成已处理。</p>
+<p>一天下来，AI 这一侧的成功率是零，工单这一侧的完成率是百分之百。这个对比比任何评测都清楚。我们做的东西接不住一个真实的订单问题，但也没有耽误处理，因为人的链路完整，转人工只花几秒钟。它现在的位置很尴尬，既没省下人力，也没换来信任。「暂时无法处理」这句话比答错更难修，答错还可以补知识，接不住说明它连这道题的上下文都没拿到。</p>
+<p>所以下周那个兜底策略，别当成一次技术优化。它是价值论证的前置条件。没有它，所有关于投入产出的话都建在一个假设上，供应商今天不抽风。</p>
+<p>傍晚还有一条线，关于人。双周报 18 点截止，17 点我在群里催了一轮，那时交了文鑫和 Cris。文鑫十七点二十七交，浮云十七点五十四交，米酒十九点四十，YIYI 二十点十分。整条流程里只有催这件事需要人。周四我写过承诺在前、资源在后，今天落到交付日，最后两位分别晚了一小时四十分和两小时十分。</p>
+<p><strong>接下来三周我要看两件很小的事。模型兜底有没有上线，并且真的演练过一次切换。以及「暂时无法处理」能不能改成这个我处理不了、按上次的解法已转给啊匡、工单号多少。第二件做成，工单量才开始有意义。做不成，我们只是在替别人家的配额做免费的可靠性测试。</strong></p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">日记版</div>
+    <div class="headline">七张截图和一条没送到的提醒</div>
+    <article><p>零点四十分，我往那个只有自己的对话框里发了个文件，名字叫《奇点之后-正片》。发完就睡了，一个字没配。</p>
+<p>醒来手机上一串推送，大多是机器在报数。库存分类账同步完成，盘库 0 条。海外告警 0。路由平台昨天的净消耗 3048.87 元，比前一天少四成。周日没人上班，群里说话的几乎都是机器人，一个上午没几句人话。闲置市集群倒是热闹，有人借百多邦，有人十七块出二十块的代金券，还有人问有没有人出空气炸锅。</p>
+<p>九点四十一，小提自己发来一条，说微信推送被会话休眠挡住了，近 24 小时有 4 条没送到，每日 AI 日报、生日倒数日、亲友生日提醒都在里面。一个替我记事的东西，先跑来报告自己没送到。我回了一个字，它就开始把积压的东西一条条往上冒。这个场面昨天也出现过。</p>
+<p>十点十分，我坐下来写一段东西，想给第二篇文章起个头。那位大咖说人类灭绝的概率大概百分之十二，人类还是照旧往前推。他把 AI 的分量放在三次降级里比，第一次人知道自己不住在宇宙中心，第二次人知道自己不是唯一的动物，第三次人知道自己不是智商最高的物种。写到「作为一种更高」断掉了，语音转文字常这样，一句话说到一半就没了。前两个我一看就懂，第三个看的时候停了很久。</p>
+<p>十一点二十八，我把七张截图发给自己。是周五晚上的对话，对方画画。她说喜欢的事变成了身份，成了给外界看的名片，名片背后是无法停止的惶恐，那天晚上的话题让她又接收了一次外界的标准，她说「我感觉我被冲碎了」。</p>
+<p>我回她的那些话，今天再看还是我认的。AI 学的是标准、技能、理论，出得来很多种风格，最后决定美不美的还是人。她说不知道做到什么程度才算好，在一片虚空里，每一步都不知道踩得对不对。我打了一句，我创业的时候跟你一样，不知道自己做的什么水平，做对没做对，没有参照物。我手上那些参照物，是交付物换来的一句评价，一个白眼，同事随口的反馈。她没有这些，只能听见行业里最响的那几个案例，拿它们量自己。</p>
+<p>下午到晚上都是别人的事。订单货审群里五个单子丢给小林 AI，五次回的都是一句暂时无法处理，全转给啊匡，四点多开始一张张标已处理。双周报 18 点截止，我 17 点催了一轮，最后一篇二十点十分才到。</p>
+<p>夜里把这两头搁在一起看，有点刺人。我们一个月花十四万七买算力，被一句限流卡住，产品只会说暂时无法处理。她一分钱没花，被一句「AI 什么都会」卡住，说自己在一片虚空里。同一个东西，一头让公司觉得被动，一头让一个人怀疑自己还值不值。</p>
+<p>我能给她的答案其实就一句，标准在人的手上。这句话白天在方案里写过，在群里说过，晚上对着那七张截图，才发现它对我自己也算数。第三次降级真来了，要交出去的也许只是最聪明这三个字，值不值得这件事，还得人自己说了算。</p>
+<p>睡前把截图从头翻到尾。最后一句是她发的，今天不想上课。我回的是那就不上课啦。这句今天读着比周五更对。</p></article>
+  </section>
+  <footer>小提自动生成 · 数据来源 钉钉会话消息、AI 路由平台日报、AI 费用同频群、订单货审财审专项技术支持群<br>商业版为判断与推论，日记版仅记当日所见。</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on', b.dataset.t===t);});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on', p.id==='p-'+t);});
+}
+</script>
+</body>
+</html>
