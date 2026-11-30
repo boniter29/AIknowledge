@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-11-30</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026年11月30日 周一</div>
+    <h1 class="title">每日复盘 · 2026-11-30</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>16</b><span>场会议录音</span></div><div class="stat"><b>166</b><span>条消息</span></div><div class="stat"><b>11</b><span>条@我</span></div><div class="stat"><b>6</b><span>人交周报</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">商业复盘 · 价值的账换了算法</div>
+    <div class="headline">十几份立项材料答同一个问题，出题的人不在会议室</div>
+    <article><p><strong>今天十六场会，十几份立项材料，问的都是同一句话，这件事到底给业务带来了什么。提这个问题的人，今天不在任何一间会议室里。</strong></p>
+<p>上午九点前，我在一段只给自己听的录音里说，今天压力非常大。健新早上脾气明显不对，下午不只找了一个人，找了很多个，要所有人把项目的价值按场景讲清楚。我判断他的上级刚质疑过他，问的就是 AI 到底带来了什么价值。这条链上没有谁恶意，只是一个答不上来的问题被往下传了一层，落到每个项目负责人身上，变成当场必须交出的数字。</p>
+<p>于是今天的评审会都在做同一件事，把技术语言换成业务语言。AI 报销平台定了百分之二十的覆盖率目标，评审当场指出口径不对，按人数算，一个人用一次就算覆盖，得按建单数算。客服质检报了现有四个人的覆盖缺口，讨论很快落到按什么口径取全量会话上。林氏放我家 3.0 讲了十四家店的推广节奏，被问门店经营的体现是什么，采纳率怎么算。AI 数据洞察把目标人群写成三四千人，评审直接反问，这个产品大概只服务几类分析师，写这么大反而说不清解决谁的问题。HR 那边的反馈更直接，工具失败了。一级部门有人反问小林智数是什么，没感知。安装图片识别报九十多的准确率，评审还在算抽检和全量的成本账。</p>
+<p>这些卡点看着分散，根子是同一个。过去一年我们算价值用人天，一次对话省三分钟，把所有场景堆起来估一个数。这套算法今天被明确否掉了，会上有人直接说，你拍了业务不认。人天是内部账，投入几十人天的时候没人细究，投入涨到上百人天，就必须换成外部能认的账。</p>
+<p>上午我给健新回了一段话。这版立项流程的初衷是加强协同、降低门槛，不少项目即使不立项也在自发推进，先纳入管理，所以有些材料的业务目标写得简略。我建议按投入轻重分两套标准。林氏放我家、AI 视觉这类重投入的标杆，必须把价值论证做足，方向要准，口径对业务负责。投入小的以鼓励创新为主，边做边找切入点，就以业务认不认可为准。这段话在解释材料为什么写得简，也是我想争的一件事，标准按投入轻重分开定。</p>
+<p>同样的事我下午在群里又做了一遍。我跟团队说材料写完先找我过一遍，讲简单讲重点，重点讲背景、为什么做这件事、业务价值，还要有你对该不该开展这个项目的思考，重点在业务不在技术，项目内容要和业务达成一致。上午我还说过一句，最好就是你们定的这些都让业务来拍。这一句是今天所有动作里最实的。评分权留在评审会上，我们永远在猜出题人的口味。放到业务手里，指标才可能真。</p>
+<p>今天还有一半的事看起来跟评审无关。刘晨阳复试，AI 认知深度、AI 原生研发协作、组织演进这几块在同阅历的人里拔尖，风险也很清楚，他直说想积累业务场景经验再自己创业，只投了我们一家，友第担心留存和数据安全。熊冰蕾的定薪，我跟友第说 offer 可以直接给，给钱少了反而怕她会走。睡眠工程组的分工也调了，场景工作流集成交给文鑫。育木计划那场价值观分享，讲敢知未来的前提是鼓励有风险的探索，给容错试错的空间，管理者要笃定并兜底。</p>
+<p>这些串起来是一件事。要按业务价值考核，就得有人真的懂业务链路。要允许小项目边做边找方向，就得有人在下面接住。考核和容错得一起做，只做前一半，团队会学会写材料，不会学会做产品。</p>
+<p>回头看这一周，上周团队周报洞察的结论是从做功能转到建机制，交付很密，效果证据还是空白格。周一这场评审，就是那张空白格被摆到桌上，让每个项目现场填。填不出来，多半因为指标是到结项才想起来找的，那时候数据已经不在系统里。</p>
+<p><strong>接下来我要盯三件事。每个重点项目在立项时就要有一个业务方能拍板的指标，我们自己觉得合理不算。指标怎么采、从哪个系统取，写进立项材料，上线前埋好。项目内部那套说法，节点合并、AI 主体化、可用性百分之八十，要翻译成业务听得懂的一句话。翻译不出来，说明我们自己也没想清楚。</strong></p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">日记 · 一天里所有事都叫过一遍</div>
+    <div class="headline">早上那盒肠粉，和一天里传下来的问题</div>
+    <article><p>早上在楼下点了一份肠粉，等餐的时候回了几个消息，端上来的时候已经快到点了。上楼先把本周的分工发进群里，产品线和驻场专项两条，十来个名字挨个 @ 了一遍，然后才把包放下，人已经被叫进会议室。那份肠粉留在桌角，等我再想起它，盒子凉了，盖子上一层水汽。</p>
+<p>上午开始过项目，一个接一个。技术的人讲准确率，评审的人问业务。十一点多我在群里说，一早上挨个被喷了个遍。发出去的时候还在笑，心里已经开始发紧，因为下午还有我们自己的。</p>
+<p>中午没出去。会议室里有人喊休息五分钟，然后喊下一个，那个五分钟最后也没休成。</p>
+<p>今天所有事都叫过一遍。项目过一遍，材料过一遍，候选人过一遍。我在群里说，多过几遍可能也还是被喷。有人回，我们多过几遍，后面跟了两个捂脸哭。这句是玩笑，也是实话，今天整栋楼都在过东西。</p>
+<p>下午的会更沉。健新早上脾气很暴，下午一个人一个人地找，要大家把价值按场景讲清楚。我第一反应是明白，他上面还有人，那个问题他答不上来，就得让我们答。我把这条链写在一段只给自己听的录音里，写完发现自己在替所有人解释，包括替那个让我们难受的人。</p>
+<p>群里我跟 Cris 说，我已经预感到数据的项目会被喷得很惨。这句有点幸灾乐祸，也有点心虚。我们自己的项目明天也要过，我下午还在问他，AI 视觉里素材库那块应用放在哪，要写进立项的哪一部分。</p>
+<p>中间插了五十六分钟面试。候选人是深大的人工智能硕士，本科读的工业工程，讲话很稳。我问他，AI 现在更多在解决供给侧的问题，按李彦宏的说法没有产生新需求，那提效在 Copilot 这种形态下到底怎么验证。这个问题我每天都在想，问出口的时候也在问自己。之后跟友第复盘刘晨阳，我给的评价是比较顶级，友第给的是风险很大，动机太直白，怕他进来套数据。我们两个都对。我说可以进，给钱少了反而怕他走。熊冰蕾那边，友第说她开始报的价后面又往上加，会不会是并不太想来。我说 offer 可以直接给。</p>
+<p>傍晚给健新发了两段。一段说这版立项流程本意是降低门槛，建议按投入轻重分标准。另一段讲的是我理解他的焦虑，每个项目背后都是几十上百人天，换成我在他位置上也会急。第二段写的时候我就知道他大概不会回。写完发了，没等回音，下班的事还得问。</p>
+<p>下班问车问了三个人。炜潮车还有位吗，响哥开车没有，阿飞今天怎么回去。周五去台山，谁开车我跟谁分油费，没人开我就租车。这几句是今天唯一由我自己定的事，问完心里松了一点。</p>
+<p>晚上把团队周报洞察发到两个群。六个人都交了，一百零六项完成，四十二项计划，重心从做功能转到建机制，效果证据还是空白。上一个周日的复盘我写的是配额被限，账在按月算。今天开始，账要按业务认不认来算。</p>
+<p>睡前小提发来一条，说微信十二条推送被会话休眠挡住，日报、打卡、信源简报都压在队列里。这一头是我催别人交东西，那一头是我自己的东西压着没送到。今天到这儿。</p></article>
+  </section>
+  <footer>数据来源 DingTalk AI听记 16 场、聊天记录 166 条、团队周报洞察 11/23-11/29<br>小提生成 · 2026-11-30 20:31</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
