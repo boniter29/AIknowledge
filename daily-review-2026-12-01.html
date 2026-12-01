@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-01</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026年12月1日 周二</div>
+    <h1 class="title">每日复盘 · 2026-12-01</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>4</b><span>场会议录音</span></div><div class="stat"><b>169</b><span>分钟</span></div><div class="stat"><b>1141</b><span>条消息</span></div><div class="stat"><b>15</b><span>条@我</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">商业复盘 · 价值的账，裁判不在会议室</div>
+    <div class="headline">四段录音一百六十九分钟，都在找同一个数</div>
+    <article><p><strong>今天四段录音一百六十九分钟，绕的都是同一句话，AI这一年到底值什么。这句话的裁判，没有一个坐在我们的会议室里。</strong></p>
+<p>早上八点五十六，健新连着发来三句。人均每天五毛算高还是低，会不会是因为用的人少所以便宜，这个成本数指向什么。我回他，这个价格和钉钉、飞书、Office在一个量级，用户按道理是自然流量，要下钻人均会话数和任务数才说得清。我自己知道这三问不止在问五毛钱。白皮书的入口已经换成成本，成本是最容易被上面追问、也最不需要业务签字的数。</p>
+<p>九点他拉着我和轩然先把白皮书的逻辑过了一遍。下午我把迭代了几版的合集发给他，方法论、呈现案例、收集表三个部分。晚上六点，文印室，几个人一起过。五十二分钟里他给的是四个维度，耗时、成本、质量、组织能力，反复强调一句话，数要和体感一致，五个小时到六小时，不要聊人性。我把它收成两类，能算的数学题，和只能讲清楚的语文题。另一段五十三分钟的复盘讲的是同一件事的另一半，效率优先，让经营更简单更高效，落到大白话就是降低业务复杂度。</p>
+<p>这套写法真正的难处不在材料。下午玲零零在群里讲得很直，减编这件事，要么业务不认，要么业务认了HR不认，友第对提效数据一向严苛；她还说，真能减编，奖金按道理可以给到五千往上。heven补了一句更冷的，衡量不衡量、标准是什么，还是他们定的，我们只是换了种方式帮HR收集。白皮书难写，难在这里。跨部门的口径才是这场谈判的核心，IT手里没有裁判权。</p>
+<p>同一天德彬给了另一本账。小林AI十一月消耗一百二十一亿token，成本两千多；小龙虾一百八十八亿token，成本三万多，差十五倍，原因是agent底层自研。明年通用办公如果全换自研底座，两千人的规模，每月一万左右。我回他体感上是的，小林AI以chat为主，小龙虾更多在处理几万行的表格、图片和导数据。这本账和上一本不同，它不需要HR认。同样一件事，单位成本是别人的十五分之一，这句话任何部门都听得懂，也经得起复算。</p>
+<p>把今天几件事摆在一起，结构就出来了。价值证明有两条路。一条求人认，人天、减编、覆盖率，每一步都要业务和HR点头，走一年也未必落地。一条自己算得清，单位成本、使用深度、任务完成率，系统里就有数。前一条决定项目能不能立项，后一条决定这件事能不能规模化。过去一年我们的力气几乎都花在前一条上，所以每到年底就要补材料。</p>
+<p>产品和项目两侧今天各给了一个注脚。小龙虾零点六点一正式版晚上发布，自定义技能可以云端分享、版本自动更新，文鑫验了一天，德彬把一个过严的安全审查改成只警告不阻止。运维那边同时上线三件套，代码查询纳管二百九十二个仓库，CMDB一千二百七十六条资产，数据库查询按权限开放，卡罗提醒OA库敏感、要走流程。健新在群里说，哥，找个时间培训我一下。这些东西进不了白皮书的核心指标，但它们是明年成本账的底。反面是AI视觉这个项目，立项又延期一个月。一对一里原因说得很清楚，材料环环相扣，没有产品方案就推不出功能范围、里程碑和人力，而一个人写不出立项材料。对方那句提醒值得记住，立项材料你一个人一定搞不定，你得拉上别人一起。</p>
+<p>资源和价值今天也撞了一次。招聘这边友第松口放开两个AI产经编制，我在群里说我兜底，用人部门笃定要投入资源。Summer担心数据泄露，我说这个风险在招聘阶段识别不出来，背调是用来排除风险的。刘晨阳定在T2-2，文鑫在谈二十五到二十八万。要AI做出价值，又不给资源，这句话我今年说过不止一次，今天至少前半句有人在动。</p>
+<p><strong>接下来三周我会做三件事。把白皮书的每个核心指标配一份可复算的抽样，体感不一致的数不上报。把单位成本单独做成一页，给管理层和外部看，不混进减编口径。AI视觉的立项拆成三个人一起写，范围先定，方案后补。</strong></p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">日记 · 我们太IT了</div>
+    <div class="headline">轩然在外面抽烟，发来一份别人的立项材料</div>
+    <article><p>轩然在外面抽烟，发来一份材料。他说，我们太IT了，看刘艺的立项材料，我都没眼看。过了一会又补一句，但是叙事的方式比我们的易懂。我回他，做的好精细，好简单，我学习一下。那会儿快九点，我刚在群里说完我也快走了。</p>
+<p>早上八点五十六，健新连着发来三句。人均每天五毛算高还是低，会不会是用的人少才便宜，这个成本数指向什么。我一条条回，这个价格和钉钉、飞书、Office在一个量级，用户按道理是自然流量，要看人均会话数和任务数才说得清。回完我把手机扣在桌上，心里清楚他问的不是五毛钱。</p>
+<p>九点他拉我和轩然过白皮书的逻辑。下午我把那份合集改了几版发过去，方法论、案例、收集表。他回，今晚我要早点回家，可以早点？我说大家这两天日程都满，六点到七点，文印室。他说好。会开到天黑，他讲数字要和体感一致，五个小时到六小时，不要聊人性。不要聊人性这句我记了很久，他的意思大概是别讲感受，讲数。</p>
+<p>中午前后群里还很热闹。YIYI 和米酒在折腾 Google 账号，验证码过不去，截图一张接一张。我把之前踩过的坑整理给他们，最后说了一句，你们的每个坑我都踩过，一晚上搞定的。这句有点逞能，也是真的。</p>
+<p>下午我把两份 Evals 的精读发进群，一份原文 PDF，一份我做的逐字对照，五点九兆。问谁愿意啃一下，约个分享。Cris 说内容有点多，怕要搞很久，能不能每人分一点。我说有道理，要不就这个为案例，你来组织。打完这句我笑了一下。下午刚听人讲，立项材料一个人一定搞不定，晚上我就把同一句话说给了别人。</p>
+<p>AI 视觉的立项又拖了一个月。一对一里我把原因说完了，材料环环相扣，没有产品方案就定不了功能范围、里程碑和人力。对方回我，一个立项材料你一个人一定搞不定，你得拉上别人一起。这句话是对的，也是我今天最不想承认的一句。带教米酒那段倒是有进展，他现在周会主讲，边写边讲，讲解比之前清楚，遇到困难会来找我。</p>
+<p>订单群里小林AI回了一天的工单。有个单它把原因讲得很清楚，门店换了主体，系统按不同原始店铺拦截合并；另一单它直接说，我这边没有实时查单工具，没法直接核状态，说的不一定对。它讲得比很多人清楚，就是动不了手。</p>
+<p>玲零零在群里讲减编，业务不认，HR也不认，真能减，奖金能给到五千往上。heven 说，标准还是他们定的，我们只是换一种方式帮HR收集。我看完没回。那会儿我正开着另一个窗口改白皮书。</p>
+<p>下午群里还在算周五那趟的饭钱。新口径走管理层经费，三百左右，超出的部分 AA。有人不喝酒，Cris 问要不要自罚一杯可乐。这几句飘在一堆指标中间，显得很轻。</p>
+<p>晚上德彬发来十一月报告。小林AI一百二十一亿 token，两千多块；小龙虾一百八十八亿，三万多，差十五倍。他说想明年全换自研底座，两千人每月一万左右。我回体感上是的。五毛钱的账和十五倍的账，同一天落在我眼前。</p>
+<p>还有一段小事。玉龙来问我用什么模型，我说每个月AI费用五千块，几个 agent 换着用。他说太强了。我说我们做的东西很容易被 AI 一迭代就替代，所以要跟世界最前沿。这话说给别人听，也说给自己听。</p>
+<p>轩然说，业务整合的是我们的材料。他把材料发过来，我打开看了。刘艺写的那个项目，讲得像一件事，我们讲得像一套系统。我跟他说明天再聊。他说好，烟抽完就上来。</p></article>
+  </section>
+  <footer>数据来源 DingTalk AI听记 4 场 169 分钟、聊天记录 1141 条（61 个会话）、@我 15 条<br>小提生成 · 2026-12-01 20:31</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
