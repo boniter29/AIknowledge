@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-02 周三</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0d1015;color:#e6e9ef;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+header{padding:8px 0 22px;border-bottom:1px solid #1e242e}
+.date{font-size:12px;letter-spacing:.14em;color:#7d8798;text-transform:uppercase}
+h1{font-size:23px;font-weight:600;margin-top:10px;letter-spacing:-.01em;line-height:1.4}
+.sub{margin-top:8px;font-size:14px;color:#9aa4b4}
+.tabs{display:flex;gap:8px;margin:20px 0 26px;position:sticky;top:0;background:#0d1015;padding:10px 0;z-index:5}
+.tab{flex:1;text-align:center;padding:11px 8px;border-radius:11px;border:1px solid #1e242e;background:#12161d;color:#98a2b3;font-size:14px;cursor:pointer;transition:.18s}
+.tab.on.b{background:rgba(91,140,255,.14);border-color:#3d63c9;color:#c9d8ff}
+.tab.on.d{background:rgba(255,143,163,.13);border-color:#b8566a;color:#ffd3dc}
+.panel{display:none;animation:fade .25s ease}
+.panel.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{font-size:11.5px;padding:4px 11px;border-radius:999px;border:1px solid #232a35;color:#8b95a6}
+.panel.b .chip{color:#9db8ff;border-color:#26365e}
+.panel.d .chip{color:#ffb3c1;border-color:#5a2b36}
+p{font-size:16px;margin-bottom:17px;color:#d7dce5}
+p.lead{font-size:17.5px;color:#fff;padding-left:14px;border-left:3px solid #3d63c9;line-height:1.75}
+.panel.d p.lead{border-left-color:#b8566a}
+strong{color:#fff;font-weight:600}
+.panel.b strong{color:#cad9ff}
+.panel.d strong{color:#ffd6de}
+footer{margin-top:36px;padding-top:18px;border-top:1px solid #1e242e;font-size:12px;color:#68717f;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="date">2026 / 12 / 02 &nbsp;·&nbsp; Wednesday</div>
+<h1>三个死线压在同一个分母上</h1>
+<div class="sub">每日复盘 · 2026-12-02 周三</div>
+</header>
+<div class="tabs">
+<div class="tab b on" id="tb" onclick="sw('b')">📊 商业复盘</div>
+<div class="tab d" id="td" onclick="sw('d')">📝 日记</div>
+</div>
+<section class="panel b on" id="pb">
+<div class="meta"><span class="chip">商业复盘版</span><span class="chip">口径 · 数据 · 接力</span></div>
+<p class="lead"><strong>今天所有的动作都指向同一件事，在管理层把&quot;价值&quot;两个字摆到桌面上之前，先把价值讲成能核对的样子。</strong></p>
+<p>凌晨一点四十整理完的那场会已经定了调。放弃全面铺开，收拢到软件工程、产品研发、拍摄摆场三个方向，用&quot;速胜&quot;回应成本上升和被质疑的处境。这个转向更像是对过去一年铺得太宽的承认。三个死线紧跟着压过来，白皮书18号收，1月20号出数值，新哥本周五之前要协同办公类的场景数据。汇报口径也一起定了，个人提效看PPT和汇报材料压缩了多少时间，协同提效看数据看板出来以后沟通时间少了多少，省下的那些时间推进了哪些事，节点有没有提前。这套口径绕开了&quot;AI到底有多强&quot;这个说不清的问题，直接问一件事做完比过去快多少。</p>
+<p>同一天下午那场四十分钟的会，正好给出了这套口径的反面。AI经营分析答错，原因在数据源，前期没洗过，还在读旧的OA库。于是当场决定暂停新功能开发，把非结构化文档转成Markdown，人工校对，做成可核查的Wiki式知识库，经营和组织问答两个场景先做。对外要拿数据证明价值，对内发现最基础的数据还不能直接拿来回答一个问题，这两件事落在同一天，顺序就很清楚了，白皮书里那些数字必须建立在能对上账的源头上。</p>
+<p>中间那场六分半的短会问的是另一类问题。把门店每个空间切成小方格，点进去配商品、调位置，可是沙发实际有没有摆在这个位置，调整之后门店有没有照做，这个空间的平效怎么反馈回来，几条线目前都还没闭环。给出的回答是先把数字化基础夯实。这和知识库那件事的根子是同一个，要让线上系统指挥线下，先得有一份准确的线下镜像。软装那场会里提到的十三套官搭确认、软装库、AI自动生成配件场景图，全部挂在同一根链子上，前端生图再漂亮，落位如果和门店实际不符，导购用两次就不会再用了。</p>
+<p>还有一条更硬的判断，来自下午和同事的一段对话。单点效率提到130%，节点的需求是100%，多出来的那30%在整条链路上会被下一个节点吃掉，组织提效卡在流程和架构上，工具本身没问题。同一套逻辑也解释了另外两件事。人加AI的协作模式为什么难量化，因为人做主导的时候AI完成一半，交付物可能和原来差不多，只有AI做到八成以上、变成AI为主人做辅助，差距才会突然显出来。软装摆场为什么停下来，Cris那边没有下一环的人接，樱花也没在跟，事情停在流程梳理。资源紧的时候，判断一件事该不该继续推，看有没有人接下一棒，比看它重不重要更实际。</p>
+<p>所以今天真正落下来的东西，比三个主战场更要紧的是三件事得同时成立，口径讲得清、数据拿得准、下一棒有人接。白皮书解决第一件，Wiki重构解决第二件，第三件是组织设计，几天之内做不完，得先收问题、访谈二级长，再谈三到五年的设计。顺序弄反了，做出来的东西就是虚空设计。我跟Given说的也是这个意思，三到五年的设计是大动作，需要留足时间，先看什么会阻碍这个战略达成。</p>
+<p>外部还有一处提醒。轩然转来产品反馈，线上客服用了&quot;林氏放我家&quot;之后，10月和11月转化率反而下降。我看了一眼数据，不能顺着这个结论走，转化率是多因素指标，大促结束这类变量都在里面，表面上看不出正相关。这种时候把话说过头，后面就得替一个站不住的结论兜底。</p>
+<p>明天的接力棒是三件事，白皮书的分母先对齐，协同办公场景的数据本周五前交给新哥，经营问答的数据清洗要有人盯到能复述的程度。</p>
+</section>
+<section class="panel d" id="pd">
+<div class="meta"><span class="chip">日记版</span><span class="chip">拍板 · 忍住 · 靠车窗</span></div>
+<p>上午跟Cris聊育木计划，聊着聊着我发现自己在讲管理。小组积分一百二十多，另外两个组各四十多。上次课堂上老师说我们速度快一倍，质量还高，让我分享秘诀。我回了一句洒洒水啦，其实心里是有点得意的。</p>
+<p>我跟她讲了几件具体的事。每次课堂我几乎都是第一个发言，第一次培训也是第一个把观点摆出来。他们推我当组长，我没有推辞，直接接了。接任务的时候我先把分工定下来，一个人计时，一个人写，一个人发散，一个人总结，方向和结构也先给出来。经常是我们两part都做完了，隔壁组第一part还在讨论怎么开展，然后过来观摩。</p>
+<p>后来才知道歆一管了一百五十多人。这句话让我停了一下。我们这些做法放到那个量级上会变成什么样，我没有答案。</p>
+<p>我说管理最大的区别是敢不敢承担责任和拍板。这句话说出口的时候很顺。下午我一直在想它。</p>
+<p>一天四场会，中间还缠着一堆消息。软装那场把官搭、软装库、AI自动生成配件场景图讲得很细。经营分析那场说AI答错了，原因是数据源没洗过，还在读旧的OA库，于是当场停掉新功能开发，先做Wiki式的知识库。空间可视化那场只有两个人，问到沙发到底有没有摆在这个位置、调整之后门店有没有照做，几条线都还悬着。这几场会看着各说各的，我看到的是同一件事，每个环节都在等下一棒有人接。</p>
+<p>Cris说软装摆场没下文了，樱花也没找她。我跟她讲，如果业务没找你，其他产品也没找你，要么这件事优先级不高，要么不需要我们，那就先等着，集中资源做深现有场景。话说得挺稳。这也算拍板，拍的是不做。比拍做要难一点，因为得忍住。</p>
+<p>下午开会我们还陆续迟到，一个个闯进去，椅子拖得响，坐下来才发现boss在。有人忘了关投屏。我发消息说真尴尬。那一瞬间我笑了，也松了半口气，好像一屋子人都在硬撑。</p>
+<p>述职的名单也看到了。第一次这种级别的汇报，去年我不用讲。Given说梯队成员也要报，浮云和Cris都要报。压力是真的上来了，我跟人说已经开始呼吸困难。白皮书和年终述职我想合成一个事项，两件事要的材料本来就是一套，分开做等于把同一批数字讲两遍。</p>
+<p>关于三到五年的设计，我建议先别急着画蓝图。几天之内做出来的三到五年大概率不太可行，先收集问题，访谈二级长，看什么会阻碍这个战略达成，再谈设计。一个人闷头设计出来的东西很容易被说成虚空设计。这个判断我讲得比上午那句敢拍板更小心，因为拍板之前得先知道球在哪。</p>
+<p>晚上还是坐洁敏的车回家。车里没开灯，我靠着车窗想到今天最实在的一句话，是单点效率130%对节点需求100%那句。工具再快，链条上多出来的那部分也会被吃掉。这话不好听，它解释了今天几乎所有的卡顿。</p>
+<p>我没有把它发进群里。先记下来。</p>
+</section>
+<footer>由小提生成 · 数据源：钉钉 AI听记 4 场 / 聊天记录 199 条<br>Notion 已双存 · 商业版 / 日记版</footer>
+</div>
+<script>
+function sw(k){
+  document.getElementById('pb').classList.toggle('on', k==='b');
+  document.getElementById('pd').classList.toggle('on', k==='d');
+  document.getElementById('tb').classList.toggle('on', k==='b');
+  document.getElementById('td').classList.toggle('on', k==='d');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
