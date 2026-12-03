@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-03</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026年12月3日 周四</div>
+    <h1 class="title">每日复盘 · 2026-12-03</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>9</b><span>场会议录音</span></div><div class="stat"><b>114</b><span>分钟</span></div><div class="stat"><b>249</b><span>条消息</span></div><div class="stat"><b>22</b><span>条@我</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">商业复盘 · 做得出来，和能签收，中间隔着一整套标准</div>
+    <div class="headline">AI 交得出活，还过不了人这一关</div>
+    <article><p><strong>AI 已经能把东西做出来，做出来的东西还过不了人这一关。</strong>今天的九场录音加起来一百一十四分钟，听着散，撞的是同一面墙。</p>
+<p>最直接的一刀来自早上那场问答会。老板问 11 月经营情况，小林 AI 答不上来。原因不复杂，技能没改，知识库停在八九月，问题走到那一环就断了。会上一句话点得准，过去做对过，不代表现在还是对的状态。问答一直不在重点方向上，资源都投在往前建场景，没人负责回头看它有没有烂掉。所以这场会没有停在修 bug 上，直接定下两件事，建标准化评测集，把经营问答和组织问答拆开。修一个点只能撑到下一次数据更新。</p>
+<p>下午的 O 卡复盘，完成度打十分。十月那种能跑的兴奋已经过去，现在卡在可读性，首席数字员工交出来的晨间巡检像模型自己在写作文，统筹层该由谁写、哪一层用哪个模型，分工是乱的。这和问答答不上来是一件事的两副面孔，系统每一层的责任边界没划清，出错时没人知道该找谁。</p>
+<p>晚上那批截图是同一个问题的第三种样子。11 月部门汇报 V4、12 月经分会 AI 板块 V3，一份份拆到页，发给对应的人，明早十一点前补证，中午团建前定稿。体力活是排版校对，做的是把「我们做了什么」翻译成别人能核对的东西。战略地图评审时有人第一眼说有点复杂、不聚焦，三个版本各有优劣；AI 天地首页改到第几版，还在争保留尺子和数字同事。材料越多，读者第一眼抓不到主线，等于没说。你自己讲过一句，能看见 AI 才能相信 AI，才能笃定投入 AI。这句话的背面是，看不见的材料等于没做。</p>
+<p>更底下还有一条线。永洪 BI 明年八月到期，续不续、迁不迁，牵扯海外报表一大摊工作量；做战略看板的同事说，这东西非常依赖 BI 经营指标，而经分会的数据本身就后置大半个月。问答答不上 11 月，和这条线是同一根管子上的事。数据地基的时效决定上层能答什么，口径由谁认，决定答出来的东西能不能被签收。</p>
+<p>今天你自己抛的那个统计最锋利。平均交付一个任务，跟 AI 迭代的轮数，文鑫和浮云在十次左右，你七八次。模型能力这层已经够用，差距落在对上下文的掌握上，拿哪份材料当标准、参考到什么水平、方法论和视觉样式选哪个，这些判断在你手上，模型只能猜。这也解释了今天所有的卡点。评测集要固化的正是这套选择权，把「谁的标准」写成可执行的判据，模型才能少走两轮。</p>
+<p>还有一件事只在收尾时露头。有人在整理文化材料，做法是把价值观先压缩成几个关键词，再往下展开案例，极致专业、敢知未来、共担共享。这些词今天一直在被找注脚，问答应答、O 卡可读性、汇报能不能被核对，都是「专业」这两个字的具体重量。</p>
+<p>明天中午团建，十一点半前定稿。九场会、两百多条消息，最后落到一个时间点上。这个时间点比任何结论都实。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">日记 · 今天一直在递东西</div>
+    <div class="headline">晚上十点，我还在群里发截图</div>
+    <article><p>晚上十点多，我还在几个群里发截图。P02、P08、P13、P17，一人一套，页数不一样，@ 上名字，明早十一点前把要补的项圈好发回来。发完自己看了眼时间，觉得今天好像一直在递东西。</p>
+<p>最早那趟是早上。老板问 11 月经营情况，小林 AI 答不上来。有人去翻，翻出技能没改，知识库停在八九月，问题走到那一环就断了。会上一句话我记了一笔，过去做对过，不代表现在还是对的状态。东西放着不管会自己烂，烂了也不吵不闹，等到有人来问才露出来。</p>
+<p>上午文鑫发来一版场景清单，十六条。我看完回了一长串，好很多，选出五六个，优先选效率变化明显、多数人有理解和感知、有采访论证的；买家秀这类垂直的不放；那些「需要后续论证」的话删掉。他后来收成六条，批量处理表格、部门协同看板、团队任务管理、写周报双周报、数据分析、制作企划方案。从零想出十六条不难，删到六条难，删掉的每一条后面都站着一个人觉得该留着。</p>
+<p>同一天上午还给团队发了 skill 的 v3。这版多了一样东西，待办会自动写进表里，只有你负责、或者别人在等你交付、有协同方和截止时间的事才进表，个人待办不进，同一件事自动合成一行。那段说明我改了两遍，第一版讲的是功能，后来改成讲哪些事会进表、哪些不会。讲清边界比讲清功能费劲。</p>
+<p>中午前后在聊睡眠空间的文档。浮云卡在成本怎么写，写了半天还是抽象。我给的解法是把时效写进去，以前立个项要多久，现在同样的时间能成，人均 token 成本不到一杯奶茶钱。后来他自己又追一句，你猜现在人均零食小龙虾的成本是多少钱。这个类比好使是因为它能被验证，不搞技术的人也能当场判断真假。</p>
+<p>星系那边又迭代了几版，我在群里问卡罗看新版有没有好一点。评审的时候有人第一句就是有点复杂、不聚焦。做的人心思全花在结构上，看的人只给三秒。这句我听进去了，因为大多数时候我也是被看的那三秒。</p>
+<p>下午还看了 O 卡的交付，完成度十分。十月刚跑通那会儿是真高兴，现在高兴不动了，晨间巡检读起来像模型在写作文，统筹那层该谁写、哪一层交给哪个模型，逻辑是乱的。十分这个数我说得挺直接，说完自己也没觉得轻松。</p>
+<p>中间有位做经营的同事找过来，说想在经营上自己用 AI 做个看板，下个月十五号左右开战略共识会之前要能用。他讲得很客气，反复说自己想法还不清晰。这种时候最难答。他要一件能拿上桌的东西，工具得替他兜住那些说不清的部分。</p>
+<p>下午还答应珍珠做个旅游 skill，装在小龙虾里，每次出门自己出个网页。她说好。这件事排在哪儿，还没定。</p>
+<p>中间空了一小段，随口说了句今天不想卷了。就这一句，没有下文。</p>
+<p>傍晚想起自己算过的那个数。平均交付一个任务，跟 AI 一起迭代的轮数，文鑫和浮云在十次左右，我七八次。差在哪儿我大概清楚。我知道该拿哪份材料当标准，知道参考到什么水平，知道这一版该像谁，模型在猜。所以我今天做的事，大半是把自己脑子里那套标准掏出来，写成别人能照着核对的样子。删场景是在说标准，改成本表述是在说标准，拆页发截图也是在说标准。掏出来比想清楚累。</p>
+<p>车费打了卡，这周第五趟。明天中午团建。十一点半前要定稿。今晚不想卷了，那就早点睡。</p></article>
+  </section>
+  <footer>数据来源 DingTalk AI听记 9 场 114 分钟、聊天记录 249 条、@我 22 条<br>小提生成 · 2026-12-03 20:31</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
