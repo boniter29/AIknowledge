@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 2026-12-04</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0d1117; color: #d8dee9; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; line-height: 1.9; font-size: 16px; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 26px 18px 70px; }
+.head { margin-bottom: 22px; }
+.head .k { font-size: 12px; letter-spacing: 2px; color: #6b7684; text-transform: uppercase; }
+.head h1 { font-size: 25px; line-height: 1.4; margin-top: 8px; font-weight: 600; color: #f0f3f6; }
+.head .meta { margin-top: 10px; font-size: 13px; color: #7d8793; }
+.tabs { display: flex; gap: 8px; margin: 22px 0 24px; background: #161b22; padding: 5px; border-radius: 12px; }
+.tab { flex: 1; text-align: center; padding: 11px 6px; border-radius: 9px; font-size: 14px; color: #8b949e; cursor: pointer; transition: all .2s; user-select: none; }
+.tab.on-biz { background: #1f2a44; color: #7aa2ff; font-weight: 600; }
+.tab.on-diary { background: #2e1f2b; color: #f6a5cf; font-weight: 600; }
+.panel { display: none; }
+.panel.on { display: block; animation: fade .25s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+#biz { border-left: 3px solid #4f6ef7; padding-left: 16px; }
+#diary { border-left: 3px solid #f472b6; padding-left: 16px; }
+#biz p { margin: 0 0 18px; color: #c9d1d9; }
+#diary p { margin: 0 0 14px; color: #d3cdd5; }
+#biz strong { color: #ffffff; }
+#diary strong { color: #ffe3f0; }
+blockquote { border-left: 2px solid #3d4450; padding: 4px 0 4px 14px; color: #96a0ad; margin: 0 0 16px; font-style: normal; }
+h3 { font-size: 17px; color: #e6edf3; margin: 26px 0 14px; }
+.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid #21262d; font-size: 12px; color: #5c6672; line-height: 1.8; }
+.foot a { color: #6f86b8; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="k">DAILY REVIEW</div>
+    <h1>2026 年 12 月 4 日 · 周五</h1>
+    <div class="meta">11 场录音 137 分钟 · 301 条消息 · 两版复盘</div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab on-biz" id="t1" onclick="sw('biz')">商业复盘</div>
+    <div class="tab" id="t2" onclick="sw('diary')">日记随笔</div>
+  </div>
+
+  <div class="panel on" id="biz"><p><strong>今天的力气都花在同一件事上，让东西被人认下来。三份材料、一场争执、一个人，是同一条路的不同段。</strong></p>
+<p>上午那场梳理汇报材料的会，口径给得很清楚。营销中台单独成一条线，讲它有多复杂，从商品上架、价格到终端销售、开发效率，一个环节一套做法，案例落到具体的事上。AI 另起一条线，先不列功能，讲未来能力增长的可能性，当下提效是确定的，中长期的组织能力和经营增长才是这条线真正想押的东西。有人补了一句，都是我们先有思路才让 AI 写的。这句把顺序摆正了，先想清楚讲什么，再让模型填字。</p>
+<p>昨天这件事已经吃过一次教训。战略地图评审，有人第一眼说有点复杂、不聚焦。做的人心思全在结构上，看的人只给三秒。今天换成 V2.1，原来平行的四个主轴压成三层，服务力在最上面，产品力和渠道力并排，组织力做底座。层级本身就在替读者说哪件事更重要。</p>
+<p>下午那场吵起来了。争的是小林生影到底算什么，产中的中台，还是林氏的 AIGC 中台。现状是 1.0 承接了十个部门左右的需求，都偏基础，业务自己也建了主图工作台、买家秀生成。有同事说数据看板的需求一直在卡，因为还不到那个阶段。另一头在问数据回流到底解决什么问题。问得很硬，中台的能力不通用、不能衔接就是不合格，如果只解决产中、只看外部能力、其他板块的场景不管，不如先停掉，达成共识再说。</p>
+<p>争执的名字是定位，卡住的是能力边界。上午要材料让人看得懂，下午要能力让人用得认。有人讲了一句最实在的话，协同方不认可，他们就会重复造轮子，或者成为落地的阻碍。技术判断可以自己拍，组织的认可只能别人给。这句话放在任何一个中台项目上都成立，也是今年所有返工的共同起点。</p>
+<p>再往下查，根子在更早的地方。数仓那场讲得很直白，调度系统八年前的，服务器八年前的，Oracle 11G 是二十年前的东西，只能靠年度结转顶着，业务想看两三年前的数据根本放不进去。数据产品那边同时在收指标治理，把各部门的关键指标统一口径，避免内部各算各的。海外那摊还没定，到底看不看都没数，不看就停更。地基老、口径散，上层做出来的东西就得反复解释，这笔成本最后落在写材料的人身上。</p>
+<p>晚上那场讲明年技术，有人说稳定性得靠行业一起解决，单靠一个团队补服务器、补应用不够。同一天还冒出一个很小的动作，手机端的小龙虾刚装上，会前临时拿它生成了两页材料，当场就在征集测试的人。规划在讲明年，工具今晚已经被用了。</p>
+<p>那个候选人是最特别的一段。HR 查出身份证 93 年，本人说 98 年，小时候老家上户口填错，要改会牵动党籍、档案和本硕学籍，就一直没动。系统里出生日期填的是 98，身份证如实填的 93。有人给得直接，身份学历是诚信的根本，大厂一般这样就是拉黑了。你打了将近七分钟的电话，问了三段履历的时间线，远程实习只做官网转化、有协议可查，融资是参与第二轮。然后你给的建议是，面试表现的能力是 OK 的，这件事体现的是诚信风险，风险可以靠第三方背调验证核心履历、收集上级评价来补依据，可以继续推进。</p>
+<p>这两件事离得很远，用的却是同一把尺。对中台你要求能力通用、能衔接，对人你要求别让一个字段替他说话。一个把模糊的东西讲清楚，一个把清楚的东西看完整。</p>
+<p>今天十一场录音一百三十七分钟，三百零一条消息。接下来压着的三个时间点也是今天定的。12 月 8 日 18 点，经分会 AI 板块锁数，BPS 那几页沿用了旧月份数据，要拿 11 月材料重跑再核口径。汇报材料按今天的口径重写，营销和 AI 拆成两条线。中台如果定位还是产中优先，先停，等共识。</p>
+<p>明天中午 12 点 40 自驾出发，两天外出。材料可以在路上改，共识没法在群里生。</p></div>
+  <div class="panel" id="diary"><p>快十点的时候，我把那段话发进群里。@了友第和健新，说刚跟候选人通了电话，也和 Summer 对过，这事不太适合定性成诚信问题，可以给他补材料和背调验证的机会，查清楚再定。</p>
+<p>白天群里已经有人回过一句，身份学历是诚信的根本，大厂一般这样就是拉黑了。话说得没错，我看了两遍，没马上回。</p>
+<p>电话是下午打的，六分四十七秒。他讲得很急，一直在解释自己不想被贴上不诚实、不可靠的标签，说到后面声音有点闷。我问他简历上那两段，远程实习到底做什么，融资是第几轮，他一条条答，对得上。他说小时候老家那边是人情社会，改一个出生日期要牵动党籍、档案、本硕学籍，就一直拖着，以前上学实习也没卡过，所以没意识到这件事这么大。系统里出生日期他填的是 98，身份证那边是如实的 93。他主动说可以回山西补出生证明和户籍材料。</p>
+<p>挂了电话我坐了一会儿。今天整天在做的事，是把复杂的东西讲成别人能认的样子。上午的汇报材料，营销中台一条线，AI 一条线，先有思路才让 AI 写。战略地图改成三层，把四个并列的主轴压下去，让第一眼就看得出谁在上面。这些活都是在替别人省力气，让他在三秒里抓住重点。</p>
+<p>群里有人演了一段对话。健新讲完，Boss 说听不懂，不想听；健新心里想的是你不懂我；Boss 又补一句，我为什么要懂你，为什么不是你讲得更让人懂。几十个字，我看完笑了一下，笑完觉得有点凉。这句话今天在我耳朵里响了一整天。</p>
+<p>上午还在改一段给汇报用的话。同一句写了两版，一版是探索当下可能汇报有限，一版是探索没法提前算清回报。差几个字，一版像解释，一版像承认。改到第二遍我才想清楚留哪个词。汇报材料里这种取舍比数据难写，数据可以核对，几个字只能自己扛。</p>
+<p>中午前后还听了一场素材中心的讨论。小林生影现在顶着十个部门左右的需求，都偏基础，业务自己又建了主图工作台、买家秀生成。有人问素材要不要打标，有人问数据回流到底连到哪儿去。听下来一个感觉，每个部门都在解决自己眼前那一段，把这几段连起来的活，没人干。</p>
+<p>下午跟 Cris 聊得挺硬。小林生影到底算产中的中台还是林氏的 AIGC 中台，数据回流解决什么问题，基建又解决什么问题，如果只服务产中、其他板块的场景不管，那还不如不做。我一连串问下去，最后说了一句，达成共识前先暂停。发完并不轻松。他也委屈，他觉得自己在做对的事，只是没人看见。这两件事挨得很近，他觉得没人看见，我也一直在说别人看不见。</p>
+<p>中间听过一场数仓的补充说明。调度系统八年前的，服务器八年前的，Oracle 11G 是二十年前的东西，只能靠年度结转顶着，业务想看两三年前的数据放不进去。说这话的人语速很平，我听着心里有点沉。我们每天催的那些数，卡在这些老机器上。</p>
+<p>晚上有一场述职，讲到今年很多事没做好，大家一直在加班，说不好意思，说争取再搞个烧烤。后来真去了，炭烧着了，有人点了首歌叫别开枪自己人。我坐在火旁边，白天的那些话还在脑子里转，火烤得脸热，风是小的。今晚二十五度，多云。</p>
+<p>明天中午 12 点 40 自驾出发，两天外出。我把电脑留在家，带 pad 和手机。有人问这样行不行，我说留在家跑 24 小时，比带在身上随时用更值。这话有点给自己找台阶，也是真话，我确实需要离开一下屏幕。</p>
+<p>走之前还有几件事挂着。经分会 AI 板块 12 月 8 日 18 点锁数，BPS 那几页要拿 11 月的材料重跑。周报周日 18 点前。他的材料等他补。</p>
+<p>炭快灭的时候，我想起下午那通电话里他说的一句，我不想背上这个。这句话很轻，我记住了。</p></div>
+
+  <div class="foot">
+    数据来自钉钉 AI 听记与聊天记录，自动生成于 2026-12-04 20:30。<br>
+    商业版 · 日记版已同步至 Notion Writing Projects。
+  </div>
+</div>
+<script>
+function sw(w){
+  var b=document.getElementById('biz'), d=document.getElementById('diary');
+  var t1=document.getElementById('t1'), t2=document.getElementById('t2');
+  if(w==='biz'){ b.classList.add('on'); d.classList.remove('on');
+    t1.className='tab on-biz'; t2.className='tab'; }
+  else { d.classList.add('on'); b.classList.remove('on');
+    t2.className='tab on-diary'; t1.className='tab'; }
+}
+</script>
+</body>
+</html>
