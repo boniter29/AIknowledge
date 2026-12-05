@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 2026年12月5日 · 周六</title>
+<style>
+:root{
+  --bg:#0e1014; --card:#161920; --line:#242833; --text:#d6dae2; --muted:#8b93a3;
+  --blue:#5b8def; --pink:#ef7f9d;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft Yahei",sans-serif;
+  font-size:16.5px;line-height:1.95;letter-spacing:.01em;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:720px;margin:0 auto;padding:34px 22px 70px}
+header{margin-bottom:26px}
+.kicker{color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:23px;line-height:1.5;margin:10px 0 6px;font-weight:600;letter-spacing:.02em}
+.dateline{color:var(--muted);font-size:13.5px}
+.tabs{display:flex;gap:8px;margin:26px 0 24px;border-bottom:1px solid var(--line);padding-bottom:0}
+.tab{
+  flex:1;text-align:center;padding:12px 6px;cursor:pointer;font-size:14.5px;color:var(--muted);
+  border-bottom:2px solid transparent;transition:.18s;user-select:none;background:none;border-top:none;border-left:none;border-right:none;
+  font-family:inherit;
+}
+.tab.active{color:#fff}
+.tab.active[data-p="biz"]{border-bottom-color:var(--blue)}
+.tab.active[data-p="diary"]{border-bottom-color:var(--pink)}
+.panel{display:none;animation:fade .25s ease}
+.panel.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.lead{
+  font-size:18px;line-height:1.75;font-weight:600;color:#eef1f6;
+  padding:18px 20px;border-radius:14px;margin:0 0 26px;
+  background:linear-gradient(135deg,rgba(91,141,239,.14),rgba(91,141,239,.03));
+  border-left:3px solid var(--blue);
+}
+.panel.diary .lead{
+  background:linear-gradient(135deg,rgba(239,127,157,.13),rgba(239,127,157,.03));
+  border-left-color:var(--pink);
+}
+p{margin:0 0 1.15em}
+strong{color:#f2f5fa;font-weight:600}
+.panel.biz strong{box-shadow:inset 0 -8px 0 rgba(91,141,239,.18)}
+.panel.diary strong{box-shadow:inset 0 -8px 0 rgba(239,127,157,.16)}
+.meta{color:var(--muted);font-size:12.5px;margin:0 0 22px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);color:#5f6673;font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">每日复盘</div>
+    <h1>一个岗位的收尾 · 十二分半</h1>
+    <div class="dateline">2026年12月5日 · 周六</div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" data-p="biz">商业复盘</button>
+    <button class="tab" data-p="diary">日记随笔</button>
+  </div>
+
+  <section class="panel biz on" id="p-biz">
+    <div class="lead">今天关掉的那个硬件工程师岗位，从头到尾没有一条理由是在说他能不能干活。</div>
+    <div class="meta">约 1200 字</div>
+    <p>12 月 5 日，一通 12 分半的电话，两个人，把这件事收到了终点。通话里讲得很直接，第一次面试之后 HR 那边就有疑问，疑问集中在求职动机和来公司的意愿程度上。另一条线索是年龄，材料上的年份对不上，对方说九三、九八这两个年份的差异他自己之前只知道会影响考博考公，没想到就业这一块也会受影响。两件事叠在一起，事情就进入了无法推进的轨道。公司一侧不是没争取，前天通话之后去找了 HRM，把话讲得很明确，这不能定性为诚信问题，每个人的情况不一样。结果没变。</p>
+<p>这条链的形状不难看清。候选人在面试里提到创业，这句话进了“稳定性”这一栏。稳定性存疑，问题就回到动机。动机可疑，就要去核材料。材料有一处对不上，整件事就有了一个可以结案的落点。四步，每一步单独看都成立，合起来指向一个跟岗位要求没有关系的结论。<strong>整个流程在处理的是“这个人可靠不可靠”，没有一环在处理“这个人能不能把这个岗位做好”。</strong></p>
+<p>而“可靠”恰恰是最难验证的一栏。人为什么来一家公司，只有他自己知道，这个答案还会随着待遇、家庭、市场行情变。用一次面试里的表达去固定一个变量，本身就是在赌。赌赢了叫看人准，赌输了叫招错人，中间那部分没人统计。</p>
+<p>今天读到的另一条材料在讲同一件事。Anthropic 的 Jared Kaplan 公开了自家的预训练 loss 曲线，说 loss 适合做研究预报，比总训练算力更能反映能力，因为算法进步很快。但单独把它当限制指标有三个缺陷，其中一个捕捉不到大规模强化学习带来的能力跃升，另一个是容易被钻空子。用人判断里的“动机”和训练里的 loss 是同一种东西，可观测，成本低，跟真正的目标只部分相关。代理量好用，因为能写进表格、能进入流程、能在会议室里被引用。也正因为它好用，它会慢慢取代目标本身。</p>
+<p>群里的那句话是今天唯一把判断讲全的地方。「我觉得他的思考和能力确实是比较拔尖的水平，但是过程中其实出现了太多的意外，包括他的求职动机表达等方面一直有一些疑虑。我也略有点遗憾」。前半句是能力判断，后半句是流程判断，中间那个“但是”就是这类决定真正的分界线。能力在这条线上没有投票权。</p>
+<p>后面同事回的是「好的 辛苦了 我周一也给他个正式的反馈」。这说明今天这通只是口头告知，正式的书面反馈要等到周一。一个人从“能力拔尖”到“下周一收到正式拒信”，中间隔着四天和一套签字流程。这四天没有任何产出，只保证流程干净。</p>
+<p>有一笔成本很少被算进去。让一个人体面地接受结果，公司一侧花了一次 HRM 沟通、两次通话，用户自己花了今天一整段时间。产出是一句“他也接受了也想通了”。这个产出是真的，但它不进任何报表。招聘的账面只记两件事，岗位还空着，候选池要重开。<strong>流程算得清“少招了一个人”，算不清“这条线消耗了谁的信任”。</strong></p>
+<p>如果要从今天留一条能用的东西，大概是这个。面试里问“你为什么想来”，得到的是准备好的答案。问“上一份工作你什么时候开始想走、因为什么”，问“如果一年后这个岗位变成另一件事，你还留吗”，得到的是条件。动机测不出来，条件问得出来。这两类问题在面试表上占的位置一样，含金量差很远。</p>
+<p>用户最后写的是「期待后续能找到更好的新同学吧」。这句话客气，也是许愿。更好的未必在池子里，而这个岗位缺人这件事，周一照样要在。</p>
+  </section>
+
+  <section class="panel diary" id="p-diary">
+    <div class="lead">十二分半</div>
+    <div class="meta">约 1300 字</div>
+    <p>今天周六。</p>
+<p>本来没什么事。上午把车费的账重新对了一遍。之前算是六趟九十块，漏了周四晚上和周五早上，改成八趟一百二。差三十块，来回核了两遍。这种账好算，错了就是错了，改过来就完事。</p>
+<p>然后是一通电话，十二分半。</p>
+<p>结果我早就知道了。前天已经跟他通过一次，通完就去找 HRM 说，这件事不能定性成诚信问题，每个人的情况不一样，他之前那些流程也没受影响，所以他不觉得是个大事，也就没提前提。这些我都讲了。讲完没有用。</p>
+<p>电话开头我先说的是「这个消息可能不是一个好消息」。说的时候我自己也知道这句多没用。坏消息加不加铺垫都是坏消息。他那边一直在说谢谢，说感谢我对他的一些欣赏，说他当时还躺在床上，看到消息就停下来回。他讲得很客气，客气到我不太敢接。</p>
+<p>后来他讲到年龄那件事。九三年、九八年，两个数字在材料里对不上。他说他之前只知道这会影响考博考公，没想到就业这块也会受影响。他说要先跟家里人沟通，再去开证明，试着改。我问了一句，改起来麻烦吗。他说估计有点麻烦，学籍那些备案怎么弄，他也还没搞清楚。</p>
+<p>这段我想了很久。一个人来面试，简历上一处年份不对，可能是很多年前随手填的，也可能不是。我不知道是哪种。我只知道这个年份今天变成了一个落点。前面关于动机、关于意愿的讨论，都需要一个落点才能收尾，这个落点正好合适。</p>
+<p>挂完电话我在群里发了一段话。「我已经跟刘晨阳反馈了。他也接受了也想通了。我觉得他的思考和能力确实是比较拔尖的水平，但是过程中其实出现了太多的意外，包括他的求职动机表达等方面一直有一些疑虑。我也略有点遗憾，期待后续能找到更好的新同学吧。」</p>
+<p>发出去之后我自己看了两遍。「他也接受了也想通了」这半句是我写的。他真的想通了吗。十二分半，从「特别感谢」到想通了，太快了。人在这种时候说想通了，多半是不想再往下谈了。我写下这句话，一半是给他留个体面，一半是给自己一个句号。</p>
+<p>同事回了一句，「好的 辛苦了 我周一也给他个正式的反馈」。</p>
+<p>周一。也就是说今天这通只是口头告知，正式的还要再来一次。今天他已经接受了一遍，周一还要再接受一遍。流程就是这样，每一环都要有人签，签到最后那一个字，事情才过去。</p>
+<p>我上午还想过 HR 那边的顾虑。一个做过创业的人来应聘岗位，面试里又提到创业，对方会想他待得住吗，会不会做半年又走。这个顾虑不算错。招人是有成本的，岗位空着难受，招进来三个月又走更难受。只是这个顾虑最后落到了一个具体的人身上，而他恰好是这批里能力最靠前的那一个。</p>
+<p>「略有点遗憾」这个说法我用了。遗憾这个字很轻，写进群里谁都看得懂，也不用谁负责。</p>
+<p>下午手机很安静。后来才知道今天有四条提醒没送进来，会话休眠把它们挡在外面了。日报、车费的晚间打卡、复盘，一条都没响。安静了一整天，反倒像故意的。</p>
+<p>今天还夹着这些，粤A3BL12，@珍珠说轩然的车要缴费，一条视频，一个「好了」，还有晚上那句「安全到家」。这些事离上午那通电话很远，中间隔着整个白天。</p>
+<p>我读了几条东西。Jared Kaplan 讲用预训练 loss 衡量模型能力，说这个指标有三个缺陷，其中一个捕捉不到大规模强化学习带来的跃升。黄仁勋在参议院被问了三小时，承认芯片走私存在但否认知情出售。千问的新模型上了 Hugging Face，一百万上下文。这些事比一个硬件工程师的去留大得多。可晚上坐在这里，我想的还是那十二分半。</p>
+<p>我在群里写「期待后续能找到更好的新同学」。写的时候就知道这句有点虚。更好的未必在池子里，而这个岗位周一还是空的。周一还有一次正式反馈要谈，谈完之后这件事才算真的结束。</p>
+  </section>
+
+  <footer>由 Hermes 生成 · 2026-12-05</footer>
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click', function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active')});
+    document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+    t.classList.add('active');
+    document.getElementById('p-' + t.dataset.p).classList.add('on');
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
