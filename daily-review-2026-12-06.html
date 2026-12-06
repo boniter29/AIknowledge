@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-06</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.06 周日</div>
+    <h1 class="title">每日复盘 · 2026-12-06</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>90</b><span>群消息</span></div><div class="stat"><b>1</b><span>AI听记</span></div><div class="stat"><b>78</b><span>听记分钟</span></div><div class="stat"><b>5</b><span>AI工单</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">谁负责关门</div>
+    <article><p><strong>一通七十八分钟的咨询给了别人一个答案，晚上五张工单和四份迟到的周报，把这个答案拿回来重新问了一遍。</strong></p>
+<p>上午十点四十九到十二点零八，一个人在两份工作之间摇摆。一家做国际旅游，五百多人，产研接近一百，AI 团队二十来个，新来的副总不到三个月，发现业务部门和产研部门互相听不懂。另一家叫起点智能，创始人从阿里云 P10 出来，卖的是解决方案。他的问题看上去是选岗位，实质是怕自己废掉，怕离开工程一线几年以后没人要。</p>
+<p>我给的建议是去业务侧。依据这一条最硬，AI 落地之前要把业务上下文萃取出来，把老师傅的手感变成 SOP，这件事 IT 的人坐在会议室里问不出来，只有业务的人自己知道现场长什么样。工厂里每台机器都通了电，履带不拆，整厂产出还是那么多。单点提效的账也算不回来，设计师从一百条视频做到一千条，电商那边只要五百条，多出来的产能不变成钱，成本还挂在账上。价值要从把某个环节做快，转到能不能把中间的环节直接删掉，让 agent 承接上游需求，人只做验收。</p>
+<p>晚上有三件事在同一个方向上给出证据，我没安排它们。</p>
+<p>订单货审群一天来了五张工单。AI 客服一张张接，问清现象，给方向，然后每一张后面都写一句我这边看不了实时单据，最后全部转给 chenxi。接单和分流已经交给机器，关门还在人手上。下午我刚好在部门群转过 Harrison Chase 的话，说工单系统是人和 agent 沟通的好载体。他讲得没错，只是没讲完，载体到了，签字权没跟上来。</p>
+<p>周报是第二件。十八点截止，十七点零一我发点名，六个人里四个在截止之后才交，最后一个二十点二十七。截止时间写在群公告里，它不会自己动手。</p>
+<p>第三件是 AI 路由的消耗日报。十二月五号是周六，净消耗两千四百七十七块，十九万次请求，二十九点七六亿 token，比周五掉了六成三。周末掉这么大幅度，说明这些调用多半跟着工作日的业务动作走。这是 AI 真进了流程的证据，也是压力，嵌得越深，一次断点的代价越大。</p>
+<p>回头看，两天前那场关于小林生影到底算产中中台还是林氏 AIGC 中台的争执，问的是同一件事。当时争的是能力边界，今天浮出来的是责任边界，谁在什么条件下可以宣布这件事完了。</p>
+<p>所以今天最值钱的判断最后落回我自己的账上。中台把通用能力当产品卖，溢价会一直掉，因为模型已经把通用能力做成了日用品。能卖出价的是最后一公里，场景里的验收标准、责任人、闭环条件。这三样写进流程，人的角色从催办变成签字，agent 才真接得住。今天这五张工单和四份迟到的周报，都是没人写这三样的结果。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">七十八分钟，两个人</div>
+    <article><p>十点四十九分开始，十二点零八分结束。七十八分钟，两个人。</p>
+<p>他要选两份工作。一家做国际旅游，五百多人，产研接近一百，AI 团队二十来个，去年今年都在融资，公司就在广州客运路那边。另一家叫起点智能，给的是解决方案岗，两轮面试过了，负责人意向很足，offer 还没正式发。他问得很具体，产品和解决方案这两个岗位，我到底怎么看。他还说对方 CTO 和 VP 挺认可他那套营销业务加 AI 的规划，这让他有点动摇。</p>
+<p>他把两家的差别讲得很细。讲到一半我听出来了，他怕的是自己废掉。他说去了业务部门，工程能力会不会生疏，以后跳槽拿什么跟人比。</p>
+<p>我给的答案很硬。先去把业务的上下文萃取出来，把老师傅脑子里的经验变成 SOP，这件事只有业务的人能干，IT 的人坐在会议室里问不出来。我说起以前见过的一种场面，外面的人讲了半个钟头，底下的业务同事一个个起身走光。工厂里每台机器都通了电，履带不拆，整个厂子的产出还是那么多，把履带拆掉重排流水线，这件事才值钱。他安静了一会儿，说这跟他原本的想法差得挺远。</p>
+<p>后半段聊工具。他说公司现在主要靠规则引擎搭流程，大模型只放在语义理解、判断和写文案这几个节点，等于给模型套上马具。我说我们试下来正相反，代码写得越多，agent 越笨，智能问数干脆让它自己连数据库写 SQL，比预先排好的流程好用。他愣了几秒，说这一条让他大跌眼镜。</p>
+<p>话说得越顺，我心里越清楚，这套话我自己也没有完全做到。</p>
+<p>下午三点四十四，我在部门群发了一段 Harrison Chase 的观点，工单系统看起来过时，其实是人和 agent、agent 和 agent 沟通的好载体。我配了一句，说这是过去二十四小时里最值得看的一手信源。</p>
+<p>晚上翻订单货审那个群，五张工单。AI 客服一张一张接，问得挺清楚，方向也对，有一条说先确认这单在京东后台是不是已经发货，再核推送日志。每一张后面都跟一句，我这边看不了实时单据。五张单最后都转给了 chenxi。</p>
+<p>Harrison Chase 讲的那三类用法，我们这儿只跑通了半段。接单、分流，这些是机器在做。关门还在人手上。</p>
+<p>五点多我还在群里点名催周报。十八点截止，十七点零一发的消息，交了的只有我和文鑫，剩下的一个一个 @ 出来。YIYI 十八点零五交，浮云十九点十一，米酒十九点二十六，Cris 二十点二十七。</p>
+<p>我没有生气。我只是发现，周报这条流程里也没有负责关门的人。截止时间写在群公告里，它不会自己动手。</p>
+<p>九点四十一，助手推来一条通知，说微信主动推送被会话休眠挡住了，近二十四小时零条没送到。零条没送到，它也认认真真报了一遍。我看完笑了一下。</p>
+<p>十点零一还有一条，是我自己让助手推的。今天两件事，给刘晨阳打个电话，黑客松的事发邮件说来不了。后面跟了一句，都是拖一天就多一层尴尬的事，上午先处理掉。</p>
+<p>推完我就去接那通七十八分钟的咨询了。到现在，那两件事还没办。</p>
+<p>十二点零八分，录音停在那儿。他最后说想约我线下见一面，我说好。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 · AI听记 · AI 路由消耗日报<br>由 Hermes 自动生成 · 2026-12-06</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
