@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>每日复盘 2026-12-07</title>
+<style>
+:root{
+  --bg:#0e1116; --card:#151a22; --line:#242c38;
+  --txt:#dfe6f0; --dim:#8d9aad;
+  --blue:#4f8cff; --blue-soft:rgba(79,140,255,.12);
+  --pink:#ff7eb6; --pink-soft:rgba(255,126,182,.12);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{
+  margin:0;padding:0;background:var(--bg);color:var(--txt);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:17px;line-height:1.95;letter-spacing:.01em;
+}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+.head{padding:8px 0 22px;border-bottom:1px solid var(--line)}
+.kicker{font-size:12px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase;margin-bottom:10px}
+h1{font-size:26px;line-height:1.4;margin:0 0 10px;font-weight:700}
+.meta{font-size:13px;color:var(--dim);display:flex;gap:14px;flex-wrap:wrap}
+.tabs{display:flex;gap:8px;margin:22px 0 6px;background:#11161d;padding:6px;border-radius:14px;border:1px solid var(--line)}
+.tab{flex:1;text-align:center;padding:11px 8px;border-radius:10px;font-size:15px;color:var(--dim);cursor:pointer;user-select:none;transition:.2s;font-weight:600}
+.tab.on.b{background:var(--blue-soft);color:var(--blue);box-shadow:inset 0 0 0 1px rgba(79,140,255,.35)}
+.tab.on.p{background:var(--pink-soft);color:var(--pink);box-shadow:inset 0 0 0 1px rgba(255,126,182,.35)}
+.panel{display:none;padding-top:26px;animation:fade .25s ease}
+.panel.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+p{margin:0 0 20px;color:#d3dbe7}
+p.lead{font-size:18px;line-height:1.85;color:#fff;background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,255,.04));border-left:3px solid var(--blue);padding:18px 18px;border-radius:0 12px 12px 0}
+strong{color:#fff;font-weight:700}
+#diary p{color:#e2d8e2}
+#diary strong{color:#fff}
+.foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:#66707f;line-height:1.9}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="kicker">Daily Review</div>
+    <h1>2026年12月7日 · 周一</h1>
+    <div class="meta"><span>6 场会 · 360 分钟</span><span>186 条消息</span><span>12 月第一个工作日</span></div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab b on" data-t="biz">商业复盘</div>
+    <div class="tab p" data-t="diary">日记随笔</div>
+  </div>
+
+  <div class="panel on" id="biz">
+<p class="lead"><strong>今天六场会、六个小时，几乎都在补同一件事。AI项目要过「价值证明」这一关，这一关要三样东西，可信的数据，讲得清的叙事，愿意背书的业务方，今天一天都在补这三样。</strong></p>
+<p>最刺的一句是老板说的，「你自报一下数据是对的吗」。他要近七天的用量，同事打开系统，明细一套、汇总一套，同一个数要在两套表里来回筛，筛到后面自己也不确定手上那份是不是最新。这句话问的是数字，答案落在别处，问的是这套数能不能拿去对外。同一件事下午在经营问答Agent那里又出现一次。Boss会问开放性问题，可PPT里的毛利和BI里的毛利不一样，谁也不敢让AI直接读PPT。会上定的是让数据部门把这些汇报文档转成校对过的Wiki，先把源头洗干净。晚上群里又在催提效案例收集表，要求每个案例写清AI产物和非AI产物的效率、成本变化。三个场景撞在同一处，AI跑得再快，最后一公里要落在一个没人敢签字的数字上，价值就停在PPT里。</p>
+<p>第二件是叙事。AI视觉的现状汇报被管理层当场打回，理由只有一句，听完不知道做完之后带来什么变化。要求改成痛点、指标、事项、效果四段，用大白话讲降本增效。九个专项拆得很细，最后收敛到两个场景，视频生产和拍摄摆场的资源调度，视频月产从150条往500条走。AIGC在会上的定位也清楚了，是继小林AI、林氏小龙虾之后的第三大技术基座，由小林生影抽象成共同底座。基座这个说法比「又一个AI项目」值钱，因为后面所有场景都要在这上面长。</p>
+<p>第三件是责任。月度会上有人追问复盘到底谁拎。最后定的是IT协调、业务方主导，IT把各条线拉齐，业务方讲价值。培训那边的结论类似，做成日历，三个月内每月一到两场，可以拉外部老师进来。案例收集表往各部门派。三件事动作不同，指向一致，把AI从IT的项目变成业务的能力。这一步比写代码难，写代码只要说服自己，机制要说服别人。</p>
+<p>往回看一周，团队周报的主线是从建机制转到收口。12月2日把2027年的主战场收敛成软件工程、产品研发、拍摄摆场三条，白皮书把提效场景从16条压到6条。今天继续收，收的东西换了一层，从收范围变成收口径和收责任。收范围靠自己判断，收口径要数据部门配合，收责任要业务方点头。</p>
+<p>背景数字放在一起看更有意思。工单存量积压1125个，线上营销295个居首，研供、数据、内控都在150上下。11月桌面工单883单，同比降了三成。需求在往下走，对AI项目的价值证明反而更严。11月补立项8个AI项目，其中2个还没走完流程。物料编码打标报上来一笔账，单张一毛，存量五万多张，已跑一万五千张花了一千，全跑完还要两千左右，希望先开额度。两千块在别的月份不算事，在要证明价值的月份，它得先回答一个更硬的问题，这一毛钱一张比人工便宜多少。上午群里那句「被健新压力死了」，压的也是这个，表本身不难填，难的是每个案例都要把以前的耗时和成本摆到纸面上，一摆就露馅。</p>
+<p>明天上午部门周会，主题是纠偏这段时间关于AI落地价值和推进路径的共识。周三下午五点还有一场快闪分享，五个题目，从多Agent协同讲到AI资讯获取。两场要讲的是同一件事，怎么把价值讲得让人信。今天这六个小时，等于把讲不清的地方全被问了一遍，题库已经在这里了。</p>
+  </div>
+
+  <div class="panel" id="diary">
+<p>十二月的第一个周一，雨从早上就下起来。出门前看了天气，湿度九十一，二十四到二十九度，我还是没带伞。到楼下的时候雨不大，落在头发上一层水汽，像没干的汗。早上坐的是洁敏的车，这个记下了，小提晚上问起的时候我还没回。</p>
+<p>九点第一个会，AI视觉的规划会，在四楼文印区。开到一半有人问，这个做完之后到底带来什么变化。会议室静了两秒。我在讲链路和推进节奏，讲九个专项的节点怎么排。他问的是哪笔钱会少花，哪个岗位的人可以不加这个班。这两件事之间隔着一段路，我那天没走通。</p>
+<p>十点半是90天SOP的月会，十一个人。会里又有人问了一遍，复盘谁来拎。这个问题问得比第一个更狠，它在问，这个项目出了成绩算谁的。最后落的是IT协调、业务方主导。我听着，觉得合理，也觉得难。</p>
+<p>中午那场更直接。老板让我把近七天的数据自己报一遍，再跟他手上的对。我打开系统，明细一套，汇总一套，同一个数要在两套表里来回筛。筛到后面我自己也不确定手上这份是不是最新。老板没发火，他只是把截图发过来，问了一句，你自报一下数据是对的吗。这句话我记了一下午。</p>
+<p>下午聊经营问答Agent，又绕回同一个地方。PPT里写的毛利和BI里的毛利不一样，谁也不敢让AI直接读PPT。会上的结论是让数据部门把这些汇报文档转成校对过的Wiki，先把源头洗干净。这份活要花不少时间，一天两天做不完。但它决定后面所有问答可不可信。</p>
+<p>中间花了半小时跟钉钉客服。我往群里发的HTML文件，发出去就变成一张链接卡片，小龙虾读不了。客服说是客户端的展示设计，原始文件还在，从群文件入口能下。我问那为什么卡罗发出去就是普通文件，对面没答上来。这事很小，可它卡的是同一件事，材料传不过去，后面所有的整理都白做。</p>
+<p>一天六个会，六个小时。中间我两次从四楼走到另一栋楼，路上手机一直在响。健新在群里催提效案例的表，我回了一句被健新压力死了，发完自己笑了一下。表不难填，难的是每个案例都要把以前的耗时和成本摆到纸面上，一摆就露馅。</p>
+<p>散会后我改了一会儿金峰会的PPT。矩阵有了，格子没对齐，上下差几个像素。这种活本来不该我看，但改到这里的时候脑子最静。</p>
+<p>晚上八点多，小提问今晚坐不坐车。我还没回。桌上那份11月汇报的PPT还开着，第几页该补什么数据我记在便签上。群里在问团建，说这周可能下雨，两个备选都在户外，露营的体验会差一些。我说都可以。有人开玩笑说想谋害我的周五下午，我回了一句感觉好危。</p>
+<p>周三下午五点还有一场分享，一个小时，五个题目，多Agent协同、AI天地改版、初级AI原生组织、AI资讯获取、AI视频解码。我没打算做PPT，准备直接开界面录屏。珍珠问要不要走林氏大学的正规流程，我说做成快闪吧，不用太复杂地准备材料。</p>
+<p>不做材料还有个说不出口的原因。今天被问了一整天的然后呢，轮到我自己站到台上，这句话得先自己想明白。</p>
+<p>回到家，小猫在门口等着啃我的手，两个月大，皮得很，还没找到人领养。我坐着让它啃了一会儿。</p>
+  </div>
+
+  <div class="foot">
+    数据来源 · DingTalk AI听记 6 场会议 / 单聊 186 条 / 日程与待办<br>
+    生成于 2026-12-07 20:31 · Hermes
+  </div>
+</div>
+<script>
+var tabs=document.querySelectorAll('.tab');
+tabs.forEach(function(t){t.addEventListener('click',function(){
+  var k=t.getAttribute('data-t');
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+  document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+  t.classList.add('on');
+  document.getElementById(k).classList.add('on');
+  window.scrollTo({top:0,behavior:'smooth'});
+});});
+</script>
+</body>
+</html>
