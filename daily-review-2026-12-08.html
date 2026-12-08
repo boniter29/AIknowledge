@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-08</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.08 周二</div>
+    <h1 class="title">每日复盘 · 2026-12-08</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>164</b><span>聊天消息</span></div><div class="stat"><b>10</b><span>AI听记</span></div><div class="stat"><b>293</b><span>听记分钟</span></div><div class="stat"><b>9</b><span>@提及</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">价值要能被复核</div>
+    <article><p><strong>今天十场会最后都收到同一句话上，给 AI 干的活装一把别人能复核的尺子。</strong></p>
+<p>上午周会传达月会。建新那几条先摆出来，白皮书要把事情讲清楚，不要搞太复杂，大家力往一处使。落到部门，是给管理层汇报 AI 落地价值时换一套说法，用效率、成本、质量三类体感数据，把技术语言压下去；立项材料收成一页纸，背景与冲突，价值，单场景的 before/after，推进计划。</p>
+<p>这条要求连着资源。上周五团建那个下午，一群管理者坐一起排每条业务线最重要的三件事，排完各自拿去要资源。价值讲不清的项目，位置往后排。</p>
+<p>于是今天部门最耗时的活儿变成催一张表。战略复盘那张信数提效价值与标杆案例收集表，产物类型、耗时变化、成本变化三列还没填满，我挨个@过去，yaya 缺产物类型，浩星还差四处，蛋黄缺耗时，秀洁、艺松、车仔、卡罗停在「暂无」，轩然那边空着的更多。给的退路是先拍个体感数据，粗估也行，实在算不清写「暂无法核算」加一句原因。</p>
+<p>填表真正的难处是口径。同一天里有人说耗时减少，我得补一句按单次任务算，别按月度汇总。健新举过例子，小林 AI 一次回答是交付产物，产品立项书也是交付产物。这句话把横向比较立住了，也说明前面填进去的东西有多乱。</p>
+<p>还有一场只有四分钟的会，讲 IT 工具项目的考核指标。一个工具要不要背经营指标，没争出结果。运营动作本来可以脱离工具去做，把客单价差一个点记在工具账上，回头问它怎么提升，答案只剩用得多一点。尺子没找对，考核会把工具推向凑数。</p>
+<p>下午几场都在为 12 月 11 日的经分会演示收口。经营问答的路径定了。看数先问 BI 和 MCP，实时数据在那边，BI 没有的再进知识库。知识库按 1 到 10 月的经分材料拆成分主题的 Wiki，不走全量转 Markdown 那条重路。归因和洞察靠这三样拼出来。分工清楚了，压力也清楚了，Wiki 的清洗质量决定 11 号能演示到什么程度，何南和车老师这两天要把经营分析的 Skill 打磨到能过评测。</p>
+<p>同样的压力在别的项目上换了面孔。导购助手那场立项会，前两周项目价值已经被质疑过一轮，今天谈的是怎么把培训和推广铺下去，先拉会培训，半个月到一个月后看数据，有问题再挑重点到店。海外业务那场讲需求管控，客户要改设计，我方能拿出的理由是这套设计照着竞品做、找设计师重做过、当初大家都同意，现在没有设计师了，改完能不能见效也是未知。两件事都在同一个地方卡住，拿不出成本与效果的对照，讨论就只能靠语气和坚持。</p>
+<p>周会里还有一段讲协同。AI 视觉有段时间资源不固定，小红书那边技术没进来，事情就推不动。业务在变，资源也在变，靠人情协调不稳，提议改成项目制加半月迭代，月初建迭代，让对方排期，排期进版本，再按版本交付跟进。会里有人当场指了一句，里程碑能约束已经在流程里的人，对德彬、海文这一层约束有限。这话要记住，机制管得住排期表，管不住不在表上的人。</p>
+<p>最后一场最长，业务域架构梳理，L3 十四个、L4 七十九个，讲到最后落在在线化率和层级颗粒度上。这两个词跟上午那张表是一件事的两头。上面要的是能看懂的价值，下面要的是能对齐的口径，中间缺的那层，接下来两周要补。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">头顶的电钻声</div>
+    <article><p>404 会议室的电钻隔十几分钟来一次，就在头顶，响一两段又停。轮到伙伴讲的时候声音被盖过去，我把椅子往前挪了挪。散会后给砚秋发消息，说这声音大到听不清，不是持续的，过一会儿突然来一下。她回说去看。再后来就没有了，大概楼里在搭脚手架。</p>
+<p>早上的周会在 511。我把前一天月会的内容转给团队，讲成四步，背景和冲突，价值分效率、成本、质量，解决方案落到单场景和它的 before/after，最后是推进计划。这四步是上周五团建那个下午之后理出来的。那天一群管理者排每条业务线最重要的三件事，我坐在下面想，讲不清价值的项目，接下来一年会很难过。</p>
+<p>下午基本在催表。一个个@过去，yaya 缺产物类型，浩星还差四处，秀洁、艺松的成本变化是「暂无」，我让他们拍个体感数据，粗估也行。写到「下班前方便的话填一下～」，那个波浪号我停了一下。话说轻了没人动，说重了就成了考核。</p>
+<p>卡罗说她的项目还在试点，我回她先给个大概，能算清的算清，算不清写一句原因。轩然那边空着的更多，我一条条列出来，怕她看不出重点。</p>
+<p>中间插进来小法，她想把林氏小龙虾拉进钉钉群，不会操作。我发了指引截图，跟她说弄不成就来座位，我教你。过了会儿她弄成了。几分钟的事，对她是头一回。</p>
+<p>还有一场导购助手的立项会，八个人，谈的是培训怎么铺下去。先拉会培训，半个月到一个月以后看数据，有问题再挑重点到店沟通。会里有人嘀咕，每个表格都不能预览，还得下载。这话跟立项无关，听着还是刺耳。</p>
+<p>最长那场是架构梳理，一个半小时，六个人。说是今年最后一次交作业，有人进门就笑，说大家都把浑身解数使出来了。投影上的表拉得很长，L3 十四个，L4 七十九个，讲到覆盖度，红黄绿铺了半屏。有人问颗粒度够不够细，回答是现在只分两个等级。</p>
+<p>还有一场跟德彬聊千问那套数字工程。他们讲的数字分身有七要素，岗位、目标这些，用来自动生成汇报和个人上下文。他之前没怎么整明白，说想一起看看。聊到一半我发现两边关注点不一样，他在搭一个人的本体，我想的是几个 agent 怎么共享上下文，怎么把项目往前推。约了明天再细聊。</p>
+<p>傍晚六点多 Nicole 来问 ChatGPT 登录的事，我说已经走了，回头让薯条去帮她。她那个账号要邮箱验证，我没法在电话里替她弄。</p>
+<p>口径那句我说了两遍。耗时减少按单次任务算，别按月度汇总。健新举过例子，小林 AI 一次回答算交付产物，产品立项书也算。这话一出，前面填的那些数字才勉强能摆在一张表上。</p>
+<p>阿飞先走了，我打了顺风车。南海下了一天阵雨，出门时地面还是湿的，车里没开灯。路上翻 swyx 写的 NeurIPS 现场笔记，投稿比去年多四成多，两三成论文被标出很高的 AI 参与度，研究重心从强化学习回到架构和预训练。这跟我今天做的事隔得很远，看的时候反而松了一点。</p>
+<p>到家又翻了两眼 BayHack 那十条灵感。第一条是给对象拍部恋爱微电影，婚庆报价一万一部。这类东西离我的日常很远，我留着，是想着明天交上去的材料里，最好有一两句来自会议室之外。</p>
+<p>十一点前把手机扣在桌上。明天上午十点，千匠的人来。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 · AI听记 · 日程<br>由 Hermes 自动生成 · 2026-12-08</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
