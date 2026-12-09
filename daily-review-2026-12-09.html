@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-09</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.09 周三</div>
+    <h1 class="title">每日复盘 · 2026-12-09</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>270</b><span>聊天消息</span></div><div class="stat"><b>9</b><span>AI听记</span></div><div class="stat"><b>199</b><span>听记分钟</span></div><div class="stat"><b>17</b><span>@提及</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">1508 人天换成三个百分比</div>
+    <article><p><strong>今天把 1508 人天换成三个百分比，AI 视觉这个项目才算有了立项的样子。</strong></p>
+<p>这句话昨天还说不出来。上周五战略地图评审，第一次看到材料的人说有点复杂、不聚焦。昨天周会传达月会，健新说白皮书要把事情讲清楚，不要搞太复杂。今天上午新哥临时拉了个群，把别家的汇报材料翻出来，讲法简单，人效提升 60%，预测收益多少，一眼就懂。会上有人说，人家很简单的把这事情给讲清楚了，我们家太复杂。三天三个场合，同一句话换了三种说法。</p>
+<p>下午那场二十六分钟的立项会，把这句话落到了数字上。AI 视觉跑了几个月，材料上写着 1508 人天。会里有人直接说这个数没有概念，一千多人天是内部账，听的人不知道是大还是小。提数字的人换了一套，提效 30% 到 40%，降本 60%，质量按 80% 交付，又补了一句，这几个数是用来测算效果的，别当硬性考核，数字可以保守一点。</p>
+<p>保守这两个字值得记住。人天是投入，投入只会被追问回报。百分比是承诺，承诺会被拿去验收。一个项目从证明自己花了多少，走到承诺别人能省多少，位置变了，风险也跟着变了。质量那块另一个人拆成三个维度，生产内容的审美和视觉，交付出去的效果，AI 介入之后质量本身变了多少。拆得越细，越说明这个数不打算含糊过去。</p>
+<p>这个项目立项已经延期过一个月。当时的原因讲得很清楚，没有产品方案就推不出功能范围、里程碑和人力，材料环环相扣，一个人写不出来。今天没有先去补材料，先把口径定了。顺序反过来了，先想清楚拿什么数去汇报，材料才有骨架。</p>
+<p>两分半的一场会讲的是另一面。小灵 AI 过拟合，训练数据覆盖的场景有限，在这一套评分上跑得很高，换个场景就歇菜。会里有人说这是架构的差别，小龙虾那套更先进，小灵是自研。技术上的差距可以认，口径上的风险不能藏。30% 是在视觉这一个板块算出来的，先聚焦打深做透，换到别的链路能不能复现，现在没人敢保证。</p>
+<p>取数路径那场争了十一分钟。先走 BI 还是先走知识库，BI 的数据实时、最准，但范围不全；知识库覆盖全，汇总口径却不一样，有人担心风险。最后落在一个条件句上，如果能确保数据是 OK 的，先走哪条都不影响。这句话把责任交回给做数据的人。承诺立起来之后，兑现的压力落在 Wiki 的清洗和评测集上，离 12 月 11 日的演示只剩两天。</p>
+<p>摆场项目也在问同一个问题。三分钟的会，十个节点，明年要把整条链路打通，新零售是明年的重点。有人问优先级高不高，价值大不大，回答是价值大。紧接着谈到资源，数字化那边说你们直接来搞也行，我怕我们资源不够聚焦。这话不软。明年的位置现在就在排，排位置的依据还是今天在改的这套口径。</p>
+<p>人才这条线上，同一件事换了个形式。五十二分钟的候选人沟通，对方手里有个大厂的 offer，条件不差。她说薪资到一定程度之后就不是最大的考虑，更在意跟认可的人一起干认可的事。这种话听着舒服，落不到纸上。收尾是把这件事变成流程，人先进来，试用期重点看诚信，结束前联合 HR 做一次评估。认可要落成流程，才留得住人。</p>
+<p>傍晚那场内部培训照常开。五个场景，Human on the loop，前端视觉，初级 AI 原生组织，AI 资讯，AI 视频。会议室临时被占，群里先发 519，后来有人说是 601。对同事讲的是能做什么，对老板讲的是省了多少，同一件事两种语言，今天两边都讲了一遍。</p>
+<p>后天上午经分会。演示能不能过，不看讲了多少条链路，看那几个百分比站不站得住。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">兜不住</div>
+    <article><p>兜不住</p>
+<p>电话打了五十二分钟。她说，这是她求职这段时间最难受的时候。</p>
+<p>我跟她说，你今天给我发消息的时候，我还是缓了很久。这话是真的。她发来的那段话写得很清楚，美团那边条件不差，成都，大厂，待遇和 title 都摆在那里。她自己也在纠结。</p>
+<p>她在电话里讲这两年，几份工作都是自己主动离职的。她说跟以前的领导、同事一直有联系，还有那种职场发小，人现在在不同城市，想起来还是感恩。讲到选工作，她说薪资到一定程度之后就不是最大的考虑，更在意跟认可的人一起干认可的事，干自己喜欢的事。她也说，对我们落地的情况是认可的，所以才更纠结。</p>
+<p>挂了电话，我在群里跟 Summer 和友第说，聊了一个小时，冰蕾补充了很多信息，打算再考虑半天给我们答复。</p>
+<p>另一头是刘晨阳。这几天我一直有点难受，主要是对他有点惋惜。周六给他反馈之后，他也很惋惜。这两个人都是我在一个 AI 社群里发招聘时递过来的简历，在那之前找了几十份，几乎没有能达到他俩一半水平的。我给友第写，如果说之前找到的候选人是三十分，这两个人该在七十到八十分。刘晨阳的理论水平甚至在冰蕾之上，冰蕾强在职场经验。</p>
+<p>我写了一句，每天早上上班我都惋惜一遍，真情实感的。</p>
+<p>太难了啊。我真是能努力的地方，我都在努力了。</p>
+<p>白天另一头，会照开。下午那场立项会二十六分钟，AI 视觉的材料上写着 1508 人天。会里有人说这个数没有概念，一千多人天，听的人不知道是大还是小。换成提效百分之三十到四十，降本六十，质量按八十交付，同样的事立刻有了分量。提数字的人补了一句，数字可以保守一点。</p>
+<p>保守这两个字我记住了。报出去是要被验收的。</p>
+<p>还有一场两分半，讲小灵 AI 过拟合。训练数据覆盖的场景有限，在这一套评分上跑得很高，换个场景就歇菜。散会我在想，面试也是在有限的场景里打分。</p>
+<p>经营问答那边还在争先查 BI 还是先查知识库，五个人争了十一分钟，最后落在一句，能确保数据是对的就行。</p>
+<p>五点有我的课。会议室临时被占，群里先发 519，后来有人说是 601。我在群里问，等会是哪个会议室呀。有人回，哦哦，这里写的 601 哈哈哈哈。最后就在 601。课讲五个场景，Human on the loop，前端视觉，初级 AI 原生组织，AI 资讯，AI 视频。来的人比报名多，视觉那边也有同学过来。上午讲省了多少，晚上讲能做什么，两套词，都是我在说。</p>
+<p>中场休息，我把咖啡打翻在五楼中部的沙发区。跟行政说，帮忙叫一下阿姨。</p>
+<p>群里下午在争远程工具，飞连，UU，要不要报备。我说了一句，一旦你们谁会话被劫持，出了事情兜不住。</p>
+<p>后来跟新哥说了刘晨阳的事。他说可以进。我把这句转给友第，有风险的话，进来之后联合 HR 重点关注诚信问题，试用期结束前做一个评估。</p>
+<p>晚上翻手机，BayHack 那十条灵感里第一条是给对象拍恋爱微电影，婚庆报价一万一部。又翻到 AIHOT 日报，Google 发了 Nano Banana 3，主打精确编辑和分层控制。这些离今天的事很远。</p>
+<p>后天上午经分会。明天还得把那几个百分比再核一遍。</p>
+<p>明天早上上班，大概还是会惋惜一遍。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 · AI听记 · 日程<br>由 Hermes 自动生成 · 2026-12-09</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
