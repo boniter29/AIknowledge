@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日复盘 · 2026-12-10</title>
+<style>
+:root{--bg:#0e1116;--card:#161b23;--line:#232b36;--txt:#e6e9ef;--dim:#9aa4b2;
+--blue:#4f6ef7;--blue-soft:rgba(79,110,247,.13);--pink:#f472b6;--pink-soft:rgba(244,114,182,.13);}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--txt);
+font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+.kicker{font-size:12px;letter-spacing:.18em;color:var(--dim);text-transform:uppercase}
+h1{font-size:25px;line-height:1.35;margin:8px 0 4px;font-weight:700;letter-spacing:-.01em}
+.sub{color:var(--dim);font-size:13px;margin-bottom:22px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.stat b{display:block;font-size:19px;line-height:1.25;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;background:var(--card);border:1px solid var(--line);
+border-radius:14px;padding:6px;margin-bottom:22px;position:sticky;top:8px;z-index:9}
+.tab{flex:1;text-align:center;padding:10px 6px;border-radius:10px;font-size:14px;
+color:var(--dim);cursor:pointer;transition:.18s;font-weight:600;border:none;background:none;font-family:inherit}
+.tab.on{color:#fff}
+.tab.on.biz{background:var(--blue)}
+.tab.on.day{background:var(--pink)}
+.panel{display:none}
+.panel.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.lead{background:var(--blue-soft);border-left:3px solid var(--blue);border-radius:10px;
+padding:16px;font-size:18px;line-height:1.7;font-weight:650;margin:0 0 22px}
+p{margin:0 0 17px;color:#d7dce5}
+.beat{font-size:17.5px;color:#fff;font-weight:600;margin:24px 0 18px}
+.panel p:first-child{margin-top:0}
+.foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);
+color:#5f6a7a;font-size:12px;line-height:1.7}
+@media(max-width:430px){
+h1{font-size:21px}
+.stats{grid-template-columns:repeat(2,1fr)}
+.lead{font-size:16.5px}
+body{font-size:15.5px}
+.beat{font-size:16.5px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Daily Review</div>
+  <h1>四场会，四个多小时，没一场在谈能不能做</h1>
+  <div class="sub">2026年12月10日 · 周四 · 佛山顺德</div>
+
+  <div class="stats">
+    <div class="stat"><b>4</b><span>场会议</span></div>
+    <div class="stat"><b>280</b><span>分钟录音</span></div>
+    <div class="stat"><b>10</b><span>条 @我</span></div>
+    <div class="stat"><b>2900</b><span>用户 / 月活不足 2k</span></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab biz on" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab day" onclick="sw('day')">📝 日记</button>
+  </div>
+
+  <div class="panel biz on" id="p-biz">
+    <div class="lead">今天的四场会没有一场在讨论AI能不能做，全都在讨论怎么接上去。</div>
+    <p class="">上午十点那场AI视觉专项共识会，六十分钟，七个人。小林生影的定位变了，从一套给视觉部门提效的工具，改成AI能力中台，画布编辑和节点化流程两条腿走路。项目写了四个目标，组织能力、效率、成本、质量。质量那条写得最实，AI交付的内容要稳定在人工水平的八成左右。</p>
+    <p class="">八成是个承诺。写进立项书，年底就要拿它对照。前面梳理的四十多个流程节点，哪几个能被AI接走，都得围着这个数字重新排优先级。价值链也重画了，拍摄摆场、图片生成、视频生成三个场景。过去必须人工实拍才能交付的活，现在人加AI或者纯AI来做。买家秀一套三张、多套模板不一样、尺寸图要分电商通用图和客服全尺寸图，这些细节在会上一项项过。</p>
+    <p class="">这套转向的分量藏在衡量标准里。一旦按中台写，考核就从做了多少功能变成多少条业务线真的接进来用。所以这场会大半时间花在三件事上，数据能不能从运营那边回传点击、能力怎么并进素材库、客服的图跟电商的图要不要拆开做。全是接口。</p>
+    <p class="">下午两点到四点，林氏小龙虾内部培训，一百一十三分钟，三个人。文鑫讲了六个场景，早上把待办按优先级排好，被拉进一个几百条消息的陌生群先读懂背景，找一个月前谁提过要拉谁，把散在私聊和群里的用户反馈汇总成表，月度汇报PPT，原型评审的改动点整理。他给PPT打分很实在，第一版五六十分，聊半小时到八十分，能交差。</p>
+    <p class="">他对产品定位的那句话说得很准。省时间只是副产品，他要的是精力，把每天一两个小时的信息处理压到几分钟，好去做判断和管理。</p>
+    <p class="">Skill 是这套逻辑的机关。模型输出不确定，人就把自己的做法沉淀成一份说明书，下次直接引用，还能迭代版本、分享到技能广场。他在会上让所有人现场改一个技能再分享到培训群验收，这一步设计得比讲功能有用。</p>
+    <p class="">然后晚上七点四十三分，卡罗在群里说，这同学慌得要命，明天他们管理层例会，资料还没做，龙虾又罢工了。heven 查下去是 sqlite 损坏。同一个时段另一个群，薯条说回复又变成没有具体内容，德彬查到是腾讯那边返回异常，heven 判断网关那台机器 CPU 飙到百分之百，触发了自我保护，十分钟扫一次。</p>
+    <p class=" beat">白天刚把一百多分钟的依赖讲出去，晚上就有人撞上故障。两件事隔了不到六个小时。</p>
+    <p class="">同一天中午，文鑫把口径改了，内部办公AI工具这个说法换成内部AI工具，小林AI和龙虾加起来，不算重叠都没两千月活。我补了一句数据，用户数两千九，月活不到两千。</p>
+    <p class="">这个差额比今天任何一场会的结论都硬。两千九百人装了，九百多人没在用。技能广场在培训现场打开是零，几位同事的客户端还停在很旧的一版。一边在讲中台和技能分发，一边分发管道本身没通。</p>
+    <p class="">德彬在白皮书筹备群给了2026年IT产研效率指标，按创建年份口径归集，整体提效百分之二十，中位数百分之二十八。他顺手扔了个反例，有个需求挂了三年还发布上线了，严重拉高了交付时效。这两个数字要放在一起看才有意义，平均数永远比中位数好看，中位数才告诉你一半人落在哪儿。</p>
+    <p class="">下午四点半，六个人分十二章读《Evals for AI Engineers》，今天先读前六章，三十分钟读，十五分钟画图，Cris 做了中英对照带笔记功能的文档。这是今天唯一一件不产出功能、只产出判断力的事。评测是模型选型的地基，没有它，换一次模型只能靠体感，切 Gemini 还是留 GPT 就得靠开会争。</p>
+    <p class="">接下去两三周要打的不是再讲一遍场景。技能广场是零、网关CPU打满、sqlite 崩、MCP 要开只读从库每月多花六百三、任务下发还在找机器人怎么发、立项框架还得跟业务侧对一遍。这些活跟模型能力无关，全在接入和可靠性这一层。</p>
+    <p class="">培训已经把使用面铺开了，底下的管道还停在能跑就行。这道时差不会自己消失，它会以某个人明天开会资料没做出来的形式，落到具体的人头上。</p>
+  </div>
+
+  <div class="panel day" id="p-day">
+    <p class=" beat">十五点零七分，盖盖发来一句，哥！有没有一张合照可以先给，我们先输出一下封面。</p>
+    <p class="">我在会议室，屏幕上一串没回的消息。推文十七点要发，首尾各一张合照，前面那张要周年庆那种正式些的，最后一张要团建的、偏开心的。</p>
+    <p class="">我在部门群发了一条，征集所有人有没有我们团队的一些讨论、工作的照片、开会啥的，急急急。发完盯着那三个急字看了两秒。一个做AI产品的人，一天里最急的事情是找照片。</p>
+    <p class="">珍珠翻了周年庆的大合影发过来，说1024那次拍得不行。轩然说照片有，但都模糊了，让人去摆拍一下。尹英在两张UI截图里帮我挑，说标题栏不太一样，有一张可以切换颜色。樱花把小程序介绍截图发来，问是不是要一张张给，我说提炼两三张就行。</p>
+    <p class=" beat">十七点二十一分，盖盖说已排完，谢谢哥，五点半大群见。</p>
+    <p class="">这件事占了我下午最碎的那一个多小时。中间夹着培训、夹着几个群里的追问，手机在桌上一亮一亮。现在回头看，它跟今天其他所有事是同一个形状，别人有个东西要，我把它接过来，再分给能给的同事。</p>
+    <p class="">早上八点五十六，Cris 说那份视觉立项汇报的材料就差三个项目案例，她不确定自己的框架跟业务侧想要的差多远，听说超哥已经跟慧姐讲过一版白皮书，想拉个群对一下。我早上跟她说过，要是他们组对规划没疑问，这会就不用再开。</p>
+    <p class="">九点，嫣嫣问还没到吗，我说到了，刚才去711买东西。她说你电脑经常在线，无法辨别你在与不在。上班的头十分钟大概都是这种话。</p>
+    <p class="">下午两点，林氏小龙虾的培训。文鑫讲了一百一十三分钟，我在下面听，边听边往手机上记改法。我给他提的第一条是故事感，直接讲一个AI产品经理的一天。例子是我自己举的，今早群里有十条消息，水滴发给我的话跟机器人似的，很难看。</p>
+    <p class=" beat">拿自己当反面教材，台下有人笑。这句比讲十个功能点都清楚。</p>
+    <p class="">他讲PPT那段很实在，第一版五六十分，聊半小时到八十分，能交差。他还说了一句我记住了，这东西的价值是保护精力，把每天一两个小时的信息处理压到几分钟，好去做判断。</p>
+    <p class="">晚上七点四十三分，卡罗在群里说，这同学慌得要命，明天他们管理层例会，资料还没做，龙虾又罢工了。八分钟后 heven 说是 sqlite 损坏，让先重启，不行重装。</p>
+    <p class=" beat">白天刚讲完一百多分钟的依赖，晚上就有人卡在这儿。</p>
+    <p class="">我盯着那两条消息看了一会儿。那个同事我不认识，可我知道她今晚的心情。明天上午的会，资料从零开始做，唯一的指望刚刚崩了。</p>
+    <p class="">中午文鑫还说过一句，内部办公AI工具这个口径要改，小林AI和龙虾加起来，不算重叠都没两千月活。我补了用户数，两千九。两千九百个人装了，真正在用的不到两千。</p>
+    <p class="">这个差额里有那位同事。她装了，她用了，她在最需要的时候撞上一个 sqlite 错误。</p>
+    <p class=" beat">二十点二十四分，洁敏发来一句，水滴，我好了。</p>
+    <p class=" beat">我回，好的。</p>
+    <p class="">收拾东西下楼，广南快速路这个点还顺，四十分钟到家。今天四场会加起来四个多小时，我自己发出去五十来条消息，最长的那条是早上那份协同待办。最急的一件是照片，最要紧的一件可能是一条没人注意的报错。</p>
+  </div>
+
+  <div class="foot">
+    数据来源：钉钉 AI 听记 4 场（280.2 分钟）· 当日全量聊天记录 · @我 信号 10 条<br>
+    Hermes 每日复盘 · 2026-12-10
+  </div>
+</div>
+<script>
+function sw(k){
+  var ps=document.querySelectorAll('.panel'), ts=document.querySelectorAll('.tab');
+  for(var i=0;i<ps.length;i++){ps[i].classList.remove('on');ts[i].classList.remove('on');}
+  document.getElementById('p-'+k).classList.add('on');
+  document.querySelector('.tab.'+(k==='biz'?'biz':'day')).classList.add('on');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
