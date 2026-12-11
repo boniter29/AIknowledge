@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日复盘 2026-12-11</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body {
+    background:#0b0d11;
+    color:#d7dbe2;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.9;
+    font-size:16px;
+    padding:0 0 60px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+  header { padding:44px 0 22px; }
+  .date { font-size:13px; letter-spacing:2px; color:#6b7280; text-transform:uppercase; }
+  h1 { font-size:26px; font-weight:600; margin-top:10px; letter-spacing:.5px; color:#fff; }
+  .sub { margin-top:10px; font-size:13px; color:#7c8494; }
+  .tabs { display:flex; gap:8px; margin:26px 0 24px; }
+  .tab {
+    flex:1; text-align:center; padding:11px 0; border-radius:11px;
+    font-size:14px; cursor:pointer; border:1px solid #1e2430;
+    background:#12151c; color:#8b93a3; transition:.18s;
+  }
+  .tab.on-biz { background:#12203a; border-color:#2b5aa8; color:#8fb8ff; }
+  .tab.on-dia { background:#2a1620; border-color:#8a3552; color:#ffa8c2; }
+  .panel { display:none; }
+  .panel.show { display:block; animation:fade .25s ease; }
+  @keyframes fade { from { opacity:0; transform:translateY(4px); } to { opacity:1; transform:none; } }
+  p { margin-bottom:22px; text-align:justify; color:#cbd1da; }
+  .biz strong {
+    display:block; color:#fff; font-weight:600; font-size:17.5px;
+    line-height:1.75; padding-left:14px; border-left:3px solid #4f8cff;
+    margin-bottom:22px;
+  }
+  .dia { color:#d3cbd0; }
+  .dia:first-of-type { color:#e6dfe3; }
+  .note {
+    margin-top:34px; padding-top:18px; border-top:1px solid #1a1f28;
+    font-size:12px; color:#5d6472; line-height:1.7;
+  }
+  .tag { display:inline-block; font-size:11px; padding:2px 9px; border-radius:20px;
+         border:1px solid #232a36; color:#6f7887; margin-right:6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="date">Friday · 2026.12.11</div>
+    <h1>每日复盘</h1>
+    <div class="sub"><span class="tag">字节来访</span><span class="tag">V3.6 对齐</span><span class="tag">团建</span></div>
+  </header>
+  <div class="tabs">
+    <div class="tab on-biz" id="tabB" onclick="sw('b')">📊 商业版</div>
+    <div class="tab" id="tabD" onclick="sw('d')">📝 日记版</div>
+  </div>
+  <div class="panel show" id="pB">
+<p class="biz"><strong>今天所有的事，最后都撞在同一堵墙上，同一个意思在不同地方各说各话，AI 只是把这堵墙变成了用户看得见的故障。</strong></p>
+<p class="biz">上午字节那边来了四个人。对方开口先讲他们内部的组织变化，飞书、豆包工作、火山引擎三块业务，现在收归一个人对接外部客户，原先对接我们的曾总往后不再管这条线。这话说得平常，信息量却不小，它决定以后我们遇到问题找谁、谁有权拍板、加一个需求要走几道手续。供应商把接口收成一个人，多半是多线对接的成本他们自己先受不了了。对我们来说响应会更快，可博弈的余地也少了一层。会上我把德彬和修宇介绍过去，一个管技术，一个管短信，也是在告诉对方，我们这边接口是清楚的。</p>
+<p class="biz">下午的经营分析技能对齐会，做的是同一件事在内部的版本。定下来用强限制版的 V3.6，指标体系和报告格式统一，数据查询一律先走 BI，口径不一致时向用户说明差异，旧技能停用，改由后台统一配置。这套动作的意思是把散在每个人手里的版本收回来。之前每个业务口都有一套自己顺手的技能，看着繁荣，实际后果是谁也说不清屏幕上那个数字是从哪来的。收归一套会牺牲一些灵活，换回来的是一个可以被追问的答案。这条线也不是今天才冒出来的，经分会 PPT 的锁数节点在 12 月 8 日，几项协同待办已经超期，今天这场会有一半是在补上周欠下的账。</p>
+<p class="biz">今天还花了不少时间在一件更小的事上。公司新的说法是「好品、好搭、好家、好生活」，我在小林 AI 里没找到，也没找到正式渠道的通知。于是往下问，先找 Nico 要解读文件，再找小法要材料。一个 AI 产品的知识库里缺一句公司自己的话，用户问起来就会答错，这种错最难解释。同一天浮云那边收到林氏放我家的反馈，商品加载五六秒，茶几搜不出来，随手测几次，同一个茶几的描述前后还不一致。品牌的说法没同步，商品的描述没对齐，落到用户眼里是同一句话，这个 AI 不靠谱。</p>
+<p class="biz">中间还有一段讨论值得留在记录里。宜家的做法是让消费者扫个码拿到提示词，自己丢进 GPT 里出图，我们的做法是做个工具给人用。我当时说，宜家那个价值在营销不在工具，做个工具给别人用总有一种傲慢感，让客户自己用提示词搞定，反倒给了人一种无所不能的感觉。这话放到今天的语境里更清楚，用户要的是省了事又没被施舍的感觉，功能清单本身不解决什么。技术难不难是另一回事，形态选错，做得再细也是白做。</p>
+<p class="biz">人的事也挤在今天。上午聊到一个候选人，我的判断挺直接，看他从哪里学 AI，从 X、顶尖公司的官方博客、论文里学的优先，只靠看书和短视频的大概率不行。绩效今天必须评完，我却在团建现场才想起来，说今晚回去评。冰蕾周三入职，招聘流程还在往前赶，我一边催一边说，现在每个环节阴差阳错一点点就很容易出问题。这条线和上面几条是通的，一个组织里对什么叫合格、什么叫对齐，也需要一条能对得上的线，否则每个人都在按自己的版本做事。</p>
+<p class="biz">把这几件事排在一起看，字节把三条业务收给一个人，我们把多套技能收成一套，品牌的说法要收进知识库，商品的描述要收成一致，招聘的标准要收成一条线。拆书会定在下周四，我领第 12 章，那也是一次把一本书的说法统一到同一套理解上的机会。收敛会疼，会有人觉得手脚被绑住。可 AI 落地走到这个阶段，卡点大多已经移到下游，模型够不够聪明反而成了次要问题。</p>
+  </div>
+  <div class="panel" id="pD">
+<p class="dia">导航说右转的时候我以为到了。车拐进去，抬头是游乐场的大门，泰式家宴的停车场在别处。嘉墨在电话里问你们到了吗，我说到了，停错地方了，就在楼下等你们。</p>
+<p class="dia">今天下午团建。室内的运动乐园，保龄球、射箭、卡丁车，人一散开就各自占一块地方。我拍了几段视频发群里，有一段是同事的脚在抖，我圈了卡罗让他看。卡罗自己病了，可能是流感，昨天还只是说不舒服。我在群里回，早点用上奥司他韦吧。</p>
+<p class="dia">票是按人头买的，最后多了几张。一张一百零五，十个人，多出来的就是好几百。我在群里问，周边有没有人能现场卖出去，没有就算了。说完自己补了一句，能兜售出去也行，万一人不够，砸手里就亏了。买的时候算得挺周到，多几张当余量。事到临头，还是得想办法处理掉。</p>
+<p class="dia">早上八点十二分上车，洁敏的车，路上有雨。雨不大，一路飘着。师傅开得比平时慢一点，到公司刚刚好。</p>
+<p class="dia">车上把待办翻了一遍，最上面一条是 12 月 8 日就该锁的 PPT 数字，已经过期三天。手机上还有个看板，首席数字员工一早就推过来，七项等我拍板。看到第七项的时候车到了。</p>
+<p class="dia">上午字节那边来四个人。对方先讲组织变化，飞书、豆包工作、火山引擎以后归一个人对接外部客户，原先的曾总不再管这条线。我把德彬和修宇介绍过去，一个管技术，一个管短信。这种会上说的话都很客气，有用的线索在谁不再出现这件事里。</p>
+<p class="dia">下午的经营分析会开得不长，结论清楚，强限制版 V3.6，指标统一，查询先走 BI，旧技能停用。散会的时候我想到 12 月 8 日那个节点，欠的账总要还。</p>
+<p class="dia">中间为了弄懂一句 slogan 问了两个人。新说法是「好品、好搭、好家、好生活」，小林 AI 里还没有。小法回我一张卡片，说用这个，不懂的找 Nico。我笑了一下，这事挺像问路，第一个人指你去找第二个人。</p>
+<p class="dia">早上还跟人聊部门名字，我说，不改名字的话开一个组的意义是啥。说完觉得有点较真，可这话我确实想了一上午。</p>
+<p class="dia">下午还把林氏放我家的几条反馈转出去，商品加载五六秒，茶几搜不出来。我自己点进去试，同一个茶几，两次描述对不上。这种问题讲起来像挑刺，用户看到的只有一句，这东西不靠谱。</p>
+<p class="dia">有人来问一个候选人，九三年的，年龄卡在流程上。我回，我其实不在意这个，能力够就行，看看他们领导和友第怎么定。</p>
+<p class="dia">在乐园坐着的时候突然想起绩效还没评。我在群里问，今天必须评完是不。确认之后说，一定今天的话我今晚回去评。出来玩还惦记这个，有点扫兴。明天周六，也没有更合适的时间。</p>
+<p class="dia">宜家那个案例也值得说一句。他们让消费者扫码拿提示词，自己丢进 GPT 出图，我们的做法是做个工具给人用。我说宜家那个价值在营销不在工具，做个工具给别人用总有一种傲慢感。这话说出口的时候，我自己也在做工具。</p>
+<p class="dia">群里还定了第二次拆书会，下周四，我领第 12 章。上一次谁报了哪一章，我记混了，只记得浮云还没定。</p>
+<p class="dia">回程路上又想起那几张票，最后卖没卖出去，群里没说，我也没问。这一天里我说了很多次要统一，要把口径收成一条，可连十个人的票都会算多。</p>
+  </div>
+  <div class="note">
+    数据来源 · 钉钉聊天记录 184 条、AI 听记 2 场（字节来访 65.9 分钟、语音通话 0.9 分钟）。<br>
+    生成于 2026-12-11 20:31 CST
+  </div>
+</div>
+<script>
+function sw(k){
+  var b=document.getElementById('pB'), d=document.getElementById('pD');
+  var tb=document.getElementById('tabB'), td=document.getElementById('tabD');
+  if(k==='b'){ b.classList.add('show'); d.classList.remove('show');
+    tb.className='tab on-biz'; td.className='tab'; }
+  else { d.classList.add('show'); b.classList.remove('show');
+    td.className='tab on-dia'; tb.className='tab'; }
+}
+</script>
+</body>
+</html>
