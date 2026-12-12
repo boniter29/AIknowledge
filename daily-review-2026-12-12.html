@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-12</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.12 周六</div>
+    <h1 class="title">每日复盘 · 2026-12-12</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>78</b><span>聊天消息</span></div><div class="stat"><b>13</b><span>会话</span></div><div class="stat"><b>5</b><span>AI 工单</span></div><div class="stat"><b>0</b><span>会议</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">先说我不一定对</div>
+    <article><p><strong>今天四件事用的是同一种手艺，先把自己能判断到哪一步说清楚，再把结论交给能被核对的东西。</strong></p>
+<p>周六，订单货审财审专项技术支持群里，小林 AI 从上午十点四十四跑到晚上六点半，十九句话，五张工单。删赠品与确认变更互斥那张，十点四十四提问，十一点零四完结；退换货入库不回传那张，十四点三十九提问，十四点四十五完结，六分钟；代理业务员报错未维护分组那张，十八点零八提问，十八点二十九完结。剩下两张，物料发贵州那张，它判断是商品和仓库的配置问题，原话是这不是我这边能改的，然后给了核实路径；货审选不了批次集货单那张，还在等一张覆盖整个页面的报错截图。</p>
+<p>它每一条都带一句限定。我不一定对。我这边没法核实实时的入库回传状态。我自己不猜内部逻辑。这些话放在客服话术里是免责声明，放在这里是把判断的边界画出来。它先把能确认的说死，有赠品的时候强制确认变更和删赠品互斥，删了赠品才走得下去；再明确标出不能确认的部分；然后索取一个可以核对的证据，操作截图、入库单号、卡了多久；最后自动开工单、分配处理人、发完结回执。一个从不说「不确定」的客服，答对了也没人敢信。它敢说不知道，前面那些知道的部分才立得住。这条判断今天有外证，Harrison Chase 说小团队的头号问题还是输出质量，中型以上才换成安全合规，质量焦虑来自错答的代价，能力不够只占一小半。</p>
+<p>上午十点十八，人力资源发来通知，十一月分组绩效待审，IT-海外数字化部。晚上六点三十七，文档成型，五个人排了位次，每个人后面都跟着一句凭什么。浮云第一，第二梯队统筹核心。YIYI 第二，实盘结项与协作留痕最完整。Cris 第三，统筹格局突出，后面挂着一个条件，若侧重统筹权重或十二月初视觉试点已获业务验收，可以和 YIYI 互换。文鑫第四，十月一日转正，本月纳入五人统一分布考核。米酒第五，海外稳态扎实，AI 主线穿透力与主动闭环待加强。</p>
+<p>名次只有一个，理由摊开可以核对，第三名的位置连什么条件下会变都写了。绩效最容易吵的是你凭什么这么排，这份文档把争论从服不服挪到了认不认这个权重。米酒排在最后，评语给的是一条能走的方向。它和小林 AI 上午做的是同一件事，把判断的理由一起交出去。</p>
+<p>凌晨零点四十七，一个叫模块.xlsx 的文件进来。一点十九，我回了一条短的，工作量比较大，我可能没什么时间。一点二十又补了一条，把几个模块加上后面调出图效果的估算、不太打算对外接单收钱的立场、以及体量小一点可以顺手指导你们自己搭的替代方案，都写了进去。两条之间隔一分钟。说一个不字只要一句话，难的是说完之后还给对方留一条能走的路。</p>
+<p>晚上六点三十八，同一件事换了做法。我让 Codex 的 GPT 6.2sol 做一版游戏，再让 GPT 6.1 terra 操作侧边栏的 Claude Opus 5.5 做一版，提示词一个字不许改。世界观借希区柯克《爱德华大夫》的角色和梦境桥段，时代放在 2035 年，AI 已经是高维智商生物，货币逐渐消失，人越来越读不懂它的决定；3D，梦核，主角是一只猫头小蜜蜂，第三视角进入故事。这段提示词里全是约束，模型能动的只有执行。评一个模型最省事的办法是让它和别人跑同一道题，标准钉死，只让变量动。</p>
+<p>今天往群里转的三份情报，说的也是同一件事。OpenAI 发 GPT-6.3 Astra，Terminal-Bench 4.1 上高过 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本约为 Fable 的十分之一，速度比 6.2 快 25%。Jason Liu 说 persistent mode 是他最喜欢的部分，可以给 Codex 会议间隙的一小时，也可以给通宵八小时，它控制的是按时间计的测试时算力，和把推理档位往上调是两回事。Meta 推 PSIVal，理由是单任务基准衡量不了跨数周数月的个人目标，v0 有 37 个场景。Midjourney 发 v9，评论说审美是系数不是参数，无法考核，也无法民主。</p>
+<p>四件事指向同一个变化，评价的单位正从一次任务变成一段时间和一种品位。单位一长，成本就从按次计价挪到按时间计价。今天的 AI 路由日报正好给了价目，净消耗 8213.33 元，30.88 万次请求，45.35 亿 token，比前一天涨 15.8%，本月累计 7.35 万。同一天两笔 500 元的额度重置申请，一笔写着用于平常工作分析，一笔只写三个字，不够用了。按次做预算和按时间买算力，是两套账。</p>
+<p>接下来一个月会看到两件事一起发生。小林 AI 的工单闭环会被拉成指标，自助完结率、首次响应、转人工率，这些都能算。绩效那套方向牵引会撞上另一个问题，人人带理由带权重，人数一多，评价成本线性上涨，最后压住的是写评语的人。两个系统最后会落到同一个需求上，把判断的理由结构化。做不到，一边是 AI 说了不算，另一边是人说了算不动。</p>
+<p>六点零五，薯条在信数 TMT 群发了双 12 值班的能量补给，说是珍珠准备的，健新发了张图，温德彬和我各点了一个赞。平台在后台自己关工单，人在前台分夜宵，这一天两套系统各跑各的。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">一分钟之后</div>
+    <article><p>零点四十七分，一个文件进来，名字很朴素，模块.xlsx。打开看，几个模块加起来，再加上后面调出图的效果，工作量不小。</p>
+<p>一点十九分我回了一条，写得很省，工作量比较大，我可能没什么时间。发出去躺回去，觉得太硬。一点二十又发一条，把估算补上，把不太打算对外接单收钱的立场也说了，最后加一句，体量小一点，或者你们想自己搭，我可以顺手帮你们理思路。</p>
+<p>两条之间隔一分钟。一分钟里改的那一次，比后面那些话更像我。拒绝这件事，话说短了像推脱，说长了像解释，我选了长的那种。</p>
+<p>上午十点四十四，订单群里林林发问一个单子，有赠品又要强制确认变更。六秒之后小林 AI 回话，把互斥说清楚，删掉赠品才走得下去，然后跟一句，不过我不一定对，麻烦发一下操作截图和报错提示，或者转开发核实。</p>
+<p>十点五十六，阿佳问一个物料能不能发贵州，门店加不了编码。它把报错念出来，仓库无法发货至贵州省，然后说这属于商品和仓库配置，不是我这边能改的，给了两条核实路径。</p>
+<p>十一点，叶梓说货审选不了批次集货单。它说这个单我看不了实时状态，你把报错页面截一张，最好覆盖整个页面。</p>
+<p>下午两点三十九，塞塞说退换货入库不回传。它问实物什么时候入的库，入库单号有吗，这个状态卡了多久。</p>
+<p>一天五张工单，三张当天关掉。最短那张，提问到完结六分钟。</p>
+<p>我在群里看它说话，越看越觉得今晚要做的事跟它一样。它的每句话后面都跟着一个能被检验的东西，或者一处留白。留白有它的用处，把不能确认的部分交还给能确认的人。一个什么都敢答的客服，答对了也没人敢信。</p>
+<p>六点三十七，五个人的绩效评语写完。位次后面都跟着理由。写到第三名的时候我停了一下，加了一句，若侧重统筹权重或十二月初视觉试点已获业务验收，可以和 YIYI 互换。</p>
+<p>加这句话的时候有点犹豫。它等于承认这个位次取决于我用哪把尺子。可不加，明天有人问起来，我还是得解释一遍。写完发现，这一句条件比名次本身更花时间。</p>
+<p>下午三点半，兴羽在共建群里说会话框没有滚动条，会话太长，想直接拖到顶上，最后跟一句，不过这个不急。三点三十六，文鑫回，可以的，后面会在会话左侧加上可以跳转到之前每一个输入的圆点按钮。</p>
+<p>不急两个字后面跟着一个具体的零件，落在哪一侧、长什么样都说了。这种回复读起来踏实，不用再问一遍。</p>
+<p>六点三十八，我写了一段提示词。两个模型，同一段话，一个字都不许改。希区柯克《爱德华大夫》里的人，梦境，2035 年，AI 已经是高维生物，货币要消失，人越来越读不懂它的决定，3D，梦核，主角是一只猫头小蜜蜂，第三视角进去。写完有点兴奋。这是今天唯一一件不为了交出去做的事。它也会有交付物，收件人是我自己。</p>
+<p>上午十一点零七，宠物群里有人说昨天在三楼拿快递，一只全麦大馒头从脚边溜过去，超级肥美。下午四点多，闲置群里有人骂门老开着，说都吹感冒了，另一个接一句，都吹成老寒腿了。六点零五，薯条在信数 TMT 群发了双 12 值班的能量补给，说是珍珠准备的，我点了个赞。这些消息跟我没什么关系，可它们让这一天有了体积。</p>
+<p>现在八点半，顺风车群里有人问九点有没有车回千灯湖，另一头说九点走澜石、魁奇路、湾华。两个模型还在跑，成品我还没见到，跑得动就跑，跑不动明天再说。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 78 条（13 个会话）· 无 AI 听记<br>由 Hermes 自动生成 · 2026-12-12 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
