@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周复盘 2026-12-07 ~ 2026-12-13</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--txt:#e6edf3;--dim:#8b949e;
+        --biz:#58a6ff;--dia:#f78166;--sil:#d2a8ff;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--bg);color:var(--txt);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,sans-serif;
+       line-height:1.85;font-size:16px;padding:28px 18px 64px;}
+  .wrap{max-width:720px;margin:0 auto;}
+  .top{margin-bottom:22px;}
+  .kicker{font-size:12px;letter-spacing:2px;color:var(--dim);text-transform:uppercase;}
+  h1{font-size:24px;line-height:1.4;margin:8px 0 6px;font-weight:700;}
+  .range{font-size:13px;color:var(--dim);}
+  .thesis{margin-top:18px;padding:16px 18px;border-left:3px solid var(--biz);background:#11161d;border-radius:0 10px 10px 0;
+          font-size:15px;color:#c9d1d9;}
+  .tabs{display:flex;gap:8px;margin:24px 0 18px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;}
+  .tab{flex:1;text-align:center;padding:10px 6px;border-radius:10px;border:1px solid var(--line);
+       background:var(--card);color:var(--dim);font-size:14px;cursor:pointer;transition:.18s;}
+  .tab.active{color:#0d1117;font-weight:600;border-color:transparent;}
+  .tab[data-p="biz"].active{background:var(--biz);}
+  .tab[data-p="dia"].active{background:var(--dia);}
+  .tab[data-p="sil"].active{background:var(--sil);}
+  .panel{display:none;animation:fade .25s ease;}
+  .panel.active{display:block;}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .sec-title{font-size:13px;letter-spacing:1px;color:var(--dim);margin-bottom:14px;}
+  p{margin-bottom:18px;text-align:justify;}
+  p.lead{font-size:17px;font-weight:600;color:#f0f6fc;}
+  .biz p.lead{border-left:3px solid var(--biz);padding-left:14px;}
+  .dia p.lead{font-size:15px;font-weight:400;color:#c9d1d9;font-style:normal;}
+  ul{list-style:none;}
+  li{position:relative;padding:14px 16px 14px 34px;margin-bottom:12px;background:var(--card);
+     border:1px solid var(--line);border-radius:12px;font-size:15px;color:#d7dee6;}
+  li:before{content:"";position:absolute;left:16px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--sil);}
+  .foot{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);line-height:1.8;}
+  .dia p{color:#e8dfd9;}
+  .dia p.lead{color:#f2e6df;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="kicker">Weekly Review · Pro</div>
+    <h1>尺子造出来了，签字那栏还空着</h1>
+    <div class="range">2026-12-07 ~ 2026-12-13 · 7 天 · 14 篇每日复盘</div>
+    <div class="thesis">这周所有的会都在给 AI 装一把别人能复核的尺子，尺子造出来了，可「这算谁的」那一栏，没人签名。</div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab active" data-p="biz">商业版</div>
+    <div class="tab" data-p="dia">日记版</div>
+    <div class="tab" data-p="sil">沉默板</div>
+  </div>
+
+  <div class="panel active biz" id="p-biz">
+    <div class="sec-title">本周的交叉线索</div>
+    <p class="lead">这周所有的会都在做同一件事，给 AI 装一把别人能复核的尺子。到周日回头看，尺子造出来了，签字那一栏还空着。</p>
+<p>三个场合说同一句话。周一上午 AI 视觉规划会，有人听完九个专项的节点，只问一句，这个做完之后到底带来什么变化。周二月会，健新说白皮书要把事情讲清楚，不要搞太复杂。周三上午新哥把别家的汇报材料翻出来，人家的讲法是人效提升百分之六十，一眼就懂。三天，三个人，同一句。</p>
+<p>周三下午那场二十六分钟的立项会把这句落到了数字上。跑了几个月的材料写着 1508 人天，会里有人说这个数没有概念，一千多人天，听的人不知道是大还是小。换成提效百分之三十到四十，降本百分之六十，质量按八成交付，同一件事立刻有了分量。提数字的人补了一句，数字可以保守一点。保守这两个字是这周最该记住的，人天是投入，投入只会被追问回报；百分比是承诺，承诺要拿去验收。周四又往回收了一格，小林生影从给视觉部门提效的工具改成 AI 能力中台，考核从做了多少功能，变成多少条业务线真的接进来用。</p>
+<p>位置一挪，风险跟着挪过来。项目从证明自己花了多少，走到承诺别人能省多少，而承诺能不能兑现，卡点已经不在模型那一端。周四晚上七点四十三，卡罗在群里说一位同事明天管理层例会、资料还没做、龙虾又罢工，heven 查出来是 sqlite 损坏。同一天中午的对账更硬，两千九百人装了，不算重叠月活不到两千，技能广场在培训现场打开是零，网关那台机器 CPU 飙到百分之百触发了自我保护。白天讲了一百一十三分钟的依赖，晚上就有人撞在管道上。这道时差到周日也没有缩短。</p>
+<p>第二条交叉线索是归属。周五字节来了四个人，对方开口先讲他们的组织变化，飞书、豆包工作、火山引擎收归一个人对接外部客户，原先的曾总不再管这条线。供应商把接口收成一个人，多半是多线对接的成本他们自己先受不了。我们同一天做的是同一件事，经分技能定成强限制版 V3.6，数据一律先走 BI，旧技能停用，改由后台统一配置。品牌的新说法「好品、好搭、好家、好生活」没进小林 AI 的知识库，同一个茶几的两次描述对不上，用户看到的只有一句，这东西不靠谱。</p>
+<p>到周日这条线露出底。小林 AI 在工单群里接连说「我不一定对」「我没有核对过代码」「快速通道查不了实时单据」。每条都对，三张单子也都没结案，最后落到同一个人身上，南清，中间三十二分钟是人在跑。同一天的 AI 费用报净消耗四千五百四十三元，渠道能归到腾讯图片，应用能归到放我家和小龙虾，部门维度那一行是空的，空值吃掉当天消费的七成一，人员那一列填的是应用名。这套账能回答钱花在哪个功能上，答不上这笔钱该记在谁的预算里。</p>
+<p>三条线最后收在同一处。能记录发生过什么的系统，这周都通了；能回答这算谁的系统，还空着。所以如果这周只留一件事，不是 AI 能不能做，也不是省了多少，而是那把尺子造好之后，谁在上面签名。</p>
+  </div>
+
+  <div class="panel dia" id="p-dia">
+    <div class="sec-title">一个人的一周</div>
+    <p>周一雨从早上就下起来，他没带伞。到楼下时雨不大，落在头发上一层水汽，像没干的汗。九点第一个会，有人问这个做完之后带来什么变化，会议室静了两秒。他在讲链路和节点，对方问的是哪笔钱会少花。中午老板把截图发过来，问一句，你自报的数据是对的吗。这句话他记了一下午。</p>
+<p>那天的收尾很轻。散会后他改金峰会的 PPT，矩阵有了，格子没对齐，上下差几个像素。这种活本来不该他看，改到这里的时候脑子最静。</p>
+<p>周二在 404 会议室，头顶的电钻隔十几分钟来一次。散会后他给砚秋发消息，说声音大到听不清。下午一直在催一张表，写到「下班前方便的话填一下~」，那个波浪号他停了一下，话说轻了没人动，说重了就成了考核。傍晚他打了顺风车，路上翻 swyx 写的 NeurIPS 现场笔记，投稿比去年多四成。这跟他今天做的事隔得很远，看的时候反而松了一点。</p>
+<p>周三他打了一个五十二分钟的电话。对方说，这是她求职这段时间最难受的时候。挂了电话他在群里说，打算再考虑半天给我们答复。另一头是刘晨阳，他在群里写，每天早上上班我都惋惜一遍，真情实感的。白天会照开，晚上五点有他的课，会议室临时被占，群里先发 519，后来有人说是 601。中场他把咖啡打翻在五楼中部的沙发区，跟行政说，帮忙叫一下阿姨。</p>
+<p>周四最急的事是找照片。十七点要发的推文要首尾两张合照，他在部门群发了一条，急急急。发完盯着那三个急字看了两秒，一个做 AI 产品的人，一天里最急的事情是找照片。晚上七点四十三，卡罗说有个同事明天开会、资料还没做、龙虾罢工了。他不认识那个人，可他知道她今晚的心情。二十点二十四，洁敏发来一句，水滴，我好了。他回，好的。</p>
+<p>周六凌晨零点四十七，一个叫模块.xlsx 的文件进来。一点十九他回了一条，我可能没什么时间。躺回去觉得太硬，一点二十又发一条，把估算补上，把不打算对外接单收钱的立场也说了，最后加一句，体量小一点你们自己搭，我可以顺手帮你们理思路。两条之间隔一分钟，一分钟里改的那一次，比后面那些话更像我。傍晚他写了一段提示词，让两个模型跑同一道题，一个字都不许改，时代放在 2035 年，主角是一只猫头小蜜蜂。这是这周唯一一件不为了交出去做的事，收件人是自己。</p>
+<p>周日他交完双周报，在群里提醒了一句，末尾写的是「卡住的随时喊我」。从那一刻到最后一个同事的报表进来，两个半小时，零回复。上午助手还在钉钉告诉他，它在微信上被会话休眠挡住了，二十四小时里四条没送到，其中一条是生日提醒。</p>
+<p>这一天里他表示过两次善意，一次是机器替他说的，一次是他自己写的。两条通道都开着，两边都没人来。</p>
+  </div>
+
+  <div class="panel" id="p-sil">
+    <div class="sec-title">本周沉默与未完成</div>
+    <ul><li>12/11 上午的经分会演示，周内没有任何一天记录结果。PPT 锁数节点定在 12/8，12/11 的日记里还写着这个数字已经过期三天。</li>
+<li>技能广场打开是零、网关 CPU 打满、sqlite 崩、MCP 只读从库月增六百三，12/10 集中暴露，之后三天没有一条修复记录。培训铺开的使用面和底下没通的管道，时差没有缩短。</li>
+<li>微信会话休眠挡住四条推送，AI 日报、每日复盘、生日倒数日、亲友生日提醒，12/13 只留下了告警，没有修复动作。</li>
+<li>人才两条线都停在半路。冰蕾 12/9 说再考虑半天给答复，之后没有答复记录；刘晨阳那边新哥说可以进，12/10 之后没有进展。</li>
+<li>团建多买的票，十个人按一百零五一张，多出来好几百，最后卖没卖出去，群里没说，他也没问。</li>
+<li>绩效评语拖到最后一天。12/11 在团建现场才想起当晚要评，12/12 六点三十七写完，是这周唯一一件被推到周末的工作。</li>
+<li>「卡住的随时喊我」写了两个半小时零回复。12/13 他自己看清一句，真正卡住的人不会在最后两小时喊人，喊人比交一份不完美的更贵。</li></ul>
+  </div>
+
+  <div class="foot">
+    由 7 天 × 商业版 + 日记版每日复盘交叉生成 · 2026-12-13<br>
+    数据源：Notion Writing Projects / DingTalk 会话与 AI 听记
+  </div>
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click', function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active');});
+    document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('active');});
+    t.classList.add('active');
+    document.getElementById('p-'+t.dataset.p).classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
