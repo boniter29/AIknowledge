@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-13</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.13 周日</div>
+    <h1 class="title">每日复盘 · 2026-12-13</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>46</b><span>聊天消息</span></div><div class="stat"><b>16</b><span>会话</span></div><div class="stat"><b>3</b><span>AI 工单</span></div><div class="stat"><b>4543</b><span>AI 日耗 ¥</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">这算谁的</div>
+    <article><p><strong>今天三条线收在同一个地方，能记录发生过什么的系统都通了，能回答这算谁的系统还空着。</strong></p>
+<p>周日，钉钉里十六个会话，四十六句话，零场会议，零条听记。同一时间 AI 路由平台报的是另一组数，净消耗四千五百四十三元，二十四万三千一百五十三次请求，三十八点七八亿 token。机器不休，人休息，这一天从数字上看很干净。</p>
+<p>先看双周报。制度写的是十八点截止。实际交的时点是这样，我十四点四十四，文鑫十七点二十八，YIYI 十八点十五，Cris 十八点二十，浮云十九点三十七，米酒今天没在记录里出现。我在十七点零一发过一条提醒，末尾半句是「卡住的随时喊我」。从那一刻到浮云那份进来，两个半小时，零回复。</p>
+<p>五个人四个交了，流程本身是通的。五份报告全压在同一个刻度上，两周的工作被压缩成一个可比的瞬间，谁在线上谁在线下，一眼就看出来。双周报最大的作用在这里，它给这份活算谁的交付提供了一个可归属的时刻，文本只是附带。代价也在这儿，两周里那些开了一半的会、改到第三版又推翻的方案、其实没有结果只是不再提的事，全都进不了那张表，进不了也就等于不存在。</p>
+<p>再看今天的 AI 费用。十二月十二号净消耗四千五百四十三，比前一天跌了四十四点六九，周六到周日掉这么多不算异常。本月累计七万八千零五十七。应用维度清楚，林氏放我家两千三百一十八，小龙虾六百四十三，客服语音质检六百一十七。渠道维度也清楚，腾讯图片两千零三，占掉当天消费的四成一。部门维度这行是空的，空值那一格吃掉三千四百五十七，占当天消费七成一。人员那一列填的是应用名，放我家、语音质检、KBMS，人在这个表里被应用顶了位置。</p>
+<p>这套账能回答钱花在哪个功能上，花在哪朵云上，甚至能回答花在哪一次调用上，唯独答不上这笔钱该记在谁的预算里。技术侧的打点是自动的，归属侧的打点得有人签字才算数。</p>
+<p>第三条线昨天出现过，今天往前走了一步。昨天小林 AI 在工单群里反复说「我不一定对」，我把它读成一种成熟。今天再读，结论要往后挪一格。十四条消息里，塞塞问补款单为什么不能合并，它查到了 order-merge 的前置校验，说被合并订单下挂了已生效收款单就拦，你那两个单号正好踩中，这不是数据坏了。星灿问两个单号的议价按钮为什么是灰的，它说具体的置灰条件我没有核对过代码，我说的不一定对，不敢直接下结论，然后要一张点按钮时的提示截图。前奏要查退款单对应的合并单号，它说快速通道查不了实时单据，去 NBO 按单号反查。</p>
+<p>三条回答都对，也都没解决。三张单子最后落到同一个人身上，南清。十七点三十三进来、十八点零五分完结的那张，中间三十二分钟，这段是人在跑。</p>
+<p>所以昨天那句话得补一句。AI 敢说不知道，知道的部分才立得住，这是前提。敢说不知道的同时还得有人接着往下做，不然边界画得越清楚，退回人工的路就越顺。它今天完成的是解释，人完成的是结案，这两件事在系统里是两行记录，在管理上是两笔成本。</p>
+<p>三条线今天缺的是同一个东西。双周报缺一个「这份工作算谁的产出」，AI 费用缺一个「这笔钱算谁的预算」，工单那边更直接，问题出来了，得有人签名把它领走。能归属的环节今天都顺，应用能归就归到应用，渠道能归就归到渠道，到了处理人这一层，直接派给南清。归不上的，全部退回给人。</p>
+<p>判断说具体些。第一，AI 消耗的分账会在两三周内变成硬问题，能力可以买，归属必须有人签字，签字这动作做不下去，系统就会退回额度池逻辑，上周那次被限全网停摆走的就是这条路。第二，双周报这层如果只是想收集文本，它其实没必要存在，值钱的地方在那根时间刻度，与其让它每年吃掉每个人一天，不如压成一次三分钟的状态确认。第三，工单群里解释和结案是两件事，会被指标拆开，自助解释率会很好看，结案时长不会跟着降。</p>
+<p>今天所有顺利的事，都是因为有人认领。所有卡住的事，都是因为还没人认领。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">两边都没人来</div>
+    <article><p>早上九点四十一，助手在钉钉上给我发了一条消息，说它在微信上被「会话休眠」挡住了，最近二十四小时有四条没送到，每日 AI 日报、每日复盘、生日倒数日、亲友生日提醒，都在里头。它自己发不出去，只能换个地方告诉我它发不出去。</p>
+<p>这条消息之后没有下文。</p>
+<p>上午的东西照常来。小报童的 AI 日报，十二分钟音频版；AIHOT 的当天动态，头条是 OpenAI 十一月营收目标大面积没达成；过去二十四小时的一手信源，LangChain 那篇讲他们怎么给 agent 做路由，按请求被规定得有多清楚来分，开放式请求留给前沿模型，内部每个线程成本降了四成二。我读完，转进群里，就没再动。</p>
+<p>十四点四十四，我把双周报交上去。同一分钟里它去了五个地方。健新的私聊，Given 的私聊，玲零零的私聊，AI&海外信息化产品小分队，还有那个带【AI原生】前缀的镜像群。一份报告，五个收件人，动作熟到不需要想。表里写着事项、进展、进度、工时。填的时候我一直在想那些进不去的部分，开了一半的会，改到第三版又推翻的方案，其实没有结果只是后来不再提的事。它们不在表里，也就不存在。</p>
+<p>十七点零一，我在群里提醒，最后半句写的是「卡住的随时喊我」，末尾还带了个波浪号。</p>
+<p>然后就没有然后了。十八点十五 YIYI 的双周报进来，十八点二十是 Cris，十九点三十七是浮云。三个人一句话都没说，报表直接落进群里。我写的「随时喊我」，两个半小时零回复。</p>
+<p>这句话我大概每次都写。写的时候是真心想帮，写完之后自己也就忘了。真正卡住的人不会在最后两小时喊人，喊人比交一份不完美的更贵。这一点我今天才看清。</p>
+<p>晚饭前后我在另一个群里看了一下午。订单货审财审专项技术支持，周日，有人在报单。十四点四十六星灿问两个单号的议价申请按钮为什么是灰的，配了两张截图。十五点一十前奏贴了一张退款超时提醒，五千五百九十七块三毛一，超时自动退款由他自己担责，他要查这张退款单对应的合并单号。十七点三十三塞塞贴了两个补款单号，说合并不了，报错是被合并订单存在收款单。</p>
+<p>机器人一条一条接。它跟星灿说，具体的置灰条件我没有核对过代码，我说的不一定对，不敢直接下结论。它跟前奏说，快速通道查不了实时单据，你在 NBO 里按单号反查一下。它跟塞塞把 order-merge 那条前置校验讲了一遍，讲完说这不是数据坏了。</p>
+<p>我读到「我不敢直接下结论」那句，停了一下。这话说得比我今天写的任何一份东西都干净。</p>
+<p>三张单子最后都落到南清身上。这是我今天少有的、能确认有人真的在干活的时刻。</p>
+<p>另外几个群里，另一些人在过他们的周末。顺风车群里有人发今天下班沙头总部到千灯湖，九点零五分就发了。闲置群里浆豆十块钱出林氏电脑包，一百六出九成新的冰箱，员工新村自提。苦瓜四十块出网易云年会员，有效期到明年十二月十二。Linsee 一百块出山姆副卡，今天刚开通。早餐群那位在提醒大家早一点下单，说太晚下单可能想吃的就吃不到了。</p>
+<p>这些人的星期天，和一个说「我不敢直接下结论」的机器人，和我的五个收件人，都在同一个钉钉里。</p>
+<p>写这份东西之前我把今天的记录翻了一遍。全天四十六句话，我在里面只说了四句。两句是催和交，一句是转情报，最后一句是告诉自己被挡住了。剩下的都是别人在说，或者机器替别人在说。</p>
+<p>上午那条「我被挡住了」，和下午那句「卡住的随时喊我」，其实是同一件事。我们都留了一条通道，都以为会有人来。今天两边都没人来。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 46 条（16 个会话）· 无 AI 听记 · AI 费用取自 12-12 路由日报<br>由 Hermes 自动生成 · 2026-12-13 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.remove('on')});
+  document.getElementById('p-'+t).classList.add('on');
+  document.querySelector('.tab[data-t="'+t+'"]').classList.add('on');
+}
+</script>
+</body>
+</html>
