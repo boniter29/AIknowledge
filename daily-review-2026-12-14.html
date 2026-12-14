@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-14</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.14 周一</div>
+    <h1 class="title">每日复盘 · 2026-12-14</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>769</b><span>聊天消息</span></div><div class="stat"><b>46</b><span>会话</span></div><div class="stat"><b>7</b><span>场会议</span></div><div class="stat"><b>3145</b><span>AI 日耗 ¥</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">往哪边折算</div>
+    <article><p><strong>今天七场会都在把 AI 的账拆开算，数拆出来了，卡住的地方在口径。</strong></p>
+<p>上午那场五十三分钟的 IT 效能会，报出来的数字很好看。需求交互时效从 2025 年的 20 降到 14.4，中位数降了 28%，平均交付降了 20%。再往下翻，三万多条任务的单件工时只降了 4%。任务平均周期 6.99 天，几乎没动。省下来的时间大多在等待和流转里，落到每个人手上的那张单子，节奏还是原样。会上有人追问，148 这个数到底是年底那一刻还是全年平均。这个追问比指标本身要紧，口径一换，同一个好消息自己就会打起来。</p>
+<p>上午九点十一，薯条把《2026研发效率年度分析》发进容错案例讨论群，问我 AI 这块有没有能呈现的数。我回他，AI 在系统里没什么可查的数，只能一个个案例看，项目开展方式和传统需求也不一样，是驻场的。德彬补了一句，AI 相关的需求只有一部分走了 IT 必应，放我家、导购必答、小龙虾这些在系统里，驻场、培训、直出 demo、评测陪跑都没有工单。中午十二点，我在群里给复盘写了一个总起，任务做得更多，效率更高，成本下降，质量保持，AI 人数变化。下午薯条追问需求口径，德彬用的是创建数，一万多条，云效上的完成口径是 8665。创建不等于完成，这个提醒今天出现了两次。</p>
+<p>十六点三十六，我在 TMT 群发了一张表，让各业务线把 AI 的人力和任务占比填回来。24、25 年大家都没有专职投入，卡罗说她那边大概一到一个半产品经理，占比两成，任务数量当时也没有分开记。表里要的是投入人数，晚上七点二十三，太阳发来截图问我，水哥，这个 AI 人力折算怎么理解，就是大致相当于能顶多少人力资源。我回他，AI 大概投入了多少人。同一个词，一个人读成产出，一个人写的是投入，两本账之间还空着一段。</p>
+<p>这一周都在修同一件事的讲法。周二周会传达月会，说白皮书要把事情讲清楚，不要搞太复杂；周三把 1508 人天换成提效 30% 到 40%、降本 60%、质量按八成交付三个百分比；今天又往下压了一层。不到两分钟的汇报框架会，有人把要求说成一句话，一句话能讲清楚，在这个一句话下面再去下菜。下午的经营指标问答会，有人要的只有一份最终长什么样子的东西，不管 demo 还是手搓，我不 care。下午 Cris 那页给超哥汇报的材料，我说字太多，背景、痛点、价值每一段都可以只留一两个字，把「效率低」「成本高」放大。Cris 说最早她写的就是这几个字，后来怕像在给业务挖坑，让 AI 改得缓和，字就多了。一份材料要同时过两关，别让人觉得被冒犯，还得让人真看懂，今天看出这两关经常打架。</p>
+<p>讲法最后落到人头上。下午二十六分钟的绩效面谈，我跟一位同事说，本来想给更高的评级，但「价值落地」那一格你们三个都偏少，这个标准本身还需要长期推。对方说这个月产出确实不多，1.1 符合实际。我也说了，我这个月也是 1.1。同一场谈话里我还说，团队的人力不足以开展这么多事情，资源不够聚焦，业务那边又推得很紧。对外说不清 AI 的价值怎么折成人，对内就只能每个月给每个人打一个相对分，这两件事今天挨在一起。</p>
+<p>另一边，浮云傍晚同步睡眠空间组，走到萃取策略时业务会说 AI 做不到，产经产设停下来重新盘点纠偏，时间滞后，里程碑没动。摆场空间这边，门店户型图识别修了很多版，深圳那张最好，别的店图纸有涂层和颜色差异，要素提不出来，现在还做不到直出。经营指标问答明天交第一版 demo，文鑫那边刚把 Skill 精简到 V4.0，五维评测在后面等着。</p>
+<p>接下来三周，经分会那页 PPT 是第一个关口。拿提效 20% 去对单件工时 4%，台下体感一反弹，整页数都要重来；把说法改成从提出到交付的周期压缩，再加上驻场和培训这些隐性工作的折算，才站得住。AI 人力折算这个词今天已经在业务领导嘴里出现了，下一次被人问起，得有一句对方听得懂、又不夸大自己的答法。明天那份 demo 交的是人形，技能和数据都围着这个输出长什么样来排，否则评测跑完对不上会上的 PPT，也是白做。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">能顶多少人力资源</div>
+    <article><p>早上八点五十二，AI 会议群里健新问了一句，这个数的口径是？底下跟着一张截图，数字停在 2443。德彬说查看一次算一次，健新让他自己试试对不对，又说 2443 已经停了好长一段时间没更新了。我翻了十月的记录，把自己十月九日发给卡罗的原版前端找出来，在群里重新讲了一遍。原版是一进页面按人去重算人数，线上版对接后端时改成打开首页不计，要点进具体项目、课程、照片详情才计。2443 停着不动，就是这段改动造成的。九点五十四把话发出去的时候，群里早换了别的话题。</p>
+<p>上午九点十四，我在容错案例群回薯条，AI 这块在系统里没有现成的数字，只能一个一个案例看，项目是驻场做的，和传统需求登记不是一条路。十点半他又问，那 AI 这块的效能等下有什么可以说的吗。我说感觉没啥好说的，AI 部门一开始的需求流程就不一样，其他部门有 AI 提效前后的对比，AI 部门一开始就是提效后的状态。十二点零五，我写下复盘的五句总起，任务做得更多，效率更高，成本下降，质量保持，AI 人数变化。写完读了一遍，这五行字里没有驻场，也没有陪跑。</p>
+<p>十六点三十六，我在 TMT 群发了一张表，请各业务线把投在 AI 上的人力和任务占比填回来。晚上七点二十三，太阳发来一张截图问我，水哥，这个 AI 人力折算怎么理解，就是大致相当于能顶多少人力资源。我回过去的是另一句，AI 大概投入了多少人。他回了个好。我们说的不是同一本账，可两边都没说错。</p>
+<p>中间还有件小事。十六点二十二，一位面完没来入职的候选人把咖啡杯礼盒寄到了三号门，收件人写的是我的信息。我去问嫣嫣，这个是不是要审计报备，找谁。嫣嫣问贵重吗，什么礼物，又说起自己上次走流程之前，现场已经把奶茶喝光了，虽然只有 3 块钱。她说这是广东的礼节，水总要喝的。我回了一串哈哈哈。</p>
+<p>十七点零三，公司大群转进来一篇门店改造的推文。不到一分钟，有人跟了一句，大大怪，你是我见过最会「整」的人！然后一整屏都是这句话，换一个人发一遍，再换一个人发一遍，一直刷到十八点二十八。五十九个人，六十六遍，连标点都没换。我盯着看了几秒，这是今天唯一一句不需要口径的话。</p>
+<p>十八点零三，系统推来一条通知，2026-11 绩效结果已发布。下午到晚上排着两场绩效面谈。我跟一位同事说，本来想给你更高的，但「价值落地」那一格你们三个都偏少，这个标准本身还需要长期推。对方说这个月产出确实不多，1.1 符合他的实际。我说我这个月也是 1.1。对方还说，很久之前也有管理者问过她对绩效的看法，她一直不太在意具体是 1.1 还是 1.2。同一场谈话里我还说，团队的人力其实不足以开展这么多事情，资源不够聚焦，业务那边又推得很紧。一边在给别人打分，一边承认自己也在同一张表里。</p>
+<p>十九点四十一，我给洁敏发，现在下来。十九点四十九，考勤机打卡成功。十九点四十四和二十点零二，AI 听记接连把下午和晚间的纪要推回手机。太阳那个问题还在。能顶多少人力资源，投了多少人，这两句话之间还差一个说法，我今晚没想出来。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 769 条（46 个会话）· AI 听记 9 条（7 场工作会议）· AI 费用取自 12-13 路由日报<br>由 Hermes 自动生成 · 2026-12-14 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.remove('on')});
+  document.getElementById('p-'+t).classList.add('on');
+  document.querySelector('.tab[data-t="'+t+'"]').classList.add('on');
+}
+</script>
+</body>
+</html>
