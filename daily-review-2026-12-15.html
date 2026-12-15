@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-15</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.15 周二</div>
+    <h1 class="title">每日复盘 · 2026-12-15</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>996</b><span>聊天消息</span></div><div class="stat"><b>52</b><span>会话</span></div><div class="stat"><b>5</b><span>AI 听记</span></div><div class="stat"><b>226</b><span>会议分钟</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">以果为因</div>
+    <article><p><strong>今天一整天在改一件事，把汇报的顺序倒过来，先摆果子，再讲树怎么长。</strong></p>
+<p>十七点十七，健新发来一句，有空，跟我过一下目前 AI 项目情况。我回，稍等，我在六楼，现在下来。十几分钟的过会里问题落在材料上，每个项目的终局要解决什么问题，现在做到哪个环节、哪一阶段、进度如何、下一阶段解决什么、最终什么时候达成，这些都没讲清楚。对面有人补了一句，预立项时的材料其实看得挺清楚，可以直接拿来用。两个目标方向摊开，高低差那个认下来了，让大家都具备高阶能力；第一个被提出异议，谁也不该承诺做完这套东西质量就保证升多少，这一条就不讲了。最后落成一句，以业务意愿度为核心，聚焦工作流提效，不完全替代人工。</p>
+<p>下午到傍晚那场两小时的长会，把复盘页的骨架重垒了一遍。以果为因，以价值链破题，用产研融合承托。第一部分直接摆经营成果，避开无中心大盘的宏观争辩，拿局部标杆的硬指标开篇，买家秀外包价差，识别门禁通过率，把省钱和提效两笔账摆在最前。第二部分按六步法铺全年，AI 大赛，汇聚两百多名种子选手，搭 AI 智能平台和小龙虾底座，挖出八十多个场景挑出一批先做标杆，最后沉淀知识。第三部分讲组织形态，产品设计和前端合并，后端开发和测试合并。晚上给各业务线摸 2027 年 AI 费用，空间交易报 6.5 万一个月，按放我家明年月均两千人使用、每月约四万次生图估的，产品研发 0.8 万一个月，空间视觉的预拍已经做完。长会上同时定下四个评估维度，效率，成本，质量，头尾差，内部研发提效的统计口径当场对了一遍。</p>
+<p>昨天卡在口径，今天卡在结构和承诺的边界，这两处其实连着。拿不出结果的时候只能报过程，报过程又怕承诺过头。把经营成果摆在最前面，整页材料的分量就靠几个硬数撑着，数经不经得起问，台下当场就会问。</p>
+<p>另外两场会说的也是同一件事。五十九分钟的明年组织能力会，二三制长访谈的共性问题摊在桌上，有些岗位全员同一个绩效指标，所有人都能达成或者都不能达成，目标值定得偏低，绩效牵引就失效了；做数据的同事说过去三年数据分散，很多内容少被看见，希望数据同学能更出彩。晚些还有一场十分钟的预立项协同会，软装牵扯新零售、林氏放我家和门店摆场，摆场里还分软硬装、设计师和门店运营，最大的问题是信息不同步，于是定了个轻量机制，正式立项前先开预立项会，把目标、分工和职责对齐。链路太长的时候结果对不到具体的人头上，把设计并进前端、把测试并进后端是把链压短，绩效从全员同指标里拎出来也是同一件事在另一头的做法。</p>
+<p>细节也在晚上收口。经营分析 Skill 的评测，浮云下午说指标刚核对完，今晚跑完。之前几轮卡在，只取了 Wiki 没取 BI，两者的数据要互补；skill 里写死必须输出同比和环比，部分指标的口径却缺失；经营类问题跑一次十二分钟，推理档开低直接报错。还有分享链接打不开，白天去协调到只剩本地版本能用，查下来三个原因，访客 WiFi 的限制、挂 VPN、日程里给了群产物的链接，下个版本统一成一个。美指那边用 AI 出图太精美，实拍还原不了，Cris 说生图环节目前纯 AI，没有人工调整也没有评测，短期不会细调。</p>
+<p>明天上午德彬那边要出 AI 趋势那一稿，复盘页也要定稿。以果为因这几个字立不立得住，就看摆在最前面的那几个硬数经不经得起追问，六步法里每一步有没有一个具体的人和一个具体的数对得上。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">到底解决谁的什么事</div>
+    <article><p>五点十七，健新发来一句，有空，跟我过一下目前 AI 项目情况。我回，稍等，我在六楼，现在下来。</p>
+<p>从六楼到楼下这段路，我在脑子里翻那几页材料。真讲起来才发现，终局要解决什么问题，现在做到哪个环节，下一阶段解决什么，什么时候达成，全都没写出来。有人提醒说，预立项时那份材料其实看得挺清楚，直接拿来用就可以；又补了一句，谁也别承诺做完这套东西质量就能升多少。这两句话我记住了，比纪要记得还牢。</p>
+<p>傍晚两小时的长会，把复盘页重新搭了一遍。以果为因，先摆买家秀外包价差和门禁识别通过率，再倒回去讲六步法，最后落到产品设计和前端合并。回到工位我发了团队当日总结。下午四点多，我还在另一个群转过一篇文章，附了一句，如果宣传效果属实，我觉得 AGI 到来了。德彬说这是拆 deepseek 1214 的台，人家刚适配 computer use，GPT 已经换了一套。我回他，那东西比 computer use 快，聪明，还没限制，大脑再聪明一点加上知识，跟一个员工操作电脑没区别。说的时候是真心的。转头看看自己这几页材料，连一个项目的终局都讲不清。</p>
+<p>十六点四十三，Cris 在群里说美指出的图太精美，拍摄的时候还原不了。她说现在的生图是纯 AI 自己跑，没有人调也没有评测，业务拿着图自己再修，或者去 lovart。浮云回她，下周找个时间，这周太忙。另一头，文鑫在群里被人问用了哪个 skill，说取数还是 BI 和 Wiki 互补，skill 里写死了要输出同比和环比，可有的指标口径就是缺的。车方明补了一句，gpt 十二分钟有点接受不了。浮云下午跟我说指标刚核对完，今晚跑完。</p>
+<p>无垠在群里说，今天是最后一天 gpt，明天到期，切 gemini 了。heven 说 Gemini 是唯一让他敲键盘敲累的，字还没敲完任务就跑完了，又说自己一秒都不会再信 GPT，伤太多次。我看了下下午写的那句 AGI 到来了，没接话。</p>
+<p>十八点十二，Cris 发来空间摆场的分工，老店三步，新店反推图纸输入模板，末尾说想排个时间给樱花，不然她时不时就要来催我一下。我盯着这句笑了一下。晚上八点，薯条在群里催德彬，明天上午先把 AI 趋势那一稿整出来。米酒后来把 SEAi 需求分析法贴进群里，有人在下面提起这方法的来历，我说最早是从棒谷一个讲师那里学来的，居然传了这么远。</p>
+<p>晚上八点过后，时间走得慢。七点五十八，AI 听记把三份纪要一条条推回手机。八点零四我问洁敏什么时候走，她说大概还有二十分钟；八点半，她说自己上个洗手间就好了哈。我回了个 ok，站在楼下等她。早上坐的也是她的车，算上今天，这周第三趟。</p>
+<p>二十点二十七，我在群里问，Multica 有人开始调研了吗，那个样子看着像个很理想的 AI native 组织。今天这些会其实都在问同一句，做完了以后，到底解决了谁的什么事。这个问题我暂时答不上来。车还没来。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 996 条（52 个会话）· AI 听记 5 条（4 场工作会议 + 1 场访谈，225.6 分钟）<br>由 Hermes 自动生成 · 2026-12-15 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.remove('on')});
+  document.getElementById('p-'+t).classList.add('on');
+  document.querySelector('.tab[data-t="'+t+'"]').classList.add('on');
+}
+</script>
+</body>
+</html>
