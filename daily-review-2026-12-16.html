@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-16</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.16 周三</div>
+    <h1 class="title">每日复盘 · 2026-12-16</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>842</b><span>聊天消息</span></div><div class="stat"><b>42</b><span>会话</span></div><div class="stat"><b>4</b><span>场会议</span></div><div class="stat"><b>222</b><span>会议分钟</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">解决了谁的什么问题</div>
+    <article><p><strong>今天从早到晚在问同一句话，每个 AI 项目到底解决了谁的什么问题。</strong></p>
+<p>上午十点半，AI 创新组年度复盘，五位同事轮流讲，每人十分钟。我坐在旁边听，材料里写满了进度，做了什么模块、上了什么版本、完成度七成还是五成。终局是什么，现在处在哪一步，拿什么数来证明，这三个问题大多答不上来。一位六月入职的同事说，去年一直走一步看一步，没有方向性的主线。我接了一句，我也没想清楚。</p>
+<p>负责小红书的同事报明年的目标，月均两千篇，业务方最大的口径是四千篇，按三百三十家门店每家每月十篇算出来的。我问她，如果每篇笔记只有两百个小眼睛，这个目标算达成吗。她说业务好像也能接受。我又问，四千篇发出去以后，搜索林氏的时候看到它的概率会不会变高，谁去统计这个数。会议室停了几秒。我上午在会上说，业务没讲清楚价值的时候，我宁愿多聊几轮，也不接这个活。她的立项材料就卡在业务价值那一栏。</p>
+<p>同一件事在下午换了一种问法。经营分析汇报上，一份材料改了两版，效率提升 27.7%，两年中位数；AI 人员占 13%，承接了 24% 的任务占比。成本那一栏写着负数，大家愣了一下，有人直接说，我压根不讲什么周期，直接写效率提升。另一场经营分析会上，新哥把道理讲得更直白，开卷考试，先把答案抄对。新零售的历史分析模板已经摆在那里，先把业务认可的十个指标抄出来，下钻路径照着走，别让模型自由发挥。到傍晚六点五十七，文鑫在群里报了演示结果，新哥看完说，靠谱很多。同一天，同一套东西，下午被追问指标从哪来，傍晚拿到一句认可。</p>
+<p>同一天的另一条线，是往回收。按前一天跟薯条定的预立项机制，我给玲零零报了四个项目，门店摆场数字化、AI 空间视觉、小红书请 PMO 拉内部预立项同频会，睡眠空间先做备案。摆场那条最急，也最乱，业务链路还没串起来，需求、优先级、资源都没对好，连谁主导、范围多大都还在谈。傍晚开了半小时会，一个结论是把边界说清楚，摆场在线化和软装设计是两回事；CAD 转图主要靠脚本，不需要复杂模型，AI 团队先不深度介入，后续生图明确了再协同。这跟上午复盘里那句话是一回事，讲不清价值的活先不接，范围收窄比多接一个项目要紧。</p>
+<p>散会后我们几个人在群里对明年。我说四个指标所有 AI 项目都得有，效率、成本、质量、头尾差，效率排在第一位，这是中心三年战略里的话。真正能撬动的杠杆可能在育苗。AI 大赛报了两百五十多人，后来林氏小龙虾那九百个活跃用户，大多是从这批人里长出来的；这份名单到现在不完整，也没有激励，全靠自愿。我们团队现在六个人，明年八个人，靠这些人覆盖全公司不可能。我说我们有点像病毒，需要宿主，得把这批人变成有名有姓、有组织、有激励的种子池。</p>
+<p>下午四点二十，薯条在群里 @ 我，说我的一个项目延期结项最严重。我回，在推了，一个一个结，结项本身也要点资源。上午我还坐在会议室里问同事，两千篇笔记发出去以后呢，下午就轮到我被问项目什么时候结。先拿结果这四个字，落到自己头上是另一种重量。</p>
+<p>明年如果只能留下一个变化，我希望每个项目汇报的第一页都写上终局和四个指标里的两个数，写不出来的，就不立项。这比再多做几个 demo 有用。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">然后呢</div>
+    <article><p>早上十点半，会议室的年度复盘轮到第五个人。每个人讲十分钟，讲项目，讲做了什么，讲完成度。我听着听着开始问同一句话，然后呢。</p>
+<p>有人说明年小红书月均两千篇，我问发出去以后呢。有人说业务最大的口径是四千篇，按三百三十家门店一家一月十篇算的，我问这四千篇发完，搜林氏的时候能不能更容易看到我们，谁去统计。有人讲视觉标注在三个品类试完了，我问这解决了谁的什么事。问到后来我自己也答不上来。昨天跟健新过材料的时候，他问的那些问题，我同样没答上来。有同事说，我们有点被这些项目的目标困住了，该问的是这个部门自己今年想达到什么。我点点头，心里想的是，我也欠着几笔。</p>
+<p>中午十二点，我忽然发现上午的听记没有录上，在群里喊了一句天塌了，问 Cris 录了没有。她说她录了。我松了口气，顺手发了句哈哈。早上我还在追问每个人有没有想清楚，中午差点连自己说过的话都留不下来。</p>
+<p>上午我把那套《AI 项目资料总入口》知识库建好了，三十三项拆成四块，权限只开给信数 TMT 群。九点多在群里发的时候，有个 AI 自己认了活，把方案和要发的话都拟好，等我点批准。我在群里说，我的 AI 第一次开始自动干活。说这话的时候是真有点得意。可到了下午四点二十，薯条在群里 @ 我，说我的一个项目延期结项最严重。我回他，在推了，一个一个结，结项本身也要点资源。发出这句话以后，我盯着屏幕看了几秒。上午我还在问同事两千篇笔记以后呢，下午别人就问我你的项目什么时候结。过了二十分钟，薯条私聊我，新哥拉的那个群说要讲三件事，你清晰知道是哪三件事吗。我说不太知道诶。两个人对了几句才弄明白，说的是每个业务方向明年最重要、最聚焦的三件事，要打穿的方向，类似三大战役。我们连老板要的三件事都没对齐，还在一本正经地问别人价值讲清楚了没有。</p>
+<p>下午还开了两个会。一个对齐新零售经营分析的指标，新哥说，开卷考试，先把答案抄对。他问支付业绩是从哪份报告里看出来的，为什么不是发货。我一点都不觉得难堪，这个问题问对了。模型答不对，因为它不知道我们企业真正关心什么。我在群里跟同事说，把这件事告诉它，别写成固定工作流。另一个会上，一份 PPT 的成本栏写着负数，效率提升 27.7%，大家讨论着怎么把话说清楚。有人说直接写效率提升就好。数字都不差，难的是让人一眼看懂好在哪里。</p>
+<p>傍晚六点五十七，文鑫在群里报演示结果，新哥看完新零售那套指标和区域下探，说了句靠谱很多。我把那条消息看了两遍。</p>
+<p>晚上七点五十二，洁敏问我拿完加班餐可以走了，你呢。过了六分钟，我跟她说，可能还要再多几分钟，我再布置个任务给AI。八点二十三分，AI 听记推来今天最后一份纪要，小林AI 的终局又收窄了一点，短期只做经营问答，辅助决策验证，先把管理幅度撑大；睡眠空间要先做出一个标杆爆品来证明自己。八点二十四，考勤打卡成功。</p>
+<p>早上坐的是洁敏的车，这周第四趟。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 842 条（42 个会话）· AI 听记 5 条（4 场工作会议，222 分钟）· 团队群当日总结<br>由 Hermes 自动生成 · 2026-12-16 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.remove('on')});
+  document.getElementById('p-'+t).classList.add('on');
+  document.querySelector('.tab[data-t="'+t+'"]').classList.add('on');
+}
+</script>
+</body>
+</html>
