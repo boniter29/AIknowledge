@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-17</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.17 周四</div>
+    <h1 class="title">每日复盘 · 2026-12-17</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>990</b><span>聊天消息</span></div><div class="stat"><b>51</b><span>会话</span></div><div class="stat"><b>4</b><span>场会议</span></div><div class="stat"><b>72</b><span>会议分钟</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">8万块撑不住两套大纲</div>
+    <article><p><strong>今天一整天都在给“90天落了什么”找一个说法，到下班也没找到。</strong></p>
+<p>那份给老板的材料只有六页。下午一场两人十七分钟的会上，有同事直接坐进老板的位置把问题过了一遍，我如果是老板，你之前跟我说 90 天落地，你现在落了什么，落的东西价值是什么，落的情况怎么样，下一步怎么做。他还补了一句更狠的，开头我都不想听了，这是什么思路，我根本没看懂在讲什么。材料上半部分讲流程，每个节点对应 26 年做了什么、发现了什么、还要做什么，后半部分放案例快速预览。六页纸里缺的是开头那句能被听懂的话。</p>
+<p>卡住的地方在价值口径。摆场是今年摊子最大的项目，它在群里被算过很多遍。单次摆场的成本降了，一个月 70 个拍摄项目，一年 800 多次摆场，加起来省 8 万块。Cris 说业务只肯认单次省 100 块这一个指标，这个项目放在成本、效率、质量三个维度里都不太能体现价值。我把数看完，在群里回了一句，总共省了 8 万块。后面跟着一串省略号。明明是一个最大价值的项目，那个价值没有讲得很清楚。傍晚七点十九，Cris 把摆场的价值换成四条定性的话，降低对人的依赖度，把人、场地、家具、软装用得更满，沉淀高质量实拍内容标准，简化业务流程节点。数字说不通，就改成了话。这四条都是真的，但它们一样回答不了老板那句“值多少”。</p>
+<p>两条汇报路线今天都摆到了桌上。一条来自陈超，讲组织能力、超级组织、生产结构变革，2026 年打基础，2027 年做减法。另一条是我们自己那版，第一页写项目目标与价值，四层依次是提升组织能力减少头尾差、任务提效 30%、AI 成本比人工降 50%、质量目前是人工的 80%，推进路径是肥土壤、建基座、育苗子、找场景。我把两套大纲一起发给健新，他回，我觉得让超哥判断吧，核心是能把问题讲清楚就好了。隔了一会儿又补一句，要以实际出发，讲实际情况。我回，是的，讲真实业务。晚上跟 Cris 聊到七点五十一，我说陈超讲的这些词一点都不具象，组织能力到底是什么能力，超级组织是什么形态，标准都不统一。Cris 说，做这个材料，听到最多的就是 boss 根本不关注什么，boss 关注什么。每个人都在替老板说话，谁手里也没有老板的原话。</p>
+<p>另一条线在悄悄收口。睡眠空间的双周会上，货盘健康度管理的数据模型基本做完，口径统一成以财务输出为准。有同事拿小龙虾跑出来的行业大数去对魔镜，对不上，追问底表是不是全量的，答案是不是，财务那边给的是脱敏明细，要看行业总销得单独导一个维度。傍晚六点十二，文鑫把经营分析的技能推到 v4.5.2，核心指标总览执行严格白名单，不多不少，配套指标只能进归因文字。一天里几个团队都在做同一件事，把数的来源和算法定死。价值讲不清，很多时候只是因为同一笔账有三套算法。</p>
+<p>前两天集团经营分析会上，一级长们被说了一个词，表里不一。今天我在群里跟 Cris 举自己部门的例子，我们花时间最多的是 AI 视觉，经营分析 skill 花得少，讲材料时却用大篇幅讲经营分析 skill，数据也跟体感不一致。健新那句“讲实际情况”讲得比我直接。我把这段话说出口的时候，屏幕上那六页材料要讲的正是 AI 视觉。明天上午讲材料，中午小龙虾发版，温德彬列了三个要保证的点，分享链接统一，关掉客户端云端定时任务照跑，三端能续聊。六页纸能不能过，大概只看一件事，摆场那 8 万块有没有被写成一件值得砸资源的事。词再大，也撑不住一个说不清的数。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">我如果是老板</div>
+    <article><p>下午改汇报大纲，一共六页 PPT。坐对面的同事忽然说，我如果是老板，你之前跟我说 90 天落地，你现在落了什么。落的东西价值是什么，落的情况怎么样，下一步怎么做。他把这几个问题一口气问完，又补一句，开头我都不想听了，我根本没看懂在讲什么。</p>
+<p>我没接话。这份材料我改了好几遍，总觉得哪里不对，被他一问，知道了。整份材料在讲我们做了什么。老板要听的是做出来的东西值多少。昨天那场汇报策略会的纪要里也写着，Boss 对流程细节感知弱，更关注组织竞争力和经营价值。于是今天每个人都在替老板说话。Cris 在群里说，做这个材料，听到最多的就是 boss 根本不关注什么，boss 关注什么。我跟她说，陈超讲的那些词一点都不具象，组织能力到底是什么能力，超级组织到底是什么形态。她回了一串哈哈哈哈。</p>
+<p>健新给的答案更省事。我把两套大纲一起发给他，一套是跟陈超对过的组织能力叙事，一套是我们自己做的四层目标。他回，我觉得让超哥判断吧，核心是能把问题讲清楚就好了。隔了一会儿又补一句，要以实际出发，讲实际情况。我回，是的，讲真实业务。就在前两天，集团经营分析会上，一级长们被说了一个词，表里不一，汇报的内容和真实开展的不一致。我当时跟 Cris 说，拿我们部门举例子，时间大多花在 AI 视觉上，经营分析 skill 花得少，材料里却大篇幅讲经营分析 skill，数据也跟体感不一致。说这话的时候，我正在改的这六页讲的正是 AI 视觉。</p>
+<p>摆场那个项目，价值被翻来覆去算了一下午。单次摆场的成本降了，一个月 70 个拍摄项目，一年 800 多次摆场，算下来省 8 万块。我在群里问摆场那一页怎么没有月摆场次数，Cris 把数补上，说业务只肯认单次省 100 块这一个指标，这个项目放在成本、效率、质量三个维度里都不太能体现价值。我回，我后来看了下年摆场也就 800 多次，总共省了 8 万块。后面跟了一串省略号。明明是一个最大价值的项目，那个价值没有讲得很清楚。到晚上七点十九，Cris 把摆场的价值重新列了四条，降低对人的依赖度，把人、场地、家具、软装用得更满，沉淀高质量实拍内容标准，简化业务流程节点。这四条都对，可它们换不来那 8 万块的分量。</p>
+<p>傍晚还听过一个双周会。货盘健康度管理的数据模型基本做完，口径定成以财务输出为准。有人拿小龙虾跑出来的行业大数去对魔镜，对不上，一问底表是不是全量的。财务给的是脱敏明细，看行业总销要单独导一个维度。这跟摆场是同一件事，同一笔账，三套算法，讲不清的时候，先把数定死。</p>
+<p>七点三十三，洁敏发消息说我可以走了哈。我说我还得一会，在跑最新的 PPT。她说好，等你。七点五十，我又跟她扯了两句汇报的事，健新是直接跟 boss 汇报的，陈超总归还是个二级长，标准都不统一。七点零一分那条车费打卡消息我扫了一眼，本周四趟，今早那趟还空着，没腾出手回。八点十五，洁敏问还有多久呀。我说还在跑，估计快了。八点十七她回，好的呢。八点二十七，考勤打卡成功。</p>
+<p>明天上午讲材料，明天中午小龙虾发版，两件事都压在明天。今天替老板问的那几句话，我自己也还没答上来。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 990 条（51 个会话）· AI 听记 4 条（3 场工作会议，72 分钟）· 团队群当日总结<br>由 Hermes 自动生成 · 2026-12-17 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
