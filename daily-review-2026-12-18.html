@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-18</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.18 周五</div>
+    <h1 class="title">每日复盘 · 2026-12-18</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>623</b><span>聊天消息</span></div><div class="stat"><b>44</b><span>会话</span></div><div class="stat"><b>8</b><span>场会议</span></div><div class="stat"><b>454</b><span>会议分钟</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">用数据说明实际改变</div>
+    <article><p><strong>今天所有的会都收到同一个动作上，把这一年的东西写成能被追问的数字。</strong></p>
+<p>上午是自己的那场，AI&amp;海外产品部的白皮书初稿汇报，部门板块整体通过，只需要小幅微调。健新在会上给了个方向，汇报要跳出部门视角，站到中心层面展示全司的 AI 全景、IT 交付链路的变革和知识库建设，还当场质疑了部分指标有没有必要写。下午接着和营销数字化、数据工程、职能线一场场对齐。晚上七点四十一，洁敏在群里 @所有人，白皮书快要来了，每个人先想三件事，2026 年最重要的三项价值产出是什么，用数据说明实际改变；哪些事值得接着做，哪些该停；2027 年只能做好三件，怎么排序、为什么。她说白皮书还是她自己写，要的是大家先替自己把这三问答一遍。这一周从周一的折算口径、周二的先摆果子、周三的解决了谁的什么问题，到昨天六页纸被问“值多少”，今晚落成了一张人人都要填的表。</p>
+<p>数一到嘴边就露口子。技术团队那场复盘里，有人写“AI 提升 2492”，对面看了一眼，今天集团才三千多号人。写的人当场改口，2492 是今年用小灵 AI 和灵视小龙虾的活跃总人数，十一月的数，用来说明规模化应用初步达成，前面那两个字得去掉。同一场会里，原先那句“做 90 分的产品”也被换掉，理由是对 AI 产品要以快为主，做法是先陪业务做 demo，成熟了再往系统里搬。那场的纪要里还记着三个问题，数据口径混乱，管理思维滞后，个人提效没有转成组织提效。几个旧提法一天之内都退了一步。</p>
+<p>汇报本身也在减页数。年终那群人把主体从 27 页压到 20 页，总页数不许超过 30，战略地图和口号删掉，明年只留三大战役，营销中台建设、AI 应用标杆场景打穿、AI 组织能力，门店数字化并回“林氏放我家”。知识库那边定了名字，“数字资产管理”，内容资产、知识资产、数据资产都收进来，按职能维度分类，走统一索引，底层绕着钉钉的审批路径搭。数据工程的复盘被指出缺具体业务案例，要求从做报表转向解决业务痛点。名词、页数、层级都在收，空出来的位置留给场景和数。</p>
+<p>能讲清楚的提效，大多出在流程最规矩的团队。职能线那场两个多小时，财务把线下对账一笔一笔搬上线，原材料销售的整条流程、小红书推广、京东自营账单、电商推广充值对账、快递和基地仓仓储费，原来都在纸上。财务中台加了一台服务器，老系统跑一个内容要十分钟，分到两台能快多少还在验证。营销数字化讲得更直接，效率提升的起点在系统，要先回到业务源头把流程重新看一遍；客服已经封了很多一键入口，人看完再点，下一层交给 AI 的是“不需要人看”的那一段。职能线里有人把话说得直，上来就讲 AI 优先，效率优先也没见优先；还有人把 AI 优先讲成 AI 改变协作方式。这些话不好听，问的都是同一件事，省下来的时间去了哪里。</p>
+<p>晚上的真话来自两个天天用 AI 的人。我在团队群里说，那个群聊记录的任务做了十轮，每一轮都在防御性编程，永远没做好，永远还有漏洞，一天吃掉 Codex 大概 15% 的额度。洁敏后来私聊我，codex 有点无语，花了很多时间在各种核对、各种对齐，她老公说上下文多了会变蠢；她又补一句，用多了之后，感觉不提效了。白天所有人都在填 AI 提效的数，晚上我们自己用出来的体感是不提效。两件事同时成立，工具给出来的东西还要穿过流程、口径和改动才能变成账面上的数，中间那一段没有人写。2492 写不圆，也是卡在这里。</p>
+<p>下周要交的东西已经排上。营运管理部今晚 @我，必赢之战要承接这稿输出，争取下周三出。下周还有品质指标、AI 标杆复盘、费用分析三件待办。白皮书的三问周五晚上才到，周末想不想得清楚，周一的材料上见。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">用多了之后</div>
+    <article><p>上午讲完白皮书，部门那一块整体过，只要小改。下午一直在别人的会里，营销数字化、数据工程、职能线、技术团队，一场接一场。晚上翻听记，一天录了八个会，七个半钟头。真正动手的事只有上午那一件，其余时间都在听别人怎么把这一年讲出来。</p>
+<p>卡罗那场讲完，我给她发了一长段话。说她的方向判断和讲述逻辑都很清楚，她们组是全中心 AI 结合最好的一个组，流程也完善，想找个时间单独学学她怎么复盘、怎么带团队。她回，真的吗，我也基本是 AI 弄的，我还觉得我讲得很不好呢。我说你标准太高，最大的感受是非常平实又有力量。</p>
+<p>下午和玲零零聊起她。玲零零说卡罗原本做 HR，后来转去做 IT 的 HR 板块产品，学习率很陡。她那个职能团队，从三年前接触起，基本每月超勤四十小时，八点九点以后下班，周末也常来。我说他们团队的 AI 落地程度是全中心最高的。玲零零回，他们很守规则，因为对接的业务方都很守规则，人力、薪酬、财务。我又说，卡罗最核心的地方是她能享受和热爱工作，她所有行为都基于这个，这一点我很难学。玲零零说，你的风格管不了太细。我说我比较管大方向。她又说这是软实力，纯分享。我回，我确实也把现有人的能力用到极致了，我们团队也确实缺梯队，无奈大家都是 T2。她说，合理，需要左膀右臂。</p>
+<p>七点二十八，我在团队群里转了一个前下属做的离线看房页，海丝城 78 平米，13.4MB，打开就能看。文鑫说质感真好，YIYI 说她十月也做过一个，没这么逼真。我说这个是 6.3 做的，还可以。</p>
+<p>技术团队那场复盘里，写上去的一个数被当场按住。“AI 提升 2492”，对面的人说，今天集团才三千多号人。写的人自己改口，2492 是小灵 AI 和灵视小龙虾今年的活跃总人数，十一月的数，用来讲规模化应用初步达成。一个词从提升换成人数，这句话轻了不少。到了晚上七点四十一，洁敏在群里 @所有人，白皮书快要来了，每个人先想三件事，2026 年最重要的三项价值产出，用数据说明实际改变；哪些事值得接着做，哪些该停；2027 年只能做好三件，排序说理由。她说白皮书还是她自己写，要我们先动动脑子。</p>
+<p>晚上八点多，我在团队群里说，今天这个任务做了十轮了，每一轮都在防御性编程，永远没做好，永远还有漏洞。做了一天，Codex 用掉大概 15% 的额度，因为 antigravity 用完了。洁敏私聊我，codex 真的有点无语，花了很多时间在各种核对、各种对齐，我老公说上下文多了，变蠢了。我说是的。她又说，我懂你，用多了之后，感觉不提效了。</p>
+<p>白天一整天在讲 AI 优先，讲 AI 改变协作方式，讲用数据说明实际改变。晚上两个每天用 AI 的人聊到的是另外一句，用多了反而不提效。卡罗组能把 AI 用到全中心最高，靠的是规矩、流程，还有每月四十个小时的超勤，材料也是她自己改过、串过的。工具给出来的东西要变成能算的数，中间那段核对和改的活，一样都少不了。2492 写不圆，原因大概在这里。</p>
+<p>明天周六。白皮书那三个问题，我想先在周末写一版。必赢之战的稿子，玲零零要下周三出。卡罗那边还没约时间。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 623 条（44 个会话）· AI 听记 8 条（8 场工作会议，454 分钟）· 团队群当日总结<br>由 Hermes 自动生成 · 2026-12-18 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
