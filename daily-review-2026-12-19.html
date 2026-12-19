@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-19</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.19 周六</div>
+    <h1 class="title">每日复盘 · 2026-12-19</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>59</b><span>聊天消息</span></div><div class="stat"><b>11</b><span>会话</span></div><div class="stat"><b>0</b><span>场会议</span></div><div class="stat"><b>5</b><span>新工单</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">账本按天出数</div>
+    <article><p><strong>周六没有会，两本账照常往前走。一本是一天 5731 元的 AI 消耗，一本是周一要交出去的「用数据说明实际改变」。</strong></p>
+<p>早上八点零七，小林AI 推来今天的重点，第一条回改白皮书，第二条启动 AI 项目汇报下一版，后面跟着 12 月 22 日的货盘标准和摆场出图标准。九点整，模型平台报出 12 月 18 日的消耗，净消耗 5731.58 元，比前一天少 15.68%，本月累计 12.46 万，当天 18.5 万次请求、22.92 亿 token。供应商前三里排第一的是一个空名字，记作 (empty) 的 2060.49 元；渠道第一是腾讯图片（Banala,image2），1553.42 元。昨天的复盘里，两个天天用 AI 的人说完用多了不提效，今天的账本照旧按天出数。白皮书要的是用数据说明实际改变，账本上最顺手能拿出来的是消耗，中间那一段昨天拿 2492 试过一次，没写圆。</p>
+<p>九点十分，Cris 在视觉专项小组发立项待办，@了米酒和 YIYI，六个模块排在同一条线上，拍摄摆场、画布、智能调度、修图、买家秀、CAD 尺寸。12 月 22 日之前交全部 Demo 和需求清单，视觉工作台同日截止，12 月 23 日我评审两个系统方案，12 月 25 日还有一档。拍摄摆场那一串里，前两条是界面框架微调和试用反馈，后四条都写着打通，打通 AI 表、PLM、NBO、FMS，再加一张拍摄架构图。清单把 Demo 和进系统分开列，写的人知道这两件事不是一个难度。周六上午发待办，这六个模块的时间也不是按工作日排的。</p>
+<p>白天的讨论大多不在公司。dws 开源沟通群里，郭义一个下午问了五条，什么账号能批量查考勤、怎么批量拉考勤记录、任意账户行不行、1.0.75 比 1.0.65 更新了什么、日程和会议是不是一个概念。钉仔一条条答，批量查考勤要在组织层面开这个能力，账号落在生效范围内，权限项的可用范围包含这个人；1.0.75 查不到发布记录，最新正式版是 1.0.73；日程是日历里的事件，会议是视频会议，两套命令分开。吴金云在同一时段问有没有能嵌进群里、按我指令发文件的机器人。这些问题里没有一句问模型行不行，问的都是权限开没开、能力归谁。</p>
+<p>晚上的证据在订单群。周六一共五张新单，三张自动办完，修正优惠上午 8 点 48 进、11 点 53 出，赠品解除合并下午 2 点 40 进、4 点 36 出，订单审核变更 5 点 13 进、6 点 18 出，用小时计。剩下两张转人工，一张是订单审核变更，一张是 HB20261219184855650296 打开就报错，报的是 ppiva004 里的省、市、区 ID 匹配系统基础资料异常。AI 员工一天能办掉几张单，看它碰得到哪些权限和基础资料，跟它会不会答题关系不大。dws 群里那几个问题的答案，和这两张转人工的单子，说的是同一件事。</p>
+<p>还有一条没送到的。九点四十一，微信那条兜底提示发出来，近 24 小时有 4 条推送被会话休眠挡住，受影响名单里有每日 AI 日报、洁敏车的晚间打卡、每日复盘生成、AI 听记的周度提炼、周五的钉钉周报提醒。昨晚那份复盘就在名单上。做出来的东西没送到，账面上是零。</p>
+<p>下周三个节点挤在周三前后。白皮书的三问要在这个周末答完，必赢之战的稿子玲零零要下周三出，视觉小组的两个系统方案 12 月 23 日评审。周末还剩一天。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">五条转发</div>
+    <article><p>周六。最早的动静是八点零七，小林AI 把今日重点推过来，第一条回改白皮书，第二条 AI 项目汇报下一版，第三条盯着 12 月 22 日的货盘标准和摆场出图标准。九点整，模型平台报昨天烧掉 5731.58 元，比前一天少 15.68%，月累计 12.46 万。九点十分，Cris 在群里发的待办带了两个 @，六个模块全压在 12 月 22 日之前。九点四十一，微信里那条兜底消息来了，近 24 小时有 4 条推送被会话休眠挡住，名单里写着每日复盘生成。</p>
+<p>十点十七，我把上周的车费清单发出去，12 月 17 日早上那格挂着一个问号。那天早上我没回打卡，一周里难得留一个空，现在看着有点刺眼。</p>
+<p>这一天下来，我自己发出去的消息五条，全在同一个群，全是转发。上午九点二十五发了三条 AI 日报，十一点四十六发 AIHOT 日报，头条 Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本，下午一点四十二发过去 24 小时的一手信源洞察。那条洞察里有两个数我看了两遍，OpenAI 用分类器看了 4 月 1 日到 11 月 30 日的 15 万个内部上下文窗口，不算批量流程，Codex 做的研究设计决定从 4 月到 11 月涨了 16 倍，同期流量涨 8 倍；研究员里 20% 的对话至少有一次决定是 agent 做的。发出去以后没有人接话。周六的群都这样。</p>
+<p>AI 日报里也有两段我停下来读完的。一段是 Anthropic 的 Jack Clark 说，明年 AI 的发展速度会是今年的 10 倍，他建议大家趁圣诞节好好睡觉。另一段是有人拿马赛克试 GPT-6.3 Astra，它靠着色块、字数和上下文把被遮的信息一字不差推出来，换成涂黑，它反倒抓瞎了。</p>
+<p>下午一直在 dws 开源沟通群里看郭义提问。他问什么账号能批量查考勤，怎么批量拉考勤记录，任意账户行不行，1.0.75 比 1.0.65 更新了什么，日程和会议是不是一个概念。钉仔答得很规矩，查考勤要组织开这个能力，账号在生效范围里，权限项的可用范围包含这个人；1.0.75 查不到发布记录，最新正式版 1.0.73；日程是日历里的一条事件，会议是视频会议，两套命令分开。中间吴金云插了一句，有没有能嵌进群里、按我指令发文件的机器人。这些问法我在工作里也天天见，问的是谁有权限、哪个开关没开，模型本身反倒没人问。</p>
+<p>晚上七点三十六，订单群里如风贴了一张单，HB20261219184855650296，打开就报 ppiva004 里的省、市、区 ID 匹配系统基础资料异常，@ 了机器人，机器人试完转了人工。今天订单群一共进来五张新单，前面三张都在两三个小时里办完，最后两张转人工。机器人在周六跑得比很多人稳，卡住它的是一张基础资料表。</p>
+<p>十点多，群里开始有别的东西。十八点四十，闲置群里有人发一台刚拆包的东西，260 自提，多拍了一张，说有些瑕疵，可小刀。二十点零四，有人问公司五楼洗手台有没有人看见一个白色充电宝。今天群里唯一没有人催的问题，是下午一点四十一那条，宠物协会有人发了两张猫，问天气冷了小猫一般怎么过冬，后面补一句，我家的喜欢钻被窝。</p>
+<p>白皮书的三问要在这个周末答完。明天周日，还剩一天。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 59 条（11 个会话）· AI 听记 0 条（周六）· 智能助理当日重点<br>由 Hermes 自动生成 · 2026-12-19 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
