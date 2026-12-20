@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周复盘 2026-12-14 ~ 2026-12-20</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--txt:#e6edf3;--dim:#8b949e;
+        --biz:#58a6ff;--dia:#f78166;--sil:#d2a8ff;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--bg);color:var(--txt);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,sans-serif;
+       line-height:1.85;font-size:16px;padding:28px 18px 64px;}
+  .wrap{max-width:720px;margin:0 auto;}
+  .top{margin-bottom:22px;}
+  .kicker{font-size:12px;letter-spacing:2px;color:var(--dim);text-transform:uppercase;}
+  h1{font-size:24px;line-height:1.4;margin:8px 0 6px;font-weight:700;}
+  .range{font-size:13px;color:var(--dim);}
+  .thesis{margin-top:18px;padding:16px 18px;border-left:3px solid var(--biz);background:#11161d;border-radius:0 10px 10px 0;
+          font-size:15px;color:#c9d1d9;}
+  .tabs{display:flex;gap:8px;margin:24px 0 18px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;}
+  .tab{flex:1;text-align:center;padding:10px 6px;border-radius:10px;border:1px solid var(--line);
+       background:var(--card);color:var(--dim);font-size:14px;cursor:pointer;transition:.18s;}
+  .tab.active{color:#0d1117;font-weight:600;border-color:transparent;}
+  .tab[data-p="biz"].active{background:var(--biz);}
+  .tab[data-p="dia"].active{background:var(--dia);}
+  .tab[data-p="sil"].active{background:var(--sil);}
+  .panel{display:none;animation:fade .25s ease;}
+  .panel.active{display:block;}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .sec-title{font-size:13px;letter-spacing:1px;color:var(--dim);margin-bottom:14px;}
+  p{margin-bottom:18px;text-align:justify;}
+  p.lead{font-size:17px;font-weight:600;color:#f0f6fc;}
+  .biz p.lead{border-left:3px solid var(--biz);padding-left:14px;}
+  .dia p.lead{font-size:15px;font-weight:400;color:#c9d1d9;font-style:normal;}
+  ul{list-style:none;}
+  li{position:relative;padding:14px 16px 14px 34px;margin-bottom:12px;background:var(--card);
+     border:1px solid var(--line);border-radius:12px;font-size:15px;color:#d7dee6;}
+  li:before{content:"";position:absolute;left:16px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--sil);}
+  .foot{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);line-height:1.8;}
+  .dia p{color:#e8dfd9;}
+  .dia p.lead{color:#f2e6df;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="kicker">Weekly Review · Pro</div>
+    <h1>数字说不通，就换成了话</h1>
+    <div class="range">2026-12-14 ~ 2026-12-20 · 7 天 · 14 篇每日复盘</div>
+    <div class="thesis">这周每一页材料都在往下压，从口径压到数字、再从数字压到一句话，压到最后是「用数据说明实际改变」——最顺手能拿出的数是消耗，最经得起追问的数还没写出来。</div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab active" data-p="biz">商业版</div>
+    <div class="tab" data-p="dia">日记版</div>
+    <div class="tab" data-p="sil">沉默板</div>
+  </div>
+
+  <div class="panel active biz" id="p-biz">
+    <div class="sec-title">本周的交叉线索</div>
+    <p class="lead">这周从七场会压到六页纸、再压到一张人人都要填的表，最后每页都写着同一句：用数据说明实际改变。摆场一年 800 多次省 8 万块，最后换成了四条定性的话。</p>
+    <p>周一七场会都在拆账。IT 效能会需求交互时效降 28%、平均交付降 20%，追问落在一个数上，148 是年底那一刻还是全年平均；薯条问 AI 能呈现什么数，德彬用的是创建数一万多，云效完成口径是 8665；晚上各业务线填人力占比，太阳问「AI 人力折算怎么理解，就是大致相当于能顶多少人力资源」，他回的是「AI 大概投入了多少人」。两次错位都不在数本身，在口径。周二把顺序倒过来，以果为因，先摆买家秀外包价差和门禁识别通过率；健新问的四件——终局解决什么、现在到哪个环节、下一阶段解决什么、什么时候达成，材料里都没写。同场把边界划了：以业务意愿度为核心，聚焦工作流提效，不完全替代人工；四个维度定成效率、成本、质量、头尾差，效率排第一。周三换成「解决了谁的什么问题」：小红书明年两千篇、业务最大口径四千篇，追问发出去之后谁会统计搜林氏能不能看到，会议室停了几秒。周四摆场一年 800 多次省 8 万块，业务只认单次省 100，晚上七点十九改成四条定性的话——数字说不通就换成话，四条都是真的，一样回答不了「值多少」。周五「AI 提升 2492」被当场按住，集团才三千多号人，改成活跃人数；「做 90 分产品」也退了一步，改成先陪业务做 demo 再往系统里搬；年终材料 27 页压到 20 页，战略地图和口号删掉，明年只留三大战役。晚七点四十一，白皮书三问落到每个人头上。</p>
+    <p>数背后的另一本账一整个星期没合上。周一同一场会里，需求交互时效降 28%，三万多条任务的单件工时只降 4%，任务平均周期 6.99 天几乎没动，省下的时间在等待和流转里。周五能说清的提效都出在流程最规矩的团队：财务把线下对账一笔笔搬上线，原材料销售、京东自营账单、快递和仓储费原来都在纸上；营销数字化说效率提升的起点在系统；客服把「不需要人看」的那一段交给 AI。同一天晚上，两个天天用 AI 的人聊的是另一句：任务做了十轮，每轮都在防御性编程，吃掉 Codex 约 15% 的额度；洁敏说，用多了之后感觉不提效。两件事同时成立。工具产出要穿过流程、口径和改动才变成账面上的数，中间那段没人写进任何一页 PPT，2492 写不圆也卡在这里。</p>
+    <p>收缩最后写进了日历。周三按预立项机制报了四个项目，摆场最急也最乱，需求、优先级、资源就连谁主导、范围多大还在谈，AI 团队先不深度介入；睡眠空间的口径定成以财务输出为准，底表不是全量、看行业总销得单独导一个维度；小林AI 的终局收窄到只做经营问答。周六订单群五张新单三张自动办完，周日三张同一原因全转人工，dws 群里一个下午五条问题，问的都是权限开没开、能力归谁——AI 员工一天能办几张单，看它碰得到什么，跟会不会答题关系不大。周日视觉专项把终点写上日历：12/22 两个 Demo 和需求清单、12/23 评审、12/25 开发测试评审同步排期、12/30 整合、12/31 正式立项。工时初评这个词第一次出现，它是 25 日排期的输入，算不出来就排不出人；同一天米酒的周报没交，她手上正是后天截止的视觉工作台。</p>
+  </div>
+
+  <div class="panel dia" id="p-dia">
+    <div class="sec-title">一个人的一周</div>
+    <p class="lead">这周的每件事都差一句。</p>
+    <p>周一早上八点五十二，健新在群里问这个数的口径是？他翻出十月九日发给卡罗的原版，讲清 2443 为什么停着不动——原来一进页面按人去重，线上改成点进具体项目才计。九点五十四把话发出去，群里早换了话题。中午面完没来入职的候选人把咖啡杯礼盒寄到三号门，嫣嫣说这是广东的礼节，水总要喝的，他回了一串哈哈哈。傍晚大群里 59 个人把那句「你是我见过最会整的人」刷了 66 遍，连标点都没换；他盯着看了几秒，那是今天唯一不需要口径的话。晚上太阳问 AI 人力折算是不是能顶多少人力资源，他答的是投了多少人。两个人说的不是同一本账，两边都没说错，中间那句都认的话，他今晚没想出来。</p>
+    <p>周二下午转了一篇文章，他说如果宣传效果属实，AGI 到来了。晚上回头看自己那几页，一个项目的终局都讲不清。</p>
+    <p>周三坐在会议室里问「然后呢」，问到第五个人，也问到自己——昨天健新问的，他同样没答上来。中午发现上午听记没录上，在群里喊了一声天塌了。上午他的 AI 第一次自己认了活，他说有点得意；下午四点二十，薯条 @ 他说项目延期结项最严重，他回在推了，一个一个结。</p>
+    <p>周四一份六页 PPT，对面同事坐下来说，我如果是老板，你之前跟我说 90 天落地，你现在落了什么。他一句也没接。晚上七点三十三，洁敏说可以走了哈，他说还得一会，在跑最新的 PPT；她回，好，等你。八点十五她问，还有多久呀。</p>
+    <p>周五一天八个会，七个半钟头，只动手了上午那一件。晚上洁敏私聊他，我懂你，用多了之后，感觉不提效了。</p>
+    <p>周六他发出去五条消息，全在同一个群，全是转发，没人接话。车费清单发出去，12 月 17 日早上那一格挂着问号。</p>
+    <p>周日出去十二条消息，没有一句是自己打的字。周报截止的名单差一个名字，他想问一句，想到是周日，最后什么也没发。下午文慧在群里问有没有人拼单，差一单起送；瑶瑶说吃完还得洗头，文慧说，我借你顶帽子，不用洗了。</p>
+    <p>这一周他一直在替别人问那句「值多少」，轮到自己，也没答上。明天周一，离 12 月 22 日还剩两天。</p>
+  </div>
+
+  <div class="panel" id="p-sil">
+    <div class="sec-title">本周沉默与未完成</div>
+    <ul>
+      <li>白皮书三问周五晚七点四十一才发下来：2026 年最重要的三项价值产出、用数据说明实际改变、哪些该停、2027 只做三件。周六写「周末还剩一天」，周日日记里没有交出一版的记录，周一就要见材料。</li>
+      <li>AI 人力折算：「就是大致相当于能顶多少人力资源」这句话周一晚在群里出现，他答的是「投了多少人」。到周末没有一个对方听得懂、又不夸大自己的答法。</li>
+      <li>摆场 8 万块：今年摊子最大的项目，业务只认单次省 100，数字讲不通就换成四条定性的话。四条都对，仍然回答不了「值多少」。</li>
+      <li>种子池：AI 大赛报了两百五十多人，林氏小龙虾九百个活跃用户大多从这批人里长出来，名单不完整、没有激励、全靠自愿；团队六个人明年八个人，「我们有点像病毒，需要宿主」说完没有人接。</li>
+      <li>自己的项目结项：周三被指延期结项最严重，回「在推了」，本周没有一条结项记录。</li>
+      <li>米酒的周报：到周日二十二点三十仍未提交，她手上是 12 月 22 日截止的视觉工作台；其余四人中最晚一位晚了五十五分钟，没有人催。</li>
+      <li>微信推送：周六、周日连续两天，各有 4 条被会话休眠挡住，名单里含每日 AI 日报、每日复盘、洁敏车周度账单、生日提醒；同一天钉钉六条全发出去。群里看得见，不等于本人收得到，未修。</li>
+      <li>订单转人工：周日三张全是订单优惠异常需修正，全部转人工，周六是五张里三张自动办完；转人工后交到盛辉，处理过程没在群里留记录，上游原因也没人回头看。</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    由 7 天 × 商业版 + 日记版每日复盘交叉生成 · 2026-12-20<br>
+    数据源：Notion Writing Projects / DingTalk 会话与 AI 听记
+  </div>
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click', function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active');});
+    document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('active');});
+    t.classList.add('active');
+    document.getElementById('p-'+t.dataset.p).classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
