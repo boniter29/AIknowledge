@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-20</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.20 周日</div>
+    <h1 class="title">每日复盘 · 2026-12-20</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>69</b><span>聊天消息</span></div><div class="stat"><b>13</b><span>会话</span></div><div class="stat"><b>0</b><span>场会议</span></div><div class="stat"><b>3</b><span>新工单</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">纸面上的立项日</div>
+    <article><p><strong>视觉专项今天把终点写上了日历，12 月 31 日正式立项；今天冒出来的每件事，问的都是同一句，纸面上写着的，有几件已经落到手上。</strong></p>
+<p>早上八点零四，小林AI 推来的当日重点写着今日无会议、无到期待办，唯一的需关注项是视觉专项小组 12 月 22 日的交付节点。九点十分，Cris 在专项小组把这一周多的活排成了四道门。12 月 22 日（周二）前交全部 Demo 和需求清单，视觉工作台同日截止；12 月 23 日我评审两个系统方案；12 月 25 日开发测试评审，同步开发排期；12 月 30 日整合资料；12 月 31 日正式立项。昨天的复盘只写到 12 月 25 日那一档，今天这条线补上了后面两道收口。评审变成了这条链上的第三道工序。12 月 25 日那一档最吃人，因为那天要同步开发排期，排期落纸，方案才从纸面进到人手；12 月 31 日只是盖章。</p>
+<p>分工也写在同一段话里。@Cris 自己扛拍摄摆场，六条，前两条是界面框架微调和试用反馈，后四条全是打通，AI 表、PLM、NBO、FMS，再加一张拍摄架构图。@米酒 画布、智能调度、修图，视觉工作台 12 月 22 日截止，可提前推进。@YIYI 买家秀优先，加 CAD 尺寸。六条里有四条写着打通，打通这一条，画一张图交不了。</p>
+<p>四点零三交上来的周报把这件事说反了一点。Cris 写的是本周完成空间视觉立项稿和影棚调度台需求清单，「下周评审前，重点补齐两套系统的 Demo 和工时初评」。12 月 22 日要两样东西，清单有了，可点可看的两个系统还差着；「工时初评」这几个字今天第一次出现，它才是 12 月 25 日排期的输入，工时算不出来，25 号就排不出人。</p>
+<p>今天第二张账面是周报。五点零一分，我在两个群发了截止提醒，离六点只剩一小时，已提交那一栏只有 Cris 和我，未提交写着 YIYI、文鑫、浮云、米酒。之后三份陆续到，文鑫五点二十一，YIYI 六点十五，浮云六点五十五，最后一份晚了五十五分钟。到十点半，记录里没有米酒的周报，而她手上是 12 月 22 日截止的视觉工作台。一个是没交的周报，一个是后天要交的系统，不知道该先催哪个。</p>
+<p>下午一点三十七到一点三十九，出了三版车费单。昨天那版是 7 趟 105 元，一点三十七更到 9 趟 135，一点三十九补到 10 趟 150，差的三趟是 12 月 17 日早、12 月 18 日早和 12 月 18 日晚，最后那一趟是我上周说「周五两趟」没拆开留下的。今天唯一把纸面改到和实际一致的，是这张表，改法也简单，我下午回了两句话。</p>
+<p>九点四十一，微信里那条兜底提示又来了，近 24 小时有 4 条推送被「会话休眠」挡住，后面跟着五个名字，每日 AI 日报、洁敏车周度账单、每日复盘、生日倒数日、亲友生日提醒。昨天这张名单也来过。同一段时间钉钉那边照常，AI 日报三条、AIHOT 日报一条、一手信源洞察两条，六条全部发出去。一套 cron，两个通道，一个按窗口算，一个不问。群里看得见，不等于本人收得到。</p>
+<p>订单群今天进来三张新单，三张全是同一个原因，订单优惠异常需修正，三张全转人工。塞塞一点四十六问一次，三点五十六和四点零一又各问一次，后两次相隔五分钟。昨天五张新单里三张是机器人办完的，今天零张。转人工之后单子递给了盛辉，处理过程没在群里留下记录，这一类的上游原因也没人回头看。</p>
+<p>12 月 31 日还隔着四道门，最近那道是 12 月 22 日的两个 Demo，前面只剩周一一天。今天对不上的地方里，能补上的只有一张车费单，因为它只差两句话。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">差一单起送</div>
+    <article><p>周日。下午三点十四，文慧在闲置群里发了一张图，问有没有人拼单，两单，差一单起送。柳心意马上接，请我，我跟你拼一下。文慧说拼不起，地哥别搞。草地替她解释，她想拼一份鱼翅捞面。瑶瑶问了一句拼啥，文慧答，螺丝粉。隔了一会儿瑶瑶说，吃完还得洗头发，这么冷的天，不想洗。文慧回她，我借你顶帽子，不用洗了。</p>
+<p>十六点，文慧又问，你们周六周天都不用加班的吗，加班都不用吃晚饭的吗。霞昭回，早班的宝子。同一时间顺风车群里躺着五条，都是今天下班、明天下班，从沙头总部到石湾地铁站、创产、金融高新区。周日公司里有人在。</p>
+<p>今天从我这边出去的消息十二条，日报、洞察、车费单和一条截止提醒，没有一句是我自己打的字。唯一一次来回是下午，我把上周两趟车费回了话，单子从七趟改成九趟，两分钟后又改成十趟。上周五我说「周五两趟」，没拆开，留了个空格，今天才填平。一张表对不对，原来只差一句回话。</p>
+<p>十一点四十的 AIHOT 日报，头条是 Anthropic 又收紧了 Claude 在 AI 研究上的限制。下午一点半发出去的两条洞察里，Harrison Chase 说 2025 年是最大化 agent 质量的一年，2026 年是压低成本的一年，2027 年会是把 agent 安全做到最大的一年；Simon Willison 让每个项目都从同一套 cookiecutter 模板起步，因为把 coding agent 放进一个乱的项目，它会把这个乱照着抄下来。发出去没人接话，周日的群都这样。</p>
+<p>五点零一分，我在两个群发周报截止提醒，未提交那一栏写着四个人。Cris 四点零三就交了，文鑫五点二十一，YIYI 六点十五，浮云六点五十五，比截止时间晚了五十五分钟。到十点半，米酒那份还没看到，她手上是后天截止的视觉工作台。我盯着名单看了一会儿，四个名字，差一个。想在群里问一句，又想到今天周日，最后什么都没发。</p>
+<p>九点四十一，微信那条兜底提示又来了，说近 24 小时有 4 条推送没送到，后面列了五个名字，第一个是每日 AI 日报，最后一个是亲友生日提醒。昨天这条也来过。发出去的和收到的差了一截。我今天的感受很简单，一句没人回的话，跟没说过差不多。</p>
+<p>十点二十五，胖子在闲置群挂出两张酒店券，150 一张，12 月底到期，写的是小姐妹/对象跨年有福了。我往回翻了翻下午那段螺丝粉，文慧的帽子还挂在那儿。跨年还有十一天，离 12 月 22 日剩两天。明天周一。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 69 条（13 个会话）· AI 听记 0 条（周日）· 智能助理当日重点<br>由 Hermes 自动生成 · 2026-12-20 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
