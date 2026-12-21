@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-21</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.21 周一</div>
+    <h1 class="title">每日复盘 · 2026-12-21</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>735</b><span>聊天消息</span></div><div class="stat"><b>46</b><span>会话</span></div><div class="stat"><b>7</b><span>场会议</span></div><div class="stat"><b>113</b><span>分钟听记</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">站得住，牵不动</div>
+    <article><p><strong>今天一整天都在给说出去的数字找依据，最后落在上午九点五十五那四个字上，拍的，体感拍的。</strong></p>
+<p>早上九点二十二，玲零零发来职能产品线的白皮书，问两场必赢之战要不要改口径。她把收集表里那行字也截了出来，任务效率加 30%、任务成本减 40%、任务质量 80%。九点五十四她追问，这表是我们自己预估的吧，论证逻辑都是预估，很难衡量，这几个数怎么权衡出来的。我回了四个字。这套数字在收集表和上周的白皮书里躺了些日子，今天第一次被人从底下问了一句。</p>
+<p>下午三点三十七，同样的追问落到另一份材料上。陈超的 AI 内容生产汇报改到第二版，Cris 两点三十六把 AI 合过的框架发我看。我列出四个没答上的地方。短视频和图文的爆发有没有大数统计，总量是不是真在涨，任务提效之后下一步的核心动作是什么，多出来的人往哪里放。三点五十三我补了一句更要紧的，我们自己的开品数量在下降。需求如果降了，效率提了，成本为什么还在增加。Cris 去问了，回来写，痛点那段是照着 AI 时代的背景补的，没有数量统计，是体感。</p>
+<p>五点钟，话锋从材料转到目的。我跟 Cris 说，陈超烦的原因是这几天一直被找去对齐材料、被说表达不对。实际的问题是我们和他目标没对齐，不知道他心里这件事的打法，也不知道他对终局的想法。Cris 五点四十二说，自己一直很痛苦，痛苦在于不知道跟老板汇报要展示什么，做出来的材料总觉得不够好，有点幼稚，还要迎合两边领导。五分钟后自己接上，核心是通过这个汇报，双方再对齐项目的目标和价值。明天十一点，会排在日程上了，名字叫 AI视觉目标、痛点、路径的对齐。</p>
+<p>指标那头同一天被改了两回。两点整德彬提，月活口径改成一个月用超过 10 天，拿来做明年 AI 优先的指标。上午他刚报过，11 月小林AI 和小龙虾任务发起人去重 1218 人，用一次也进。我让先出 5 天、7 天、10 天三版，十四点十九三张图上来，活跃 5 天 600 多人，7 天 450 多人，10 天 300 多人。我说今年取 5 天，10 天那档和我们说的种子选手差不多。1218 变成 600 多，这是今天唯一一个自己往下砍的数字。</p>
+<p>傍晚五点半，玲零零又问回来，内部 AI 提效上去了，人员数量还是没少。我说 30% 的提效拿去做 AI 了，全信数 AI 覆盖百分之百，减的人不到 30%，因为投进去做 AI 的大概 10% 多，明年要 30% 到 40%。她搬来 heven 的说法，AI 开发任务都在云效，可量化的开发测试工时不进系统，产品那块不可量化的根本不进，很难圈成客观指标。六点十九我把清单列出来，业务驻场、流程梳理、直出 Demo、评测、培训陪跑，都不进需求单。我说重点在于有一个跟体感相符的过程数据能反映真实变化，拍一个比例，或者每月让负责人估一版。她不肯，站不住脚，除非这个指标不上考核不上绩效，模糊也要有模糊的标准。六点二十三是我的问题，考核指标是用来反馈现实、牵引行为的，还是离开现实但可被验证的。</p>
+<p>今天账上换过三轮数字。收集表写的是效率加 30%、成本减 40%、质量 80%，说出去的时候是拍的。月活 1218 人换成 5 天活跃 600 多人，理由是第一年不能定太严，也不能太难看。白皮书大纲第一页那四把尺子是单次任务耗时降幅、人工成本节约、质量达标、头尾差缩短，一把一把都收到单任务那一层；三十几个 AI 项目里只挑 12 个典型场景，也是同一个算法。摊开的守不住，收进来才守得住。</p>
+<p>收窄的代价在别处。明年 30% 到 40% 的人去做 AI，这些活多半不进需求单，不进云效，不进任何一张能导出的表。指标只认账内那一栏，AI 就一直在账外发生，账内永远看不到变化。玲零零十七点零五说这个指标牵不动人，这句话比今天任何一处口径都值得记。指标是为了被验证，还是为了让人动起来，今天撞了四次，每次都先选了站得住。</p>
+<p>明天十一点那半小时，要问陈超的不是材料怎么改。有效内容的需求有没有真涨，供给有没有出现看得见的变化，这两个答案决定我们和他共担的那笔资源是不是明白账。视觉专项的 Demo 和需求清单后天要交，12 月 31 日立项，中间隔着 12 月 23 日的评审和 12 月 25 日的开发排期。今天留下来的是一份 9 页大纲，一张四层 15 项的基座表，一个收窄了的活跃口径。至于那三个数，到今晚还挂在那里。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">体感拍的</div>
+    <article><p>上午九点五十五，我在群里回了四个字，拍的，体感拍的。问的人是玲零零，她九点五十四把收集表里那行字截出来问，任务效率加 30%、成本减 40%、质量 80%，这几个数是怎么权衡出来的。回的时候没觉得有什么，回完才想起来，这张表上周还摆进过白皮书。</p>
+<p>一天的活就从这四个字开始。</p>
+<p>下午两点三十六，Cris 把 AI 合过的两版框架发我，说先给我看看，还没给超哥。两点三十八我回，他要觉得不满意就再让他自己改一版。三点三十七我列了四个问题发过去，其中一个问的是总量，短视频和图文的量有没有大数统计。三点五十三我又补一句，我们自己的开品数量在下降。这句话发出去，对面静了一会儿。</p>
+<p>Cris 五点多说，自己一直很痛苦。痛苦的点写得很清楚，不知道跟老板汇报要展示什么，材料做出来总觉得不够好，还有点幼稚，又要迎合两边领导的想法。五分钟后自己接了一句，发现对这件事的理解格局小了。我看着屏幕，想起下午说过的话，我们和他目标一直没对齐，不知道他心里这件事怎么走，最后想做成什么样。</p>
+<p>两点整，德彬在群里提了一个口径，一个月用超过 10 天算活跃，拿来当明年 AI 优先的指标。上午他刚报过数，11 月小林AI 加小龙虾任务发起人去重 1218 人，用一次也进。我让他先出三版，5 天、7 天、10 天。十四点十九，三张图上来，下面跟着一行字，活跃 5 天保持在 600+，7 天 450+，10 天 300+。我说今年先取 5 天，10 天那一档和我们嘴里的种子选手差不多。</p>
+<p>1218 和 600 之间差着六百个人。这六百人一个月只用了一到四天，问过小林AI 几件事，就算进来了。</p>
+<p>五点半，玲零零又问回来。她说内部 AI 提效上去了，人员数量还是没少。我解释 30% 去哪了，拿去做 AI 自己的活，明年还要拿 30% 到 40% 的人去做。她说 heven 那边讲过，AI 开发任务全在云效，可量化的开发测试工时不进系统，产品不可量化的更不进，很难圈成客观指标。六点二十一，我说重点是有一个跟体感相符的过程数据，拍一个比例也是方法，每月让负责人估一版也是方法。她回，不能这样，站不住脚，除非这个指标不上考核不上绩效，模糊也要有模糊的标准。</p>
+<p>上午我承认三个数是拍的，傍晚我想把拍说成一种方法，被人堵了回来。中间只隔了八个小时。</p>
+<p>十七点十三，嘉墨说那张部门补卡表的模板导不进系统，把顶部的合并单元格取消再重新合并就好了，问我是不是动过格式。我说 AI 出的。前面还跟了一句，这么奇怪。一张部门补卡表，我们这边六个人，加上松松那边四个，Jammy、秀洁、艺松松、Jamo，一起补 12 月 11 日团建那天的卡。表是 AI 做的，格式坏了，人再手动合回去。</p>
+<p>十八点十分，Cris 说明天冬至，家里好多人聚餐，想提前一个小时下班回家吃饭，准点走路上会堵。我回冬至团圆快乐，好的。</p>
+<p>二十点零五，我给德彬发消息，中心白皮书缺一个信数内部研发提效的 Before/After，之前复盘提过营销中台 103 个菜单，从大约一年缩到两个月，我想让他核清三件事，一年是怎么估出来的，低代码模板和 AI 编程各自干了什么，实际起止、人天、上线缺陷，再顺手对一下之前页上写 90%、口述 80% 的代码占比。一分钟前我刚在信数 TMT 群发过一条，收集表加了两列，AI 核心场景和归属二级长，另开一张四层 15 项的基座表，请各域本周花三分钟核对。</p>
+<p>十九点二十四，洁敏说还有十分钟可以走。我回收个尾，结果拖到二十点零三。走之前我说要跟健新说一声他的内容等会给他，然后去了趟洗手间，我们一起下楼。二十点十三打下班卡，两分钟后手机又推来一条，二十点十五上班打卡成功。我看了两遍，不明所以，也就没管。</p>
+<p>十九点整小提发来过一条，问今晚坐不坐洁敏的车。那时我还盯着屏幕，没回。</p>
+<p>今天出太阳，早上五度。中午刷到一条员工征集，说明天下午三点在四楼电梯间投票，选这个冬天最暖的一件工作小事，投稿截止今天中午十二点。我错过了。</p>
+<p>明天十一点，还要跟超哥聊那半小时。要问的问题今天已经想好了，有效内容的需求到底有没有涨。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 735 条（46 个会话）· AI 听记 7 条（113 分钟）· @我 7 条<br>由 Hermes 自动生成 · 2026-12-21 20:35 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
