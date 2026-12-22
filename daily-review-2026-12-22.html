@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-22</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.22 周二</div>
+    <h1 class="title">每日复盘 · 2026-12-22</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>749</b><span>聊天消息</span></div><div class="stat"><b>47</b><span>会话</span></div><div class="stat"><b>11</b><span>场会议</span></div><div class="stat"><b>260</b><span>分钟听记</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">答不上为什么</div>
+    <article><p><strong>今天在好几场会上都问到了同一个问题，为什么做，答出来的多半是接下来要做什么。答不上的那几处，今天统一往回收。</strong></p>
+<p>跟邓总那场对话前后复盘了两遍，四十三分钟加九分钟。他说自己这个部门往后做的事，就是给全公司做 AI 落地。我问为什么做 AI，他一路讲的是提升有效内容供给的规模；再问为什么非要把这个规模提上去，问了几遍没有答案。他提到消费者导向，说没有标准就要建标准，缺路径就要建路径，还要把所有流程串一遍。省下来的人，他打算转去做上下游、人力、客服、产中的 AI 落地。卡罗下午说，聊下来觉得他说得很虚，长远的组织能力讲了一堆，眼下和阶段性的价值产出一个没讲。复盘到最后我把判断说出口，他拿到 AI 之后，看哪里都是钉子。他的部门明年三月跟小郭合并。</p>
+<p>往回收，今天发生在四件事上。视觉那条线三个人，Cris、米酒、依依，投在 AI 视觉上合起来大概一个到一个半人。米酒一半在海外 B to C，依依一半在海外 B to B，还兼着小红书和素材库，投过来一成左右。业务那边开了十二三个专项，我们只留三个，拍摄摆场、小林生影、买家秀。会上有句话说得直，我绝对不会陪他把战线拖那么长，对方找过来的基本都拒了。下午批了大江一份资源申请，磨坊·客服能力训练场，拿语忆平台 52.8 万通售前会话做样本，给客服 12 项能力打分，看 22 个小组的分布和短板。这个项目不铺面，往一个岗位里挖。</p>
+<p>测试这条路，文鑫把林氏小龙虾遇到的错题拆成 20 个板块，让测试拿到表就知道该测什么。会上有人把路径从头摆了一遍，肥土壤、建基座、育苗子、选场景、打标杆、持沉淀，一步都不能少，整个技术那头有一百三十多人，先缩到开发加测试的四五十人，让这波人跑通这套规范。错题本是按测试自己的标准做的，测试认不认，愿不愿意填，这场会里没人能回答。会开完落下一句共识，提效项目重新规划，个人提效和组织级项目分开算。</p>
+<p>培训那场只有七分半。审计监察部想单独开一场，会上有人看得透，集体课他不来听，非要单独给部门讲，要的就是这个形式，讲什么甚至都不重要，培训一场，完了要看到效果。全司的培训改成分层，种子选手、高频用户、普通用户，珍珠负责开放报名和收问题。下午嫣嫣来邀课，也问我一句，培训完你们会有什么交付上的变化。这句话跟上午会上的判断对上了。</p>
+<p>指标那头从昨天接着往下走。昨天 1218 人收到 5 天活跃 600 多。今早九点三十三，玲零零补了一层，这些是标杆的阶段性产物，有些还是理论值，今年标准是 40 到 60 分，明年 80 到 90 分，今年挖场景、打标杆，明年深化标杆。她打了个比方，要解决佛山到广州的通勤，今年造了一辆自行车，今年的标杆就达成，明年业务真骑车从佛山过去吗，得给自行车装马达，或者直接造小汽车，同时还要修公路。她给的考核定义更准，一年打穿 2 到 3 个有业务方认可的成熟标杆，整条链路跑通。</p>
+<p>数字对不齐的地方，今天出现三处。yaya 傍晚补了成本分析那一行，我把前后几列摊开对，她回，2000 多个编码 2 到 3 个工作日压到 4 分钟一次，是原材料成本核算；单份报告 1 周 1 人天压到每天 10 分钟，是行情分析报告，两件事填进了一格。早上会里口述过放我家高频门店 600 多家，十二Ly 刚发的新版立项 PPT 里，在营 673 家，月均用够 10 次的基线 26%。睡眠空间双周会的进度表，53 项任务完成 10 项，完成率 19%，3 项延期。铺开的时候几十几十地记，收窄时才发现每一条都要单独核。</p>
+<p>陈超那场汇报的听众，今天换了三回。早上健新说陈超周五没空，想推到下周。十二点我给陈超发的是新哥的意思，这周讲，重点在交流，材料不用花太多心思。中午又定成先跟中义讲，下周再给 Boss。下午健新转来陈超的话，咦，怎么变中义了，不是 Boss 吗，中义没有之前 Boss 和慧姐了解得那么多，从来没跟他汇报过这个。汇报本身也在改。那场五十五分钟的会一开头就把目的掰了回来，要的是借汇报把双方的目标和价值对齐，打磨材料在其次。九页的呈现稿大纲收到反馈，产研那两个场景，原材料分商和从原料到成品的成本分析，合一个或者挑一个，睡眠空间的产经和产设并到一页。晚上白皮书 AI 板块 10 页大纲改到 V4。</p>
+<p>明天上午事挤在一块。巡店报告和放我家后续方向同频改到九点到十点，撞上我九点半的拍摄摆场与小林生影方案评审，重了半小时；玲零零要开组织指标提效调整的会，定 AI 指标的口径；文鑫要拉测试场景的对齐会；下班前还要把玲零零经营规划里的 AI 板块补完，白皮书 10 页大纲等着 Mac mini 醒过来出视觉方案。12 月 31 日立项。收窄之后，每一件都要答得出为什么，答不上来的，明年三月会有人再问一遍。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">从超级个体到超级组织</div>
+    <article><p>十七点二十一，我把上个月的绩效截图发给嫣嫣。1.1。我领导对我的要求挺高，要求是让林氏从超级个体到超级组织。</p>
+<p>在这之前我先说了别的。我现在的数字员工已经能替我干活，自动盯我开的会和钉钉消息，把待办挑出来，把活干好，给我几个选项，我点完审批，它再交付。我有一半的任务可以 AI 直接帮我交付。说完这些我才把截图发过去。</p>
+<p>嫣嫣回，他应该很想让你把林氏放我家做好。我说我个人提效到了极致，组织落地其实也还 ok，但要求是让林氏从超级个体到超级组织，所以我还没做得足够好。她回四个字，任重道远。我发了个流鼻血的表情。</p>
+<p>半个多小时前，她来找我，让我明年抽半天给她们部门讲一次课，说这是她接到的社交任务。我说这两天在白皮书上，临时排不动，先问主题是什么、要解决什么问题。她说她们那边定期开课的，让我团队的伙伴开课，我们报名就行，只是人会不止我们部门。然后她问我，你领导具体怎么说的。她还问，每一场培训要有培训的价值，培训完你们会有什么交付的变化。</p>
+<p>我一条一条列给她。培训这一场、做这个标杆，解决了什么问题；解决的问题是不是真问题；培训、落地、标杆的选取有没有打法；Boss 和 CEO 一直在问 AI 落地了啥，企业经营问题有什么改善，成本结构有没有优化；就那么几个人要管全公司的 AI 落地，不得把路径想清楚，不得找价值大的地方切进去吗。她说，看到了一位合格的打工人。我说我觉得这些思考是对的，是要回答这些问题。她说，好家伙。</p>
+<p>这些问题她没问，是我自己在列。</p>
+<p>跟卡罗那场会，我们把一位部门负责人的定位掰开看。问他为什么做 AI，他答提升有效内容供给的规模；再问为什么非提这个规模，两遍都没有答案。卡罗下午跟我说，她聊下来觉得他说得很虚，长远的组织能力讲了一堆，眼下和阶段性的价值产出没有。会上有人讲，他拿到 AI 之后，看哪里都是钉子。这个部门明年三月跟小郭合并。</p>
+<p>中午我也问了陈超同样的话，你和小郭什么时候合并，以后你们谁说了算。聊完我回了一句，明白了，主要是职能调整。</p>
+<p>十二点零三，我给陈超发的是另一件事。新哥说要不这周讲，重点在材料之外的交流，材料不用花太多心思准备。这场汇报的听众今天换了三回，先是 Boss，中午变成先跟中义讲，下午健新转来陈超的话，咦，怎么变中义了，不是 Boss 吗，中义没有之前 Boss 和慧姐了解得那么多，从来没跟他汇报过这个。</p>
+<p>往回收的会也开了好几场。视觉那边三个人，真的投在 AI 视觉上的合起来一个到一个半人，对方开了十二三个专项，我们只留三个。有句话我记到今天，我绝对不会陪他把战线拖那么长。文鑫把林氏小龙虾的错题本拆成二十个板块，有人说这条路径一步都不能少，整个技术 130 多人，先缩到开发加测试的四五十人跑通。</p>
+<p>十七点十五，嫣嫣问我今天领冬至礼物没有。我领了巧克力，诺梵松露，家里堆了一堆没吃完。她说她们那边只有火锅、水果、芝麻糊、坚果，她拿了两份水果。她说起每个部门的礼品都不一样，问，现在还是不堪入目吗。我说现在没有了，只是小林AI 和林氏小龙虾有的开卷考试都能答错，boss 问过的知识库问答，答错了。我说这些已经不是重点了，现在重点在产中、新零售、品市的落地场景。她说，知识库有些回答得确实不伦不类。</p>
+<p>开卷考试都能答错这句，跟我半小时前说的一半任务能交给 AI 搁在一起，很像今天的我。</p>
+<p>早上八点四十二，我在小分队发了当天的协同待办。晚上七点四十七，我还在群里跟健新和德彬讲 Skydive 开源的四种用法，说它本质上像一种 skill 的能力，找场景可以从现有标杆和通用工具两个方向切。二十点零五，考勤打卡机说下班打卡成功；二十点零六又来一条，上班打卡成功。昨天是二十点十三和二十点十五。两次都没管它。</p>
+<p>六点五十九，我问轩然 BG 货是什么。他说是线下的毛利款分类，货品分 a 到 g，利润高的款分到 B 和 G，线上不是一样的打法。我一边问，一边把浮云的疑问转过去。做 AI 产品的人，要问别人才知道自家货怎么分类。</p>
+<p>二十点二十三，屏幕右上角跳出一条消息。白皮书 10 页 PPT 的前置取证全齐了，轩然那份 29 页的模板找到了，23 张首选案例图也找齐了，派给 Mac mini 出视觉方案的时候，它离线了。明天九点半评审，九点还有一场同频，先撞半小时；下班前要把玲零零经营规划里 AI 那块补回去；白皮书大纲今天改到第四版。窗外十三度，我把电脑合上。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 749 条（47 个会话）· AI 听记 11 条（260 分钟）· @我 4 条<br>由 Hermes 自动生成 · 2026-12-22 20:42 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
