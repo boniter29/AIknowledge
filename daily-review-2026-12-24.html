@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-24</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.24 周四</div>
+    <h1 class="title">每日复盘 · 2026-12-24</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>888</b><span>聊天消息</span></div><div class="stat"><b>60</b><span>会话</span></div><div class="stat"><b>5</b><span>场会议</span></div><div class="stat"><b>264</b><span>分钟听记</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">口径写下来了，那张图没有</div>
+    <article><p><strong>今天一整天都在把说出去的话改小一号。主标题从改变工作方式退到任务提效，覆盖率那个 2900 被拆成用过的人，共担共享要落成 SMART 的必须做和不能做，白皮书里的成本分析从省下核算时间改成每天看一次行情。改到经得起追问的都改了，改不动的在晚上，门店群里那张图。</strong></p>
+<p>下午三点五十四那场评审只有五十来分钟，改的全是措辞和口径。主标题在 AI 协助、AI 赋能组织提效、AI 赋能工作提效之间试了一圈，最后落在任务提效，指标跟着落到任务层。理由讲得直，组织提效还没论证，今年在打认知，东西不能讲太满。同一场会里覆盖率被拆开看，两千九是「用过」的人，公司约三千人，讲成活跃会被追着问；健新说两千几也不敢讲，拎回去重做。门店 ROI 把租金写低，被当成口径有问题的例子。还加了一章不足与问题，放在总结后面、接明年的规划。会上有句实在话，指标精简是为了减少博弈。</p>
+<p>这条线走了四天。周一玲零零截出收集表里那行 30%、40%、80%，问怎么权衡出来的，我回四个字，拍的。周二问邓总为什么做 AI，答的是把内容供给规模提上去，再问为什么就没有答案。周三玲零零一句「真有那么多吗，写出去有人信吗」，27% 的中位交付时效改成 20%，晚上我把小红书一年、四千篇笔记、省掉两个实习生摊开，说跟没做区别也不大。今天材料自己收口，词改小，数挂口径，结尾主动留一章讲不足。到这一步，比前面三天都好落笔，也更难看。</p>
+<p>五点那场一百一十一分钟，从买家秀讲起。头部爆款月均要三百套买家秀，一套是一个 SPU 链接底下一批用户返图；种草视频每月一千多条，公式化、重复、价值低，所以先切这两块。以前三个月出九十七条，现在操作的人缩到七个。后半段讲审美。品牌视觉拆成亲和力、时尚度、松弛感，落到五大风格和二级风格，中古风的深色配比定在七成；品、软装、模特先打标签，再由 AI 匹配。会上的说法是把填空题变成选择题，不再讲什么叫自然什么叫治愈，只讲什么颜色；跨渠道允许 1.1、1.2、1.3 的变装，不许 1 变成 2。健新收尾说，AI 是工具，能撬出多少在管理者的认知。</p>
+<p>六点二十二，关键用户交流群里做门店的林璐连着发了几条。颜色都不一样了，豆包都比这个颜色协调，那绿植那灯那挂画都挨起来了，林氏放我家不如之前出的效果好了。十九点二十三她又补一句，都不好意思给客户发。同一个下午，椿木在另一个群问软装测试的进度和效果，说又有门店在吐槽软装了。十二Ly 的解释是有导购反馈之前软装和色调调得过于美化，所以改了下，最近在测怎么保住还原度和质感。两边都在同一天，两边都对。过度美化和不像互相打架，谁最近发声，标准就跟着谁走一次，改完另一头再响。白天那套标签和规则讲的是品牌整体的空间策略。这张图里的黑茶色沙发、床和餐桌的地毯、导购能不能用自己相册里的照片，都还没落到。</p>
+<p>十九点五十二我在 3.0 的群里说了更前一层。现在很单点解决问题，用户提软装就解决软装，提摆放就解决摆放。没有人识别用户提的算不算真问题，是我们刻意做成这样、用户不明确标准，还是确实不好用；不同导购的需求冲突，以谁的为准；生图质量没有往下拆，是摆放、场景还是色差，先解决哪个，节奏怎么排。我让下周把林氏放我家的开展节奏对齐会拉起来，门店端也要拉齐。泰源回的是先共识我们自己的优先级，我接回去，优先级还是按业务需求来。</p>
+<p>白天还有一场九十一点七分钟的团队共创。六个价值观过了一遍，简单坦诚、正直务实、极致专业、感知未来、共担共享、自我驱动。会上说价值观进晋升考核也进面试，之前有个深大人工智能硕士的候选人卡在简单坦诚这一维，没录；欧卡我抽到第十二张，牧羊，我说像战略牵引，领头羊带着一个方向走；公司大事记猜年份，米酒那组只答对一题。最后要落成符合 SMART 的必须做和不能做，再出月度改进措施。</p>
+<p>晚上七点一十，我在产品小分队对文鑫和浮云说，催别人交东西交不了、推进不下去，这是自己的视角；换成对方的视角，看为什么协同交付不了、有没有卡点、需不需要支援，把我需要你做什么换成我们一起达成这件事还需要我做什么。浮云六分钟后回，重点是协同效率，已经就后续协同方式达成一致，暂时不需要你介入。同一天十七点五十八，薯条在另一个群问文鑫，信数的 AI 项目进度有没有更新。共担共享要落下去，先碰到的多半是分工和节奏，意愿反倒好说。</p>
+<p>七点一十五，刘晨阳的 offer 审批过了，AI 产品创新部，产品经理，T2-2。Summer 说，如果不是你的坚持，这个 offer 你可使了超大劲，虽然还没入职不算最终胜利，现在被鸽怕了。我回她，我为这个 offer 简直说燃尽了。十八点轩然把 2027 年度经营规划 V1.1 发过来，一句「水哥，请查收，靠你了」，我说明天尽量搞定。十九点五十四还开了七分钟的会，只为改白皮书上一句，成本分析值在频率，行情从半个月一次变成每天一次。</p>
+<p>接下来三天压着三件事。29 号上午十一点 27 年 AI 视觉全流程串联试点规划对齐，放我家那场开展节奏会，还有这份规划 V1.1。材料里第一次主动留了一章讲不足，晚上群里就摆出一次不足，只是它不在表格里。那张图到底什么样算好，今天没写下来。下周写不出来，下个月群里还是这几句话，换个人说一遍。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">不好意思给客户发</div>
+    <article><p>两点十二，共创会开始。会议室七个人，我把议程投上去，第一趴五分钟，米酒坐在旁边按自己的计时器，我说完一趴她按一次。</p>
+<p>开场我讲了这个课的来历，育木计划里上过，觉得有用，就带回团队讲一次。团队成立时间短，有些靠自己推不动的事，得一起认下来。六个词摆出来，简单坦诚、正直务实、极致专业、感知未来、共担共享、自我驱动。我让大家都写下来，这个大家还是要知道的。后面跟着一句有点扫兴的话，价值观进晋升考核，面试也看。之前有个深大人工智能硕士的候选人，卡在简单坦诚这一条，没录。</p>
+<p>抽欧卡，十二张摊开，轮流说自己的联想。我抽到第十二张，牧羊，一个人拿拐杖赶一群羊。我说像战略牵引，领头羊带着往一个方向走。浮云抽到第六张，几条很简单的线，他说公司像在塑造人格，跟前司不一样。YIYI 是第一张，壁炉，她说里面有光，有活力，自我驱动。米酒抽到彩虹那张，讲团建和桥，从内到外延伸。</p>
+<p>猜公司大事记的年份，规则是不许查，猜中月份加十分。我们组把婴童、全屋定制、海外都猜在 2021、2022 附近，错得挺整齐。米酒那组只答对一题。最后要落成两列，共担共享和自我驱动，各写必须做和不能做，符合 SMART，再出月度改进措施。积分第一的请下午茶，五十块以内。</p>
+<p>三点五十四换一场会，接着审年度材料。五十来分钟，改的全是说法。主标题在几个版本里来回，AI 协助、AI 赋能组织提效、AI 赋能工作提效，最后定在任务提效。理由讲得直，组织提效还没论证，今年打认知，东西不能讲太满。覆盖率那个数被拆开，两千九是「用过」的人，公司约三千人，讲成活跃会被追着问。健新说两千几也不敢讲，安排拎回去重做。有人说门店 ROI 把租金写低了，正好拿来当口径有问题的例子。最后定下加一章「不足与问题」，放总结后面，接明年规划。会上有一句我记住了，指标精简是为了减少博弈。</p>
+<p>五点整那场一百一十一分钟，讲一整年的 AI 内容生产。买家秀头部爆款月均三百套，一套是一个 SPU 链接底下一批用户返图，种草视频一个月一千多条。这些活公式化、重复、价值低，所以先切它们。以前三个月出九十七条，现在操作的人缩到七个。后面讲审美，亲和力、时尚度、松弛感，五大风格往下拆二级，中古风深色配到七成，资源和品都打标签，AI 把符合标准的几套摆出来，人再挑。跨渠道允许 1.1、1.2、1.3 的变装，不许 1 变 2。健新收尾说 AI 是工具，能撬出多少在管理者的认知。</p>
+<p>七点五十四加了一场七分钟的会，改白皮书上一句话。分商是销售在做，一个人一天处理完所有订单大约一小时，业务说这个体感是对的。成本分析那页原来写省时间，会上有句说透了，范围没变，变的是频率，行情从半个月收一次变成每天收一次，签价的参考就从单点变成连续。我说明白，这段描述我改。为了这一句坐了七分钟，值。</p>
+<p>写到这里都顺。转过头是六点二十二。</p>
+<p>关键用户交流群里，林璐一条一条发，颜色都不一样了，豆包都比这个颜色协调，那绿植那灯那挂画都挨起来了，林氏放我家不如之前出的效果好了。十二Ly 解释，有些导购反馈之前的软装和色调调得有点过度，所以改了下，最近在测新的软装搭配和色调的协调度，优先保产品的还原度和质感。林璐又说，之前我打算给她放相册里的可以，现在必须选商品里面的。再往后一句是，都不好意思给客户发。</p>
+<p>这句我看了好几遍。白天一整天都在改说法，改到每一句都能被追问、都有口径，对着一张图，我一句现成的话都拿不出来。图片没有口径可配，只有好看和不好看。昨天七点四十二我在对话框里也打过一句，小红书做了一年，四千篇笔记，省掉两个实习生，跟没做区别也不大。今天这件事换了个方向，我们改色调是为了保质感，门店看到的是色差、软装乱、功能回退。改哪一边都有人不满意，因为什么算好还没写成字。</p>
+<p>七点五十二我在 3.0 的群里写了一段。现在很单点解决问题，用户提软装解决软装，提摆放解决摆放。没有人识别用户提的到底算不算真问题，是我们刻意做成这样、用户不明确标准不习惯，还是确实不好用。不同导购提的需求会冲突，以谁为准。整体的生图质量没有往下拆，摆放、场景、色差，先解决哪个，节奏怎么排。我让下周拉开展节奏对齐会，门店端一起拉。十二Ly 在群里补了一句，他在出材料，弄完他来拉。</p>
+<p>晚上还有一段不那么好看的对话。七点一十，我在产品小分队说，催别人交东西交不了、推进不下去，这是自己的视角，换成从对方的角度看，为什么协同交付不了，有没有卡点，需不需要支援。六分钟后浮云回，已经就后续协同方式达成一致，暂时不需要你介入。我看着这句话想了一会儿。白天刚讲完共担共享，晚上就碰到边界。共担共享难的地方可能就在这儿，谁都要先把各自的分工划清楚，划清楚之后才谈得上一块担。</p>
+<p>七点十五，刘晨阳的 offer 审批过了。Summer 打来一长串，如果不是你的坚持，这个 offer 你可使了超大劲，虽然还没入职不算最终胜利，现在被鸽怕了。我回，我为这个 offer 简直说燃尽了。她说她那边人力啥都没有，我说今年拿了标杆团队，有一定经费，明天我们刚好圣诞，约了下午茶，给你带一份。她说吃醋了，又说靠你接济了。</p>
+<p>十八点轩然把 2027 年度经营规划 V1.1 发过来，说水哥请查收，靠你了。我问今天是不是没对规划的部分。她说问问零零。我说这个有 ddl 吗，我还想再确认一些东西，没那么快。十九点二十二我说尽量明天搞定。</p>
+<p>二十点二十一分，考勤机报下班打卡成功。明天是圣诞，下午茶约好了，答应给人力带一杯，Summer 那份也记着。轩然那份 V1.1 还躺在对话框里，我说尽量明天搞定，后面跟了四个哈哈哈哈。笑完还是得把它打开。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 888 条（60 个会话）· AI 听记 5 条（264 分钟）· @我 12 条<br>由 Hermes 自动生成 · 2026-12-24 20:40 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
