@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-25</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.25 周五</div>
+    <h1 class="title">每日复盘 · 2026-12-25</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>705</b><span>聊天消息</span></div><div class="stat"><b>47</b><span>会话</span></div><div class="stat"><b>10</b><span>场会议</span></div><div class="stat"><b>284</b><span>分钟听记</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">有没有一个系统</div>
+    <article><p><strong>今天一个没参加过我们周会的人把这一年的账重算了一遍，结论是东西做了很多，价值说不出来。他的尺子有三句，上了一个系统，解决了什么问题，带来多少价值。这条尺子今天在四场会上各量了一次，量到的都在同一处。</strong></p>
+<p>中午十二点五十一，我在小分队群里提了个要求，下午讨论前每人用一句话讲清自己产品线的阶段进展，完成了什么、在做什么、下一步、现有效果。一点四十二我转给德彬一句，要不要先跟新哥确认周会这种形式是不是他想要的，他想听整个 AI 版块还是经营问答，我这边的资源一直聚焦在几个专项上，可能只是经营问答这几个事他看不到进展。</p>
+<p>半天之后回来的评价是这一年 AI 看起来做了很多东西，实际上基本没产生价值。他撞到的卡点描述得很具体，一个会话里说的东西，另一个会话读不出来。小林AI 是会话级隔离，小龙虾是一个工作区，文件摆在一起能共用，两种做法的差别就在这里，一跑一个卡点。德彬转述的判词我记的是大意，不确定建新是不是照这个字面说的。他的前提也摆得明白，先说上了一个系统，后面那两句才有地方落。</p>
+<p>这条线往下落在三处。德彬要求 AI 资源更聚焦，周会和双周会重开，只同步进度和卡点，要解决的单点再约；四个委员会里 AI 委员会并进半月会，另外拉一份按专项归档的过程资料台账。会上有人问得直白，为什么要拉上我们，是打算让我们每个人汇报一遍吗。这句问得冲，冲得有理，一年里交上去的是十个项目各自的状态，没有人交过一条从需求走到结果的线。</p>
+<p>同一天，两个被点名的项目把范围重划了一遍。小红书从二月的四千篇讲起，五个套版做到九月交了，业务不满意，今天会上的定性是目标和路径一开始就错，品牌声量、线下获客这些真需求，是交到一半才回头对的。小玲生影的 MVP 压成一条线，需求提报到素材回流串种草视频，其余功能走服务化、组件化往后放。一个做了一年才发现起点错，一个开局就砍到一条线，算的是同一笔账。</p>
+<p>下午那场二十一分钟的会里，有人把目标说清楚了。目标是全链路提效，单点提效换不来链路提效，整条链路流转快了，组织的效率才动；路径可以从单点走起，但得有一个能跑通全链路的试点。他顺口讲了研发那边的现状，想自己做一个 IT 工具把流程跑完，工具做成了，流程可能还是原来的速度。今天报进度的那一串项目里，最接近这条线的只有两个，睡眠空间，还有要在双周会出案例的那条。</p>
+<p>往回看这一周，周一三个数被问出是拍的，周二问为什么做 AI 答不上来，周三说小红书做了一年四千篇跟没做区别不大，周四材料从组织提效退回任务提效，两千九的覆盖率拆成用过的人。今天新哥把这一周的收缩收进一句话里，有没有一个系统，有没有一段从需求跑到结果的东西。</p>
+<p>十场会，四小时四十四分，七百零五条消息，中间还夹着一场年会视频的剧本会，聊解忧杂货店和土拨鼠之日，赛马出三个脚本。下周排了三件事，12 月 30 日小红书标准版上线，双周会要跑通一个案例，12 月 31 日视觉专项立项。这三件事答的是同一个问题。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">一句话</div>
+    <article><p>十二点五十一，我在小分队群里发了一条要求，下午讨论前每人用一句话讲清自己产品线的进展，完成了什么，在做什么，下一步打算干什么，手上有什么效果。</p>
+<p>发的时候只是嫌会上会绕。一点四十二，我又给德彬补了一句，要不要先跟新哥确认周会这种形式是不是他想要的，他想听整个 AI 版块还是经营问答，我的资源一直只投在几个专项上，可能经营问答这几件事他压根看不到进展。</p>
+<p>傍晚传回来的评价是这一年 AI 看起来做了很多东西，实际上基本没产生价值。他撞到的卡点是，一个会话里说的东西，在另一个会话读不出来。德彬转述的话我不确定是不是原样，听着不新鲜，周一我们刚承认那三个数是拍的。</p>
+<p>一句话讲完一年，大概只能讲到这个程度。小红书那条，二月定四千篇，五个套版，九月交出去，业务不满意。今天会上的说法是目标和路径一开始就错，品牌声量、线下获客这些真需求，交到一半才回头去对。</p>
+<p>今天十场会，四小时四十四分。上午聊小玲生影的首页，小图还是大图争了十几分钟，最后落在带标签的小图卡片。中午一场聊一张图，导购说软装不好看、颜色偏橙；四点四十九，十二Ly 把另一位导购的反馈转进群，这个图的效果还是可以的，沙发颜色还是很相似。同一批图，两个人说的方向相反，中间隔了六个小时。要判断哪句话代表用户，我们手上只有两个样本。</p>
+<p>十场会里讲的是同一批项目，每场讲出来的版本都不一样。我自己大概也分了会话，周一改口径，周二改数字，周三说小红书没区别，周四把材料整体改小一号。今天下午二十一分钟那场，有人把话讲明白了，目标是全链路提效，单点提效换不来链路提效，只有流转快了，组织才动。研发那边想自己做一个 IT 工具把流程跑完，工具做成了，流程可能还是原来的速度。</p>
+<p>十七点二十三，我跟德彬说新哥回来了，你好了叫我。十七点三十三又补一句，好了不，今天尽量早点结束吧。十七点四十问洁敏几点走，她回六点半左右，如无意外，后面跟个流鼻血的表情，中途还去了一趟出纳那里，说十分钟回来。十八点四十三打卡下班，同一分钟把双周报点了提交。</p>
+<p>十九点三十九，林氏小龙虾 0.6.3 发布，加了图表分析渲染。一个小时后群里在聊 heven 藏起来的彩蛋，有人说是程序员的浪漫，heven 回，那总不能说点这里点这里吧，要提供一些不经意的情绪价值。我打了一句，你就不能偷偷说吗。卡罗紧跟着道歉，不好意思，群有点多人哈哈哈。</p>
+<p>小提十九点那条消息还挂在手机上，问今晚坐不坐洁敏的车，昨晚那趟也一起问。我看了一眼，没回。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 705 条（47 个会话）· AI 听记 10 条（284 分钟）· @我 4 条<br>由 Hermes 自动生成 · 2026-12-25 20:55 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
