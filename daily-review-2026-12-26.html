@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-26</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.26 周六</div>
+    <h1 class="title">每日复盘 · 2026-12-26</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>96</b><span>聊天消息</span></div><div class="stat"><b>16</b><span>会话</span></div><div class="stat"><b>0</b><span>场会议</span></div><div class="stat"><b>¥6533</b><span>AI 日耗</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">消耗那一栏</div>
+    <article><p><strong>周六没有会议，账照常出数。早上九点，模型平台机器人报的是 25 号的消耗，一天净算 6533.15 元，21.6 万次请求，24.24 亿 Token，本月累计 164974.32 元。全天 96 条消息散在 16 个会话里，一场会都没有。昨天那句「做了很多、基本没产生价值」，到今天像被拆成两栏，消耗那一栏天天有人出数，产出那一栏还空着。</strong></p>
+<p>早上八点零七，小林AI 的第一句就是周六无会，后面跟着的却是今天最急的事，12 月 30 日三项节点叠加。AI 视觉项目启动会排在 30 号，AI 使用培训也在 30 号，管理者推送评测按五天算同样落回 30 号。它给的处置是四个字，先排期拆峰。同一个 30 号，还是 Cris 定的整合资料截止日，31 号正式立项。</p>
+<p>九点零三，Cris 把立项待办发进专项群。他自己名下六项，系统界面框架微调、试用反馈、打通 AI 表、打通 PLM 和 NBO、打通 FMS、拍摄架构图。米酒那条写着画布、智能调度、修图、视觉工作台，末尾挂一句 12 月 22 日截止，可提前推进。22 号到今天过了四天，这条还写在今日待办里。YIYI 那边是买家秀优先，CAD 尺寸。</p>
+<p>这一周一直在往回收。周一九点五十四，玲零零把那三个数摊开问怎么权衡出来的，我回了四个字，拍的。周二问邓总为什么做 AI，答出来的全是下一步要做什么。周三晚上我把小红书那笔旧账摊在自己人面前，四千篇笔记，省掉两个实习生，做了一年跟没做区别不大。周四材料从组织提效退回任务提效，两千九的覆盖率拆成用过的人。周五的判词是一句问话，有没有一个系统，有没有一段从需求跑到结果的东西。今天没有会，这条线落成了清单和日期。收窄收到最后，30 号要交的是那一叠整合资料。</p>
+<p>下午两点五十四，晓霞在文鑫的报销单里 @我，请关注公司费用报销及时性，做好内部同频，避免超期报销。三点三十八，文鑫在另一张 23 号交的单子里补了五张截图，说明两笔钱为什么只能拿这些材料。Claude 续费 401.74 元，EasyChat 平台续的，账号后来被封，套餐有效期写到 2027 年 1 月 1 日，后台已经提示账号不可用、无法续费。Grokbot 160 元，到期没续，部分历史对话加载不出来，客户端里只剩会话列表和套餐状态。23 号上午为报销折腾了一个小时，他说等这事完了他要写一份部门报销攻略，坑几乎都踩了一遍。到今天下午，单子还在补材料。<strong>报销看的是后台使用记录，可账号会封，记录会没。钱花出去了，能证明这笔钱的凭证自己留不住。</strong></p>
+<p>两头的记账方式差得远。路由平台的日报能把 25 号的钱拆到供应商、渠道、部门、应用和人，林氏小龙虾 2315.96 元，小林生影 1569.92 元，AI 生图与视频混剪 1083.77 元，精确到分。产出那一头没有对应的平台在收数，写 PPT 的人手里只有体感和案例，审 PPT 的人也只能问一句，真有那么多吗。两边都没有说谎，账本一本有一本没有。</p>
+<p>下午一点四十一我转的一手信源里，Harrison Chase 归纳了 AI 队友的五条共同点，能读到整理过的上下文、一个人的经验能留给别人、能在同一处一起用、跑在沙箱里、会按日程或事件自己开始工作。小林AI 今早那条「30 日三项节点叠加」，靠的就是最后一条。它能自己到点开工，能看出撞车，拆不了会，也回答不了 31 号立项时那条线长什么样。</p>
+<p>下周三天，28 号排当周的会，30 号三场活动加整合资料，31 号立项。<strong>如果 31 号只立项目，不立一个产出怎么记的口径，明年这个时候还是这一句话，换个人再说一遍。</strong> 消耗的账已经有人每天在出，产出的账还没有人开始建。周六没有会，刚好空出这一天。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">先按未坐算</div>
+    <article><p>八点零七，小林AI 先到了。它说今天周六无会，然后把 12 月 30 日拎出来，三项节点叠在同一天，AI 视觉项目启动会、AI 使用培训、管理者推送评测按五天算，都落在 30 号，建议先排期拆峰。我看完去翻 Cris 九点零三发的立项待办，米酒那条后面挂着 12 月 22 日截止，四天前的事还写在今日待办里。</p>
+<p>小林AI 还列了两处昨晚记下来的问题，薯条在专项群里报的，群聊里忘记 @ 小龙虾时还会生成截图信息，多余；在线预览链接被加进中文就打不开。它给这两条的备注是，仅见问题记录，未见责任人及排期回执。昨晚十一点前后的事，今天早上八点已经写成了一行待办。</p>
+<p>周末的群安静，安静得能听见机器在干活。九点整，模型平台机器人照常报 25 号的消耗，净算 6533.15 元，比前一天少 8.65%，本月累计 16 万 5 千。这些数每天都来，几点几分，一分不差。</p>
+<p>上午在小分队发了三批，九点二十五 AI 日报，十一点三十八 AIHOT 日报，一点四十一一手信源的四条洞察。到晚上，群里没有人接话。周六的群大概就这样，发的人照发，看的人放假。</p>
+<p>中午十一点半，另一个群里 heven 说银企直连的源头可能是这两个，海外网站被投毒了，怕被传染渗透。过一会儿他又补一句，招行这个我觉得有可能是真的，无风不起浪。半夜十二点，闲置群里有人说下班在钢板斜坡上滑倒，浑身饭菜味，行政六点多回，先问有没有受伤，接着说今天去了解是不是供应商操作问题。周六的钉钉没停，只是说话的人换成了加班的人和碰上事的人。</p>
+<p>下午两点五十四，晓霞在文鑫的报销单里 @我，请关注公司费用报销及时性，做好内部同频，避免超期报销。三点三十八，文鑫在另一张单子上补了五张截图。Claude 续费 401.74 元，EasyChat 平台续的，账号后来被封，套餐有效期写到 2027 年 1 月 1 日，后台提示账号不可用、无法续费。Grokbot 160 元，到期没续，部分历史对话已经加载不出来，只剩会话列表。他写，以上截图为目前能够获取的账号实际使用记录。</p>
+<p>我盯着 2027 年 1 月 1 日看了会儿。套餐还剩六天，账号先没了，这笔钱现在靠五张截图证明它曾经用过。23 号那天上午我们为报销折腾了一个小时，他说等这事完了他要写一份部门报销攻略，坑他几乎都踩了一遍。攻略还没写，这张单子从 23 号拖到今天，还在补记录。</p>
+<p>下午一点四十一那条洞察里，Sholto Douglas 说 5.6 会出于生物安全考虑悄悄改训练数据，别人逐条检查样本才发现；Boris Cherny 说 Claude Code 通宵跑能拦住 30% 到 40% 的过去故障，到不了 90%。一个说模型会背着人改数据，一个说拿过去的错案反推检查。我把这两条一起转进群，群里照样没人回。</p>
+<p>凌晨一点三十七，钉钉A1用户群有个叫王公政的人问，会议纪要上传为什么那么慢，一共 11 个文件，同步 5 个小时才 3 个。早上八点五十五他又发一条，传那么长时间还没传完，网络也换了好几个。周六的凌晨，有人在等文件传完。</p>
+<p>十点零三分，洁敏车费的清单发出去，九趟，135 块。最后一行写着 12/24 晚上那趟一直没确认，先按未坐算，如果坐了补记，本期就是 10 趟 150。这周四晚上坐没坐她的车，到今天还悬着。</p>
+<p>一天 96 条消息，16 个会话，没有一场会，也没有一条一对一的聊天。话都留在群里和审批流里，谁也没在电话里说过一句。晚上我又看了一遍那句「以上截图为目前能够获取的账号实际使用记录」，能拿到的都在这了，拿不到的，就按未坐算。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 96 条（16 个会话）· AI 听记 0 条（周六）· 路由平台 12/25 日报<br>由 Hermes 自动生成 · 2026-12-26 20:35 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
