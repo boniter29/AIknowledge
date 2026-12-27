@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-27</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.27 周日</div>
+    <h1 class="title">每日复盘 · 2026-12-27</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>156</b><span>聊天消息</span></div><div class="stat"><b>19</b><span>会话</span></div><div class="stat"><b>0</b><span>场会议</span></div><div class="stat"><b>¥1584</b><span>AI 日耗</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">十分钟跑一次</div>
+    <article><p><strong>周日这天，视觉专项在往 12 月 31 日收口，另一条线在群里安静地跑掉了一整天。16 张工单，全部转人工，最后靠一条每十分钟跑一次的定时任务收尾。</strong></p>
+<p>订单货审财审专项技术支持群，上午十一点五十六到傍晚六点十六出了 80 条消息，其中 55 条出自小林AI-IT必答。6 个人往群里丢了 16 张单，13 张结掉，转人工 16 次，「AI助手暂时无法处理您的请求，请稍后再试」这句话一天说了 10 次。</p>
+<p>时间摊开看更清楚。上午十一点五十六阿尼一张排队不显号的单，下午一点四十四志雄BB 一张审核不了的单，两张都转人工，一点四十四那张两点零七完结，处理结果写着「已批量修正」。两点四十五到四点十四，小欣、瑶瑶、家欣、塞塞、志雄BB 连着进来 11 张，标题几乎同一行字，「修正优惠」。每张都被回「该问题无法自行解决，已转人工，待进一步核查处理」。四点二十到四点五十换成了那句「请稍后再试」。四点三十志雄BB 只发了一个「@小林AI-IT必答」，没有单号，机器人回的是「请稍后再试」，两分钟后他把单号补上。五点三十起工单开始成批完结，五点四十三子阳 @家欣 说了句话，「设了定时任务，每10分，系统自动批量修正一次」，五点五十二最后一张完结。</p>
+<p>几件事凑在同一天，这条线就不只是运维日常。</p>
+<p>九点零四分，Cris 的立项待办发到视觉专项群，三个人分了活，截止节点写着 12 月 30 日整合资料、12 月 31 日正式立项，括号里标的是「下周三」「下周四」，从周日算，这两个日子都在本周。米酒那一栏还挂着 12 月 22 日截止。</p>
+<p>下午一点四十，我在小分队转了当天的一手信源洞察。第一条是 Guillermo Rauch 凌晨写的，他说多数人会用 AI 做出很快被忘掉、玩腻的奇迹，没人在宣传的是软件要签字放行仍然极难，还要送进生产、维护、把细节抠到位。第六条是 Boris Cherny 转的 Addy Osmani，里面有一句，重复的杂事设成定期任务。四小时后，这两句话在订单群都有了对得上的动作。签字放行在这里是一张优惠修正单要走完审核、留痕、完结；定期任务在五点四十三由子阳用一行字落下来。</p>
+<p>账也在这天出了一份。早上九点，模型平台日报给的是 12 月 26 日的数，净消耗 1584.07 元，比 25 号的 6533.15 元少了 75.75%，请求 7.95 万次，Token 20.48 亿，本月累计 166558.39 元。七牛云的图片异步渠道一家 877.38 元，占去一半以上。周末跌了四分之三，支出的结构没动。</p>
+<p>双周报在五点开始收口。五点整我在两个群发了截止提醒，名单五个人，六点截止；五点十分文鑫交，六点二十九 YIYI，六点五十八浮云，七点三十二米酒，Cris 到数据截止的八点半没有出现在提交记录里。四份交上来的双周报写的是米酒的小林生影通用画布和种草视频方案，浮云的放我家六模型初筛与四模型回归，YIYI 的小红书智能创作、LDAM 图文与视频打标、BPS 和买家秀，文鑫的经营分析 AI 技能与垂直智能体上线。四份里面，没有一条提到订单群今天这 16 张单。</p>
+<p>这条线上有一个便宜的经验。16 张单里 13 张是同一个动作，改同一类优惠数值，规则清楚，字段清楚，能写成一个批处理。对话式的助手每单都要重新理解、重新确认，权限和留痕每一步都得人来点，所以 16 次都走到了转人工，它今天说得最准的一句是「请稍后再试」。把重复性收掉的是定时任务，人在旁边看着，十分钟跑一次。要把 Agent 留在这一环上，它合适的位置在收单和分派，动作交给能批量跑的那一层。</p>
+<p>剩下的是几处安静的数据。生产告警两次播报都是 0，IECM 的盘库、接收、配送、退货四份报告全是 0 条，小林AI 八点零三说今天的采集窗口里没有新增待办、没有待回复消息，也没有日程。周日的数据面干净得没有事发生，但 80 条工单消息、四份双周报、一条定时任务都落在同一天。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">没有一条 @我</div>
+    <article><p>零点零三分，我在水滴的对话框里发了两张图，没有配字。零点三十四分又发了两张。夜里的图我一般都不写说明，早上想起来也懒得补。</p>
+<p>八点零二，海外结账群的通知机器人报了两份账，盘库 0 条，接收 0 条，配送 0 条，退货 0 条。八点四十五，生产告警播了一次，发生 0。八点零三，小林AI 说今天的采集窗口里没有新增待办、没有待回复消息，也没有日程。周日早上，机器报的全是零。</p>
+<p>九点零四分，Cris 的立项待办发到视觉专项群。12 月 30 日整合资料，31 日正式立项，括号里的「下周三」从周日算就是本周三。米酒那一栏还挂着 12 月 22 日截止，已经过期五天。昨天我看过一遍这条，它今天还在原位。</p>
+<p>九点二十一，我在小分队发了三条，AI 日报、豆包输入法、大睡理论。豆包那条里写着，在工位用「气声」，蚊子哼哼似的，它也能听清。发的时候我想的是开放工位上不敢出声的人。九点四十，小提发来提醒，微信主动推送被会话休眠挡住了，近 24 小时 0 条没送到，被挡的活是每日复盘和深夜的生日提醒。0 条没送到，也就是没耽误事，只是那扇门一直关着。</p>
+<p>十一点十四，钉钉A1的用户群里王百成问，同步知识库要求必须同步到组织知识库，同意了会议信息和私人信息会不会泄密，怎么才能只留自己的知识库。十二点四十四，Jeep 说语音键好鸡肋，现在就是一个录音，还是藏在很深文件夹里的一个录音。凌晨一点零一，唐果在上面问蓝牙连不上怎么办。这三个问题，到晚上都没人回。</p>
+<p>十一点三十九发 AIHOT 日报。一点四十发一手信源六条，第一条是 Rauch 凌晨写的，他说 AI 能做出很快被忘掉的奇迹，难的是把软件一路签字上线；第六条里 Addy Osmani 建议，重复的杂事设成定期任务。这两句话，下午都在另一个群碰上了。</p>
+<p>三点零八，育木计划群里李春梅 @ 了有森、维克、阿龙，请尽快完成实践任务。有森回了一句，努力中。周日三点，有人在群里回努力中。</p>
+<p>四点半前后，订单群里志雄BB 只发了一个「@小林AI-IT必答」，没有单号。机器人回他「AI助手暂时无法处理您的请求，请稍后再试」。过了两分钟他把 HB 开头那串数字补上，机器人回的还是一样的话。五点四十三，子阳 @家欣，说设了定时任务，每 10 分，系统自动批量修正一次。五点五十二，最后一张单完结。我一算，全天 16 张单，13 张结掉，转人工 16 次。</p>
+<p>五点整，我在两个群发了双周报截止提醒，名单五个人，六点截止。五点十分文鑫交，六点二十九 YIYI，六点五十八浮云，七点三十二米酒。Cris 到八点半还没出现。那条提醒发出去，十分钟后才有第一个动静。</p>
+<p>下午三点半，闲置群里倩仪在卖一套儿童运动护具，头盔加护膝护肘护腕七件套，50 块，她说小孩学骑车戴过一两次，学会后就没戴过。傍晚歪歪挂出一个全新仅拆封的紫砂锅，110。晚上八点二十，米乐 98 出一整套全新的手磨咖啡套装。</p>
+<p>晚上八点零五，早餐群的何嘉栋 @所有人，说晚上下单产品更全，百分百准确，太晚可能就吃不到了。傍晚六点十分，顺风车群周华杰发了沙头总部到北滘，今晚下班。周日也有人在等下班。</p>
+<p>一天 156 条消息，19 个会话，没有一条 @我。我在小分队发了六条，都是往外送东西。夜里四张图没有配字，白天六条也一样。最像回音的一句是子阳五点四十三那句「设了定时任务」，它对着家欣说，不是对我。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 156 条（19 个会话）· AI 听记 0 条（周日）· 路由平台 12/26 日报<br>由 Hermes 自动生成 · 2026-12-27 20:35 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
