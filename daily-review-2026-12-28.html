@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-28</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.28 周一</div>
+    <h1 class="title">每日复盘 · 2026-12-28</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>921</b><span>聊天消息</span></div><div class="stat"><b>53</b><span>会话</span></div><div class="stat"><b>11</b><span>场会议</span></div><div class="stat"><b>4h25</b><span>会议时长</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">算谁的</div>
+    <article><p><strong>今天十一场会、九百二十一条消息，绕来绕去都在问同一件事，AI 做出来的东西算谁的、放在哪、什么时候算完。</strong></p>
+<p>早上九点三十三，Cris 在视觉专项群里问我「你的每日待办是什么东西」，说他自己也在 Codex 里配了一份，过了一个周末，忘了今天早上要给 YIYI 和米酒输出填需求清单的表，那份每日待办帮他做出来了。他的原话是「解决了我启动困难的问题」，后面又补一句「虽然它不一定做得对」。这套东西上周被健新说过形态没想清楚，今天上午他跟健新聊完，下午一点五十九开始和我复盘。他把分歧归到形态上，说健新要的是能展示信息、分类、对话的工作台，钉钉只是一个入口。我下午跟他说，他看到的是一个单点，没有看到闭环，而他要的是全局的路径。</p>
+<p>七场会撞在同一天。AI 视觉立项那场六十二分钟，七个人，把小林生影定成中台能力，嵌进各业务系统调用，不做成孤立的入口，拍摄摆场一期只做半自动排单，需求清单 82 行工时到晚上还是 0 行有数，研发测试明天中午前补粗估，立项日期 Cris 写 12 月 31 日，会里提到的是 1 月。AI 软装那场五十六分钟，定了 all-in 新架构，两周内搭基座做灰度，评测落到批量测试和一致性校验，有实景和无实景分开处理。AI 生图 3.0 那场四十七分钟，方向改成更懂导购，软装和户型优先，1 到 2 月分批，压在 315 前上线。</p>
+<p>傍晚六点二十五，玲零零来问上周那个待办，AI 项目按项目归档有没有在整，给个链接看看。三分钟后她又补一句，「怎么还是一个都没新增啊，有现成的知识库文件夹那些，可以直接怼链接进来」。我回「没有，一件一件来」，接着说「好多活都 AI 自己干了都干不完」，还提了健新要的 AI 项目大全看板也还没搞。七点十一分，我给五个人分别发了私聊，写明各自要核的子项和截止时间，群里补了同样的公告。其实早上十点四十五我已经@所有人发过归档要求，还写了一句明天是本月最后一个工作日。从发通知到确认零新增，中间隔了七个半小时，这七个半小时里我在开十一场会。</p>
+<p>这几件事拆开是三件，合起来是一层。管理层推送被指没法闭环，因为一件事在系统里没有状态，推了很多天，线下回了，线上还挂着。归档被指一个都没新增，因为一个项目在知识库里没有归处。温德彬上午把 1377 条还在流程中的需求按产品线和跟进人分给五个人，要大家领回去认，看哪些应关未关、应取消未取消，问的也是每一条有没有状态、有没有人负责。AI 把产出速度提上来以后，人手上这些记状态的动作成了唯一跟不上的一环。我今天做的全部事情都在补这一环，把 1377 条拆成总表加五份单表，逐个私聊催归档，审米酒的 2160 元活动经费（附件合计 2204.41，多出 44.41），看乐歌结项单里 5 月的分母口径，在 Orca 的 Items 里拍掉十来张卡。</p>
+<p>下午四点二十九，审计监察也找过来，问公司今年烧了多少 token、是哪些账户烧的，担心有人烧公司的钱办自己的事。健新的回复很干脆，先给头部使用费用最高的十个人名单，再让他去调研用户，最后一句是「私活，我们很难判断吧」。他上午在管理层推送那场会说的也是同一件事，会议源头不规范、信息质量低，事后做的洞察就是伪命题。两处指向同一个结论，谁在用什么、用在哪、算谁的，这三笔账先记清楚，洞察才有地方站。他同意做 Demo 小范围试验，条件是把规划闭环、把痛点说清楚。</p>
+<p>还有几笔账压在元旦前。高新申报那批材料，玲零零上午十一点二十五交过来，她自己管它叫「一份吹牛逼的作业，可以 AI 输出的」。我看了 RD2606 的初稿，里面只有 3 份 RD，正文写的是家居 BOM、柜位门板碰撞和语义图谱，跟小龙虾、小林 AI 办公助手上对不上，负责人立项写郭心语、结题写陆浩星，金额、专利号和 12 月 31 日的验收状态都得先核准。我把这件事转给文鑫，没有承诺 1 月 8 日交首稿。明天下班前五个人要交归档，后天中午 82 行工时要有数，31 号要立这个项。</p>
+<p>十二月剩下的三天，排着的是工时、立项、归档和一份对不上的申报稿。产能这一头已经不缺了，缺的是有人把这些账记平。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">水滴分身</div>
+    <article><p>下午三点四十四，玲零零回我一句「好的，水滴分身」。一分钟前我刚把 1228 版经营规划发给她，AI 相关的页面按最新口径理好，第 19 页的不足与改进只填了 AI 这一行，让她先合稿。再往前不到一个钟头，两点五十一，我在跟 Cris 说，我们现在的形态是自行车当中的一个部件。同一天里，我一边把自己说成零件，一边被人叫成分身。</p>
+<p>早上十点整，我在厕所里回 Cris，稍等一下。他说我也在路上，不着急。九点三十三分他问我每日待办是什么东西，说自己也在 Codex 里装了一份，过了一个周末，忘了今天早上要给 YIYI 和米酒输出那张填需求的表，早上的每日待办替他做出来了。他说解决了我启动困难的问题，又说它不一定做得对。一点五十七他给这套东西打分，这个员工真不错，给他加鸡腿。</p>
+<p>九点多，小玲来问 BI 能不能延期。三个系统的合同 3 月 31 日到期，后面对 BI 要做升级，数据库接口还没给，老板说留一两个月不够，想延到明年 8 月或者上半年。她说 2 月基本都在放假，人手也延到年后入职，只剩十来天上班，「现在年关这个节骨眼，时间节点很是尴尬」。我说我跟他们商量一下，她回了两朵送花花。</p>
+<p>下午跟 Cris 把上午那场会复盘了快一个钟头。健新要的是闭环，钉钉对他只是一个入口，他脑子里那个工作台，Cris 说就是 Orca 那种，信息展示、分类、对话都装在里面。我下午想明白一句，我们想的和他看到的最大的差距，是他看到一个单点，没看到闭环。还有一句我下午只对 Cris 说了，我们想的路线是先自行车，再汽车，再飞机，可这条线我们从来没画出来给他看过，他也就看不到。Cris 回得实在，领导想法会变，而且大概率不记得说过。</p>
+<p>玲零零这一天找了我三次。十点零六问白皮书调整的部分什么时候出，十一点二十五把高新申报那批材料发过来，说林氏小龙虾和小林 AI 要报高新技术研发项目，样例给了，下周五要一版。她自己管这叫「一份吹牛逼的作业，可以 AI 输出的」。二十来分钟后我回她，RD2606 的初稿只有 3 份 RD，正文写家居 BOM、柜位门板碰撞和语义图谱，跟小龙虾对不上，负责人立项写郭心语、结题写陆浩星，先把文鑫拉进来对。下午六点二十五她又来，这次是归档，三分钟后跟一句「怎么还是一个都没新增啊」。我回「没有，一件一件来」，接着没忍住，「留点活路，好多活都 AI 自己干了都干不完」。</p>
+<p>那句话打出去的时候，屏幕上还开着今天的账。五个人的归档，82 行空着的工时表，12 月 31 日和 1 月打架的立项日期，乐歌结项单里 5 月那个分母要跟米酒核，Orca 的 Items 里还有十来张卡等我拍板。七点整我回玲零零「我再人工盯一下」，两分钟后问洁敏今天几点走。她说快了哈，大概还有十分钟。七点十一分，我一个一个发私聊，把各自要核的子项列清楚。晚上米酒看了我发的图，回一句「第二天有问题，我改一下重新提」，还甩了个小丑表情。我说我的数字员工这么强。</p>
+<p>十九点二十一分，洁敏说好了哈。十九点二十五分我打卡下班，白天十五度，早晚温差快十度。</p>
+<p>今晚让我缓一口气的，就是那句分身。它和下午那辆自行车上的部件，都落在我身上，中间隔了不到一个钟头。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 921 条（53 个会话，本人发出 213 条）· AI 听记 11 场（4 小时 25 分）· 团队当日总结<br>由 Hermes 自动生成 · 2026-12-28 20:45 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
