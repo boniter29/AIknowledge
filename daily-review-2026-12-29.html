@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-29</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.29 周二</div>
+    <h1 class="title">每日复盘 · 2026-12-29</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>959</b><span>聊天消息</span></div><div class="stat"><b>64</b><span>会话</span></div><div class="stat"><b>10</b><span>场会议</span></div><div class="stat"><b>3h11</b><span>会议时长</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">打透那一段</div>
+    <article><p><strong>今天十场会、九百五十九条消息，几乎所有评审都在把范围往小里收，从整条流程收到一个品，从一个平台收到一页案例。产出那一端已经被 AI 提速，卡住的是从做出来到跑得通之间那段路。</strong></p>
+<p>早上那场看数的会，一个「80 元到 0.5 元」的数字被翻来覆去问了几遍，什么意思，怎么问出来，人站在什么场景里问，最后落到一句，讲不明白就不要写。视觉链路那场梳理会上，有人直接说一开始就串起来是串不起来的，能串的地方在 PLM；另一场两分钟的短会补了一句，自己人之间都没对齐就不要去骚扰用户，局部都没打通，不要贪那么大。晚上七点半，德彬在群里问系统里的等待，线上订单进来要等客审、等财审、等一串环节，千问的办法是数字员工，我们的办法是什么。三个层级，问的是同一件事，方案到底在哪一段真的跑通了。</p>
+<p>上午九点二十，德彬提了一个方向转换。视觉业务侧大部分 agent 已经有成品，与其重写，不如把代码收回来，核心逻辑不动，集成进基础底座，前提是业务方愿意共同维护，工作量比从 0 到 1 少三分之二。我回的是优先复用，按他的判断来；十点又在视觉专项群里补了三项要核的信息，首批哪些能收，本地跑还是本地模型，业务接口人是谁。另一段两人对谈里，这套做法被叫成「AI 以业务融合」，业务越来越会 coding，部署和流程化是他们的短板，是我们擅长的，所以业务先做，我们收回，业务可以提 PR，运维我们负责。那句「两个人的」说法，比任何路线图都清楚。</p>
+<p>视觉这条线的形状没变，单点工具加中台工具还是终局，变的是节奏。十一点那场三十六分钟的会定了一个品，睡眠品类的软床，从前端立项串到图片视频和数据反馈；会上也算了一笔账，关联上下游的工具部署到 IT，单点工具留在业务手里用就行。中台规划那场会把小林生影的用量摊开，从费用看大头在空间摄影部、品牌营销和直播内容，这三个部门具体拿它做什么，会上没人能说清。同一天文鑫在睡眠协同群交了软床货盘监控看板 v3.0 和本周异动预警简报，两份真数 HTML 成品加两个 skill 调试包。规划在讲链路，交付出来的是两份看板，中间那段距离今天没被摆上桌。</p>
+<p>下午到晚上，围绕一份汇报材料，组织提效被拆成三段，个人提效，重塑工作方式，能力沉淀。会上有人给了个定义，组织提效一定依靠重新分工，把个人效率加总是不够的。也有人追问效率提升的去处，效率提了 20%，人比去年少了 10%，多出来的效率被投进 AI 的新业务探索。晚上我改 PPT 第 18 页，第一件事是删掉「AI 赋能投入人力占比」和「除约 13% 折算人力投入」那句话，改成用岗位分工的变化来讲，健新当晚正好发来一张「岗位分工 变化」的图。投入占比算的是 AI 省了多少人，分工变化讲的是谁和谁怎么配合。</p>
+<p>机制这边，AI 标杆项目要有一个地方汇总进度，项目经理填，人把关，谁想问就 @ AI，每个项目不管立没立项，至少两周开一次会。会上盘了一遍，视觉开月会，睡眠双周偶尔三周，素材库的双周会没人参加过。会后我拉项目清单，玲零零发来工作台，里面漏了「门店摆场数字化」，另有四项预立项日期写成 12 月 1 日。白皮书那个问数案例，健新傍晚把我和车老师叫过去，说没讲透；同一天的看数会上他反对「随便问」，主张像导航一样给预设路径。结论是案例缩到一页，用乘客、造车、司机三个角色重写，车方明一两天内出初稿。定下的还有「直营场景实跑」，具体报表、牵头人、验证时间都还空着。</p>
+<p>还有一条小信号，我记在了本子上。一段五分钟的闲聊里，一个人说一个 bot 就能干完所有事，另一个人问为什么要拆。他说自己怀疑日报周报有没有必要，只把数字员工当执行复杂任务的东西，不会让它给自己出日报周报；同一天另一个人的日报周报全是 Codex 跑的。工具越能干，这个动作还要不要做，就越需要重新回答一次。明天十点有一场全链路串联与产品形态的会，下午五点半一场面试，12 月只剩两天，预立项的变更今明两天要找玲零零说明。今天收回来的东西，明天都得落到纸面。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">各打一大半板</div>
+    <article><p>下午四点零四分，Given 回我一句，「你部门成员都有你做保护伞」，过了一分钟又补，「属实是你独自面对健新的高压了」。我回了一个快哭的表情。今天到这会儿，这两行字比任何一句点评都管用。</p>
+<p>早上那场看数的会，一个「80 元到 0.5 元」的数字被问了几遍，什么意思，怎么问出来，人站在哪个场景里问，最后落到一句，讲不明白就不要写。下午两点十六分，我跟嫣嫣说「今天早上又被喷了」，她讲老程调去广东区域的事，我回「看到欣慰了一下下」，接着承认「还在难受」。这句话我平时不说，说出口的时候，通常已经好了一半。</p>
+<p>下午三点十七分，Given 把 Q12 的组织调研报告发过来，问哪些问题真实存在。四点多我们聊起来，她说从数据上看你们部门已经排名前列。到四点十九分，我把那句在心里放了很久的话说出口，「我已经把事情做到 70 分了，他批评我们为什么没做到 80，做到 80 了，他批评为什么没做到 90」。Given 回得很实在，说从 70 做到 80 已经是很大的进步，更多时候是他每个阶段的要求不一样，目标永远对不齐，就像销售今天说这个月一百万，月底说要做一百五十万。她还说，「主要千万不要认为全是自己的错，至少也是各打一大半板」。</p>
+<p>我做不到她那么快翻篇。我说我经常被怼了之后难受很久，甚至找个地方哭一场，她说她第二天就没事了。我问她会不会也这样，她说「没事我也一样，说啥都被怼」。两个人在钉钉上互相递纸巾。</p>
+<p>傍晚六点二十，健新把我和车老师叫过去，讲白皮书里那个问数案例。回来 Given 问我聊了什么，我说产品没有想透问题就做了一大堆不同方向的东西，没讲清楚 AI 问数到底改变了什么问数形态。这些字我一边打一边知道他说得对。说得对和难受，可以同时成立。</p>
+<p>晚上有一段两分四十八秒的录音，是我自己录的。我讲「我真的有一点委屈，其实很委屈」，讲我把这件事做得更聚焦、更透彻、更结果导向，拿回来的还是批评。到最后我提了一句刚才的冥想，说「我看见了我自己的委屈」。录完存进听记，没有发给任何人。</p>
+<p>七点十六分，YIYI 在群里问 Codex 升级 Pro 能不能报销。我回了三句，「提！用了就提」「不要内耗」「驳回了再说」。发完自己愣了一下。两个小时前我还在录音里说自己委屈，这会儿我在跟别人说不要内耗。Given 讲的那把伞，我今天撑开了一次。</p>
+<p>七点四十三分，我问洁敏几点走，她说快了，核对一下需求文档，五分钟。七点五十四分她回「哈哈哈那拿完再走」。八点零三，考勤机打卡下班。今天白天十九度，早上出门是八度。</p>
+<p>到家以后我想的还是那句各打一大半板。这个我学得慢，先记着。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 959 条（64 个会话，本人发出 242 条）· AI 听记 15 段（工作会议 10 场 3 小时 11 分，另含私人对谈与个人记录）· 团队当日总结<br>由 Hermes 自动生成 · 2026-12-29 20:40 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
