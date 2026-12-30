@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-30</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.30 周三</div>
+    <h1 class="title">每日复盘 · 2026-12-30</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>881</b><span>聊天消息</span></div><div class="stat"><b>65</b><span>会话</span></div><div class="stat"><b>8</b><span>场工作会议</span></div><div class="stat"><b>2h31</b><span>会议时长</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">五个月压到两个品</div>
+    <article><p><strong>五个月投入的 AI 视觉，今天定在一件事上，先挑一长一短两个品，从需求一路跑到数据回流，量每个环节的工时和质量。同一个下午，数据、架构、权限、招聘四个场合各自往回缩了一格，说的是同一句话，哪些活不接。</strong></p>
+<p>上午那场六十二分钟的全链路会，开头就把前几天的问题摆出来了。需求范围清单只是一张工具清单，做这个工具、做那个工具，没有落到业务的里程碑上，也没讲成闭环。有人接着讲现状，PLM 只对接了拍摄这一个节点，前面的策划需求、后面的图片视频生成、备份、交付，全在共享盘和钉钉群里。轮到我，我要的是每个流程能串起来，种草视频的工具已经在环节里，前置需求用 AI 表格接住，工具略改一改，表格能直接放进去。会上排的次序是先有流程，再有规则和沉淀物，第三才是工具，然后选一个品跑完整条链，看工时怎么花、视觉质量什么样。颗粒度到操作级，卡点列出来交给业务排优先级，再谈用工具、用流程、用系统还是用 AI 去解。</p>
+<p>这条路已经走了五个月。下午两段对谈把来处说清楚了，进他们部门是先调研，再梳理全链路，定九十天计划，落地时对方没怎么让我们参与，我们自己也在克制，没敢大投。一直想进去替他们做点事，对方抵触，复盘到最后才明白，他自己就想做这件事，还想把产中所有 AI 的活全承包，只是从来没直接说过。健新在对面补了一句，组织如果不是那样设计的，中台就先删掉，别为了技术而技术。今天和健新的结论偏保守，不硬收工具，不建通用中台，跟着业务的节奏走，明确需要的时候再给工具。我一个人录了六分十二秒，开头一句是开完今早的会议之后感觉有点疑惑，内心有点不安，五个月的人力一直控制在一个人左右。</p>
+<p>同一个下午，架构那边也在做同一方向的减法。三十一分钟的会上，小林 AI 作为大中台的定位没人反对，但要求它敏捷、接多场景；放我家给自己的定位是场景化快速生图的基座，要的是速度和智能，明天要谈的正是要不要用小林 AI 的架构。倾向已经清楚，Agent 优先用小林 AI 架构，业务侧主导产品形态，技术侧评估实现，不重复建设，能嵌进 PLM 或复用现有能力就不新做。数据服务的边界也收在一条线内，灯塔看板确定不用，后台表不代迁、不做指标加工，只给原始数据权限和现有报表逻辑代码当参考。小龙虾权限同理，业务能改前端，改完不发布还是原来的版本，能动手的只留两个负责人。</p>
+<p>规则这件事今天露出了另一面。费控群里一张一万四千九百九十六元的报销单，费用项目里明明配了需要走请示，单子照样提交进了审批，龙虾查完给的解释是，这个配置只是费用项目的属性，报销单提交时不做这项校验。规则写在配置里，从没落在流程上。而视觉那场会排的次序正好倒过来，先有流程，再有规则，第三才是工具。工具在，规则也在，流程没跑通，两件事隔着一张表、一张单子互相照了一次面。</p>
+<p>人这边，今天面试两场。下午那场七十四分五十四秒，候选人在跨境电商做了五年产品，把小灵 AI 从 RAG 做到 Agent SDK，也讲评测体系，问到 AI Native 的组织转型。晚上一封二十六分钟的电话，把早上另一位候选人送走，HR 的评估是软性和产品能力都可以，AI 这一块比前面的人差一截。我在电话里跟他说，一时半会也招不到合适的人，又给他讲了读一手信源和官方文档的方法。费用那头也进了流程，浮云一张八百一十八块三毛二，米酒一张二百六十八块九毛二，晚上九点四十七到期，YIYI 还没提。Cris 晚上在费用群推 Kimi K3.2 Flash 接入，说实拍混剪要看视频画面，月调用五到十万次，世威问的是能不能用 deepseek v4.1 flash 替代。文鑫下午那场《玩转林氏小龙虾》培训放出一小时二十四分的录屏和一小时三十三分的听记，Cris 提议把听记丢回群里，让小龙虾自己读一遍再出评价。工具从能不能用，走到了谁批钱、谁维护、权限开到哪。</p>
+<p>明天上午九点 Cris 下来找我听那两段听记，下午三点买家秀运营的数据反馈会，四点半三圆约的回流同频，十二月只剩一天。这五个月第一次能被检验的东西很具体，两个品跑完，工时和质量两个数摆出来。摆不出来，一个人也能把流程讲得很好听。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">你是不是有点难过</div>
+    <article><p>下午六点五十六，俊杰在电话那头问我，「你是不是觉得有点难过？」</p>
+<p>三分钟前我把结果告诉他，这次面试挂了。HR 的评估是软性能力和产品能力都没问题，AI 这一块比前面几位候选人差了一截。我说前几次你来，那个水平肯定是可以的，这次标准确实高了很多，就差那么一点点，很可惜。他停了一下，说没关系，有这个机会已经很好了，起码可以验证一下自己的能力。我又跟他讲了几句方法，学 AI 最好的路子是读一手信源，读官方的文档，有些文档值得读好几遍，OpenAI 讲自进化、讲做梦、讲评测，都写得很抽象，得自己看。他应着。挂电话之前我加了一句，反正我一时半会也招不到合适的人，后面那个「哈」是我打的，看着有点假。</p>
+<p>早上那段六分十二秒的录音是我自己录的。开头一句是，开完今早的会议之后，关于 AI 视觉这个板块，我现在感觉有点疑惑，或者感觉内心有点不安。从七月算起，这个板块投了五个月，人力一直控制在一个人左右。上午那场一个多小时的全链路会上，有人开口就说，前几天那份需求范围清单只是一张工具清单，没有落到业务的里程碑上。另一个人把现状讲得很白，PLM 只接了拍摄这一个节点，前面的策划需求、后面的图片视频生成、备份、交付，全在共享盘和钉钉群里。轮到我说，我讲我要的是每个流程能串起来，种草视频的工具已经在环节里，前置需求用 AI 表格接住，工具稍微改一改，表格能直接放进去。</p>
+<p>下午跟健新聊的两段，把这条路的来处也摆出来了。进了他们部门，先调研，再梳理全链路，定了九十天计划，落地的时候人家没怎么让我们参与，我们自己也克制，没敢大投。一直想着进去帮他们把 AI 做起来，对方抵触，复盘到最后才明白，他自己就想做这件事，还想把产中所有 AI 的活全承包，只是从来没有直接说。健新在对面讲，组织如果不是那样设计的，中台就先删掉，别为了技术而技术。我们最后都往回收，不硬收工具，不建通用中台，跟着业务的节奏走，需要的时候给工具。</p>
+<p>这一天我给别人指了三次路。给俊杰指了读一手文档的路，给 Cris 指了听一遍听记的路，晚上跟嫣嫣聊天，还给她看了我的助理怎么写月报，自己发现有月报这件事，写好几版，发给我看用哪一版。她那边刚用虾助理写完，说 claude 还在挣扎，没被封。洁敏看见我说这套首席数字员工费 token，回了一句「你的首席还真是首席」，后面跟了个笑哭的表情。</p>
+<p>七点零三分，Cris 在钉钉上问，水滴，关于视觉项目，有些事情我还想找你咨询一下。她说自己问了 AI，总觉得没想得很明白。我在面试，回得慢，她催了两句「你怎么一直已读呢」，后来自己算时间，怕一聊开就到八点了，还是明天早上吧，还要回去吃饭。明天早上九点，她下来找我。七点零七，我把下午那段二十三分钟的听记发给她，说或者你有空把这个听一遍吧。她回好呀，明天早上再看一下，看能不能解答她的疑惑。</p>
+<p>五点多她还问过我一件事，明天跨年想订个蛋糕，问我上次生日的蛋糕是什么牌子。我说我忘记了，等会微信发你。到现在没发。</p>
+<p>明天上午九点 Cris 要来，下午三点买家秀的会，四点半三圆约的回流同频。十二月的最后一天。蛋糕的牌子我还得想，五个月那件事我也还得想。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 881 条（65 个会话，本人发出 186 条）· AI 听记 15 段（工作会议 8 场 2 小时 31 分，另含两场面试与个人记录）· 团队当日总结<br>由 Hermes 自动生成 · 2026-12-30 20:47 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
