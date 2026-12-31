@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2026-12-31</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2026.12.31 周四</div>
+    <h1 class="title">每日复盘 · 2026-12-31</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>1277</b><span>聊天消息</span></div><div class="stat"><b>58</b><span>会话</span></div><div class="stat"><b>151</b><span>本人发出</span></div><div class="stat"><b>0</b><span>AI 听记</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">有报销单就最好</div>
+    <article><p><strong>2026 年最后一个工作日，交出去的四件事都挂了人名和日期。这一天最值钱的一次对比在经费群，同一件事，下午五点五十九分问龙虾只拿到一份排查思路，六点十七分补上群记录和一年的明细图片，它把范围缩到五百四十元整。模型没换，它手里多了东西。</strong></p>
+<p>下午五点五十九分我在信数中心的经费群里把规则说清楚，每个部门每月按 1 号在职人数算，每人每月一百二十元，年度总账上有五百四十元的空缺，让龙虾直接排查，查不出来给个思路。它手里没有总账和花名册，只能从数字的特征入手，五百四十不是一百二十的整数倍，余的六十正好是半个人，于是给了五步做法，按部门乘月份逐格比对，优先查不是一百二十倍数的格子，人员、月份、金额、录入四类口径逐项核。六点零二分我问它能不能自己查钉钉历史记录，它说查不到，这个群只看到三条消息，工作区也是空的，还列了它能做的三步。六点十七分我把群聊记录同步进去，一年的一月到十二月明细表、九月套水果清单、Q4 那张表都在手上了，它换了个答法，先把月度预算逐月复核，全部对得上，只有二月是特殊标准，七十元加一百二十元；接着指向数据经营治理部九月的套水果，十八人乘三十元正好是五百四十，十月的表里供应链那笔三百六十当月就回收了，这一笔只回收了二百四十一，剩下的五百四十在表里看不到有没有冲减。它自己划了边界，看不到费控系统、HR 花名册，也查不到实际提交的报销单。我在群里回了一句，有报销单就最好，龙虾只能推测。珍珠说我这就去核对这几笔，太阳说把报销单都下载下来丢给它，宁好问的是把报销单和这张表的总额差异一比是不是就够。</p>
+<p>两次回答之间，它多的是群记录和那一年的明细表，模型没动，能力也没动。接入什么由我们自己定，升级什么由别人定，这一条比任何一次模型升级的汇报都更该记着。</p>
+<p>傍晚同一小时还有一场关于记忆的讨论。六点十四分我在小龙虾专项群里贴了张图，说没有长期记忆。德彬回，长期记忆是给个人助手用的，这个只有跨会话记忆，而且只支持几千个字，群聊也有，当时的设计是同一个任务第二、三次能学经验快速执行。文鑫的说法倒过来，他觉得最好的记忆管理方式就是不做管理，让它自己沉淀，因为记忆是预判未来任务要用到的上下文，而他发现 AI 比他整理和预测得好，之前手动整理过一段时间就放了。我最后留了一句，工作场景也还是有必要有长期记忆的，节后回来讨论。这两句其实不冲突，一个说的是个人助手的沉淀，一个要的是能被引用、能被追责的留痕。今天龙虾查得准，靠的是群里传了一年的那一堆图片，不靠记性。所以我们说的那个工作场景的长期记忆，大概要落成可检索的底账，光靠沉淀不够。</p>
+<p>剩下的活都在往同一种形状里收，把没结的事挂到具体的人和具体的钟点上。六点零七分那一分钟，我给五个人各发一条私聊，月例会逐页文字版初稿开了可编辑权限，按页拆开认领，YIYI 是第 4 页买家秀、小红书、LDAM 和第 1、6、7 页 BPS，米酒是第 4 页画布、视频、白底图和第 1、6、7 页海外 IECM、B2B OA，Cris 是第 4 页含拍摄摆场和第 1、5、7 页视觉状态、管理层 AI 秘书、视觉协同，文鑫是第 1、3、5、7 页经营问答、小龙虾培训、小林 AI、研发测试、睡眠产经与竞品打标、权限分层，浮云是第 1、2、3、5、7 页放我家、睡眠产设、经营题库，统一一月四日下午六点前校完。两条跟着补的口子，文鑫的十二月上下文目录停在十二月十一日，我让他别一篇篇补日档，直接甩一份本月汇总；YIYI 那边只轻确认十二月一到三、五、八、十九有没有漏，不用补日档。上午十一点半，培训收成一条机制，文鑫那场效果不错，有用户当场学会了新的协作方式，于是每月一期，结构沿用、案例可换，十一点三十七分培训日历 2027 Q1 滚动版建好，三场历史加九场建议占位、五个主题板块，一月的课一月八日前敲定，之后每月二十日滚动维护，浮云补首场 AI 评测的日期。年度大事那头，首席数字员工一天递了三次卡，早上是 Given 发了空模板，点我优化 1024 那条；中午是私有文档把 1024 和 AI 创意大赛分开撰稿、配了六张图；傍晚更新成四件候选，AI 创意大赛、小林 AI 与小龙虾双入口平台、小林生影、林氏放我家门店促单，十三张配图，一月五日上午定稿，六点五十我把草稿发给了 Given。</p>
+<p>小事也值得记一笔。六点零四分，Carol 在信数总舵群里贴了张图，说她发现小林 AI 有元旦的彩蛋。德彬给这个动效打一百分，黄康说点击还能放烟花，薯条让人去移动端看，回来说被惊艳到了。轩然问自己为什么没有，AI 偏心，转头自己给了解释，说他电脑上的 AI 被优化到没有动效了，效率优先、不准卡，接着又讲这找回了当年在 QQ 空间加 flash 的感觉。Carol 问能不能录屏发朋友圈，跟着说了一句，我感觉弥补了我们这几年都不做年度盘点推送的遗憾，过一会儿又补了五个字，这波情绪价值到位了。公司级的年末仪式感，这几年都缺席，今年从产品里自己长出来了。它有个前提，客户端没把动效关掉。</p>
+<p>年底的欠账摊在待办里不好看。YIYI 名下红标超期的十几条，进度写着答辩稿已与轩然复核、调整稿和验证口径待确认，本地测试已通过、等真实模型和业务样本复测，4PL 截货十二件、回传十五件的差异核过了，还缺一个对接人。Cris 下午四点半还做了拆书会第 8 章的现场分享，两点那场 AI 视觉板块专项共识开在 406。</p>
+<p>假三天。一月四日下午六点校完初稿，一月五日上午报那四件，一月八日前把一月的课定下来。今天最实的一句话留在经费群里，有报销单就最好，龙虾只能推测。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">效率优先的人看不到烟花</div>
+    <article><p>早上的事没什么好写的，八点四十五分我把年末最后一张协同待办发出去，五个人名下挂着十几条红标，光是 YIYI 那一栏就占满了半屏。九点二十六分，我在群里说那场培训效果不错，有用户当场学会了新的协作方式，以后每月一期，结构沿用，案例可以换着来。十一点三十七分，培训日历 2027 Q1 滚动版建好，三场历史场次加九场建议占位，还有五个主题板块，一月的课一月八日前敲定，之后每月二十日滚一遍。</p>
+<p>十二点五十五分我挨个给五个人发私聊，一个人对应他那几场。给米酒那条问他和二月十七日那门零基础第一课怎么排，我把三月十七日改成了视频和图片案例快闪。YIYI 那场定在三月三日，小红书双场景和素材打标案例快闪。文鑫名下四条，从一月二十日小龙虾使用主线排到三月二十四日协同主线。Cris 的一月二十七日也改成视频和图片案例快闪。浮云那张表缺一个首场 AI 评测的具体日期。话说得都客气，做的是同一件事，把别人的名字写进日历格子里，写错了他自己会改。</p>
+<p>一点三十九分，茶局群先热闹起来。尹英说先总讲钱太多了，想花点，问大家觉得怎么样，冯宗涵说第一次听到这种需求，易竞先接过去张罗，今天是不是要庆祝下 2026 最后一杯奶茶，链接一甩，七个人拼单。易竞先说一句你有点过分，不要你了，我跟着补了半句你有点过分诶。蓝田刚睡醒，说自己在高明山卡拉。一点四十四分易竞先报了个时间，两点十五。两点零三分 Cris 催着快下单，两点零五分易竞先下了单，十四分芋泥波波没了，他换成黑糖波波，说够甜，给点甜你。三点零七分说有点的来拿。</p>
+<p>话题从奶茶拐到老婆。小铜先开口，说已经过了感动的年纪，人老要低头，身体健康指标告警，又讲本质是老婆看到周围人都有，自己也想要。Cris 接回来，说平时对老婆的关心和表达的爱意不够，节日对比别人之后就需要点行动来补。YIYI 想起原来公司的项目经理，三八妇女节被老婆打电话要花，回一句老夫老妻买什么花。小铜最后补了一句，我只是猜测，我不知道他们过得怎样，希望他们幸福。一点四十七分我凑上去问，铜总教教我，怎么才能像你一样又健康又理性。他回岁数到了自然就会，过了九分钟又专程补了个词给我，上工治未病。</p>
+<p>三点三十三分，小铜转来一篇 Elad Gil 的文章，讲 2027 年 AI 再翻十倍。我说这个观点我之前写过一篇公众号，没说十倍，我说的是加速度只会越来越快。两个人后来争起 AGI，他说 AGI 还很远，能用好 AI 已经很厉害了，我说实验室已经 AGI 了，看你怎么理解，按老黄的说法今年初就 AGI 了，Dario 在二十三、二十四年就预测节点是二十六年底。我说头部的很多 AI 人才找不到工作，清北顶刊的博士去做量化，他说核物理理论是公开的，离造出原子弹还差十万八千里。我说文章里讲以后会分三波人，我应该是中间那一波，他说别想太多，只能顺势而为。最后是我收的尾，你可以保留你的理解。</p>
+<p>六点零四分，Carol 在总舵群里贴了一张图，说她发现小林 AI 有元旦的彩蛋。德彬说这个动效给一百分。黄康说点击还能放烟花。薯条问德彬为什么我没有这么好看的动效，轩然让她去移动端，说被惊艳到了。过了一分钟轩然自己问，为什么我没有这么炫的动效，AI 偏心了，随后自己给了答案，他的电脑被他的 AI 优化到没有动效了，效率优先，不准卡。十二分，他又说这找回了当年在 QQ 空间加 flash 的感觉。Carol 问能不能录屏发朋友圈，接着写了一句，我感觉弥补了我们这几年都不做年度盘点推送的遗憾。德彬说我已经截图发完了。六点二十九分 Carol 补了五个字，这波情绪价值到位了。文鑫发了张图，说太 hang 了。六点零七分我发了一张截图，六点零八分我丢了一段录屏，六点零九分又发到总舵群。</p>
+<p>六点十四分，我在另一个群贴了张图，说没有长期记忆欸。德彬解释长期记忆是给个人助手的，群聊这边只有跨会话记忆，只支持几千个字，当初的想法是同一个任务第二三次能学经验快速执行。文鑫不主张做管理，他觉得最好的记忆管理方式就是不做管理，让它自己沉淀，还说自己手动整理过一段时间，后来放了，因为记忆是预判未来任务用到的上下文，而他发现 AI 比他整理和预测得好。我说工作场景也还是有必要有长期记忆的，节后回来讨论一下。</p>
+<p>中午冯宗涵那句话是玩笑，说晚上去找铜哥看烟花。晚上六点，屏幕上真的点了火，总舵群里十几个人轮流说好看，只有一个人看不见，他早先把自己的动效关了。我关电脑前又把那段录屏点开看了一遍，火从屏幕上烧上来，没有声音。元旦三天，一月四日下午六点前把月例会初稿校完，一月五日上午报年度大事那四件。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 1277 条（58 个会话，本人发出 151 条）· AI 听记 0 段（全天无会议录音）· 团队当日总结<br>由 Hermes 自动生成 · 2026-12-31 20:31 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
