@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2027-01-01</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2027.01.01 周五（元旦）</div>
+    <h1 class="title">每日复盘 · 2027-01-01</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>128</b><span>聊天消息</span></div><div class="stat"><b>20</b><span>会话</span></div><div class="stat"><b>8</b><span>本人发出</span></div><div class="stat"><b>0</b><span>AI 听记</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">漏的是没人走过的那条路径</div>
+    <article><p><strong>2027 年第一天，全天没有一场会，只有一个 @，其余消息大多来自自家系统。它们几乎是同一个形状，规则都写在元数据里，漏的是没人走过的那条路径。年初一暴露出来的东西，通常比年终总结诚实。</strong></p>
+<p>下午六点，费控群里秀洁问 FYBX-261231-083977 为什么没选往来单位也能提交。小龙虾答得很快，报销单的 billpayerid 在实体字段里没有设必录，表单和继承链上也没有针对这个字段的必填规则，只有往来类型有默认值。秀洁回一句，元数据是有设置往来单位必录的。十八点零八分小龙虾改口，说不能确认是改过费用承担公司后保存导致，更直接的原因是这张单本身没把往来单位设为必填。十八点十三分再问第三次，答案又换了一次，判断基本成立，单据在已提交状态改了费用承担公司，平台按组织隔离联动清空了往来单位，之后只点了保存再审核，这条路径没有启用必录校验，后面跟着字段标识和操作级校验开关的位置。同一个问题问了三次，多出来的是提问里带上的证据。</p>
+<p>一天里别的系统也在同一个位置上掉件。4PL 接口报错，货审做不下去，原因是 THD123976 归属区域解绑的分单策略里没有维护本月提货点配额。退款单匹配不到订单专员，处理结果写的是分单规则未配置店铺订单专员。dws 群里有人问，at-me 订阅连了十二小时为什么变成 degraded，钉仔答的是群机器人机制，群里不 @ 机器人，钉钉就不推消息。A1 群里 Kevin 数了一下，三个人在三百多篇听记里被互相混淆，这三个人以前都认得出来，他自己怀疑是识别多了反而串了。四条消息来自四个不相关的系统，脱落的地方是同一处，某个枚举值、某个月的提货点配额，没有人补。</p>
+<p>系统在假期里没停。早上八点零四分小林 AI 说今日无会议，唯一逾期待办是重点项目材料定期归档。八点三十一和八点三十五，首席数字员工递了两张 L1 拍板卡，一张要定年会 AI 视频梗概的复评时间和牵头人，拟一月四日，理由是那天全天暂空、一月五日已经有两场会；一张要确认新人工作重心从视觉方向转到研发流程研究和两款 AI 评测。还有一项部门定位，它并到了陈超那张暂缓等待的卡上，这次没有再催。九点四十，微信会话休眠提醒我自己，推送被挡住了，近二十四小时零条没送到，受影响的是洁敏车晚间打卡、每日复盘、亲友生日提醒。十六点，周报提醒发了两个群，五个人的名字点齐。</p>
+<p>十一点四十一分推 AIHOT 日报，头条是 xAI 以 beta 形式发了 Grok 5。下午一点四十五分推一条一手信源洞察，Harrison Chase 转 Arcade.dev 那篇文章，观点是企业至少要把组织模型、工具和执行步骤的 harness 和模型供应商分开，Claude Code、Codex 这类东西适合刚起步的时候和个人提效，agent 进了核心业务和面向客户的产品，执行流程要握在自己手里、还要能支持多个模型。这条和今天群里那些消息搁在一起挺有意思。我们讨论把 harness 拿回自己手上，前提是看得清自己系统里那些开关在哪，下午三点证明连费控那条保存路径上的必录校验都还没捋清。方向不用怀疑，顺序得排清楚。</p>
+<p>2026 的账还剩几笔。九点零七分考勤异常提醒，十二月还有二十四条异常，其中迟到早退超一小时一次。九点三十六分 AI 听记助手推了十二月月报，全公司生成 AI 听记四千七百四十四篇，时长二十四万分钟，文字约六千万字，文件二百六十九 G。一个月六千万字的记录底下，十点零五分信数中心待办清单 @ 我，要我补进度和计划完成时间两个字段，三条待办挂在陆浩星和车方明名下，计划日期写着十月三十一日、十一月六日。十六点零四分十二月电子考勤条生成，要在一月四日十八点前签收，逾期自动签。十六点四十七分我提交了一张补卡申请，补十二月三十日晚上二十一点十分，理由写的是下班忘记打卡了，也可能是打卡没打上，和洁敏和奈一一起走的，指纹刷了两次，八点五十和十一点二十一。</p>
+<p>元旦三天，到期项全堆在一月四日。考勤条、月例会初稿、年度大事四件、新人方向、年会视频梗概。今年第一天最像真话的一句在费控群，判断基本成立。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">也可能是打卡没打上</div>
+    <article><p>元旦没设闹钟，八点多手机自己震了。八点三十一和八点三十五，首席数字员工递两张待拍板卡，一张要定年会视频梗概的复评时间，说一月四日全天暂空、一月五日已经有两场会，另一张要把新人从视觉方向挪去研发流程研究和两款 AI 评测。八点五十七又来一条晨间早报。早饭还没吃，事情已经排到了一月四号。</p>
+<p>八点十三到八点二十四，AI听记助手把昨天七八场听记的摘要一起推过来。元旦的第一个小时，我在读昨天的会。年会视频剧本那场，结论是 AI 产品植入太硬，原参考故事的起承转合丢了。还有一场在讨论跨年去哪露营，另一场在说部门定位，讲到如果没有上级的清晰指令，单方面去梳理会被当成搅局。我现在才看，看完也记不住哪句是谁讲的。</p>
+<p>九点零七分，考勤异常提醒说十二月还有二十四条异常，其中迟到早退超一小时一次。我盯着那一行想了一会儿，记不起是哪一天。九点四十，一条消息说微信会话休眠，近二十四小时零条没送到，受影响的是洁敏车晚间打卡、每日复盘、亲友生日前夕提醒。后面还有一句，回一句话就能打开窗口。我读了两遍，没回。</p>
+<p>十点零五分，信数中心待办清单 @ 了我，要我补两列，进度和计划完成时间。三条待办挂在陆浩星和车方明名下，计划日期写着十月三十一日、十一月六日，都早就过去了。今天只有这一个 @。</p>
+<p>十一点四十一分我推了 AIHOT 日报，一点四十五分又推了一条一手信源。轮到自己生产内容的时候，动作比回一句「在」快得多。今天上班的人也不少，订单那个技术支持群从早上八点五十跑到晚上七点，小林AI-IT必答一条接一条完结，小灰隔一会儿发一句，再试试。顺风车群里 YIYI 挂了一条车找人，今天十八点十五从沙头总部到魁奇路，元旦这天他在公司。</p>
+<p>下午四点，我把周报提醒发了两个群，五个人的名字点齐。文案里我写今天阴天、十六度左右，适合窝着把这一周收个尾。写完自己笑了一下，这一年我最熟练的事情就是替别人安排收尾。四点零四分，十二月电子考勤条生成，要在一月四日十八点前签收。四点四十七分我提交了一张补卡申请，补的是十二月三十日晚上二十一点十分，指纹刷了两次，八点五十和十一点二十一。理由那一栏我写，下班忘记打卡了，也可能是打卡没打上，和洁敏和奈一一起走的。</p>
+<p>「也可能是」这三个字，写的时候没想，现在看有点好笑。人和系统都会漏，谁的漏都补不上，只能把两种可能并排写进去。</p>
+<p>下午六点，费控群里秀洁在追一张单，为什么往来单位没选也能提交。小龙虾先说元数据没设必录，秀洁说有设，它改成不能确认，秀洁再问一次，它第三次才给出那条路径，单据在已提交状态改了费用承担公司，平台按组织隔离清空了往来单位，后面只点保存再审核，这条路径没开校验。问了三次，落到的是一个开关的位置。</p>
+<p>一天里最完整的一点是那条受影响。打卡、复盘、生日提醒，三条被挡住的消息都不急，也都不是我等着看的。公司里那些系统还在找人，找的同一批人，我回一句「在」就都通了。今天没回。</p>
+<p>一月四日要签考勤条，要交月例会初稿，要把年会视频的复评时间定下来，要把新人的方向说清。元旦还剩两天。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 128 条（20 个会话，本人发出 8 条）· AI 听记 0 段（元旦全天无会议录音）· 团队当日总结<br>由 Hermes 自动生成 · 2027-01-01 20:30 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
