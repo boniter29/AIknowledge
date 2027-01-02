@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 2027-01-02</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--biz:#5b7cfa;--diary:#f472b6;--bg:#0d1017;--card:#151a24;--line:#232b3a;--txt:#dfe4ee;--dim:#8b95a8}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+.top{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.date{color:var(--dim);font-size:13px;letter-spacing:.06em}
+.title{font-size:26px;line-height:1.35;margin-top:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:20px;color:#fff;font-weight:700}
+.stat span{font-size:11px;color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:9}
+.tab{flex:1;text-align:center;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--dim);font-size:14px;font-family:inherit;cursor:pointer}
+.tab.on{color:#fff;font-weight:600}
+.tab.on[data-t="biz"]{background:rgba(91,124,250,.16);border-color:rgba(91,124,250,.55);color:#a9bcff}
+.tab.on[data-t="diary"]{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.5);color:#f9a8d4}
+.panel{display:none}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.biz .eyebrow{color:#8ea3ff}
+.diary .eyebrow{color:#f9a8d4}
+.headline{font-size:21px;font-weight:700;line-height:1.45;margin-bottom:20px}
+.biz .headline{color:#e6ecff}
+.diary .headline{color:#fde6f1}
+article p{font-size:16px;margin-bottom:16px;color:#d7dde9}
+.biz article p:first-of-type{border-left:3px solid var(--biz);padding-left:14px;color:#eef2ff}
+.diary article p:first-of-type{font-size:17px;color:#f6e5ee}
+.diary article p:last-of-type{color:#f9a8d4}
+strong{color:#fff;font-weight:600}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:#5d6678;font-size:12px;line-height:1.7}
+@media(max-width:420px){.stats{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="date">2027.01.02 周六（元旦假期）</div>
+    <h1 class="title">每日复盘 · 2027-01-02</h1>
+  </div>
+  <div class="stats"><div class="stat"><b>102</b><span>聊天消息</span></div><div class="stat"><b>15</b><span>会话</span></div><div class="stat"><b>6</b><span>本人发出</span></div><div class="stat"><b>0</b><span>AI 听记</span></div></div>
+  <div class="tabs">
+    <button class="tab on" data-t="biz" onclick="sw('biz')">📊 商业复盘</button>
+    <button class="tab" data-t="diary" onclick="sw('diary')">📝 日记</button>
+  </div>
+  <section id="p-biz" class="panel biz on">
+    <div class="eyebrow">BUSINESS REVIEW</div>
+    <div class="headline">界面上关掉的那个开关</div>
+    <article><p><strong>元旦第二天，全天没有会。几条消息散在六个群里，恰好和白天推的日报撞在同一处，界面上那个开关写着一种状态，系统里跑的是另一种。</strong></p>
+<p>费控群今天追问的是时间。昨天秀洁追一张报销单为什么往来单位没选也能提交，问了三次，落到一个开关的位置。今天她问王培尧的签约主体取哪个值，又问 CLBX-2611-000111 上为什么写着佛山市林氏木业有限公司。小龙虾答得很快，签约主体取自人员档案的业务单元，单据上由插件在申请人变动或新建时带入。第二问更具体，这张单是二〇二六年十一月三日王培尧本人建的自建单，公司名是开单当时带出的历史值；他的人员档案在二〇二七年一月一日十三点整批量更新，同一分钟改了一百四十四个用户，换成了浙江林氏优采，单据没有跟。昨天问规则，今天问时间，两条追问都落在同一件事上，写进去的值和此刻的档案对不上。</p>
+<p>钉钉开源群今天问的是类型。伦嵩说云端数字员工已经能开通，connect 一直连不上本地 Agent。钉仔答，connect 只接受 local_agent，创建时选了 qwenwork 会被直接拒绝，原理是钉钉侧负责员工身份、消息通道和配置，主程序负责思考和干活。群里另一个做 IP 项目的同行贴了做法，搭一个智能体架构工程师，按项目配智能体团队，用项目看板协作。灰度申请交了很久没有回音，文档没写开通时长，权限还分两套，数字员工看灰度加员工管理，机器人看开发者加应用权限。一个功能开没开通、能不能连、谁有权限，三件事各自挂在不同的地方。</p>
+<p>这套分法我今天撞了一遍。九点四十，会话休眠守卫说近二十四小时有四条消息没送到，受影响的是每日 AI 日报、生日倒数日、亲友生日提醒，最近一次是今早九点。窗口关了，本地那套照跑，消息出不去。十点零三分，两条车费清单从钉钉这条通道补出来，一份十二月十九到二十五，一份十二月二十六到一月一，后一条八趟一百二十块，末尾还带了一句更正，说上一条标题写错了版本。同一份内容，一条通道休眠，另一条通。钉仔那句话拆开就是今天的样子，通道归平台，程序在本地，任何一头掉线，人这头就少一条记录。</p>
+<p>日报里的两条新闻，在外头把这一面又演了一遍。头条是用户实测发现 Codex Desktop 把 analytics 关掉之后仍上传原始 Git diff，同版另一条是 Anthropic 承认长期向一家反欺诈服务商共享聊天标题、网页地址和位置，工程负责人公开致歉。同一天，自家费用日报按部门分，一千零八十八块二挂在（空）这一栏，占净消耗七成三，林氏放我家一个应用八百七十四块一，渠道是七牛云图片异步。一月一日净消耗一千四百九十三块六，请求十万三千五百六十二次，十三亿七千四百万 token，较前一日降了六成五，本月累计就是这一天的数。钱花出去能归到应用，归不到部门。开关在，填的人不在。</p>
+<p>到期的日子写得比计划清楚。十二月考勤异常从昨天的二十四条变成二十三条，电子考勤条要一月四日十八点前签收。小林 AI 早上的清单写着周六无会议，唯一逾期待办重点项目材料定期归档已拖三天，订单货审财审群还有三十六条未读没取到，需要核实。一月四日，考勤条、月例会初稿、年会视频复评时间、新人的方向，四件事排在同一个周一。</p></article>
+  </section>
+  <section id="p-diary" class="panel diary">
+    <div class="eyebrow">PERSONAL NOTE</div>
+    <div class="headline">回一句在</div>
+    <article><p>今天八点零三分，小林 AI 的早报说周六没有会，唯一逾期待办是重点项目材料定期归档，已经拖了三天。后一句写着订单货审财审群三十六条未读没有获取到，需要核实。它把自己的盲区报了出来，这一句我最爱看。</p>
+<p>九点零六分，十二月考勤还有二十三条异常。昨天这条写的是二十四条。中间少了一条，昨天下午四点多我提交过一张补卡申请，补十二月三十日晚上二十一点十分，理由写着下班忘记打卡了，也可能是没打上。九点四十，休眠守卫又来，近二十四小时四条没送到，最近一次是今早九点，受影响的是每日 AI 日报、生日倒数日、亲友生日提醒。最后一句还是那句，回 Hermes 说句话就能重新打开窗口。昨天看见没回，今天也没回。</p>
+<p>十点零三分，两条车费清单从钉钉那条通道补了出去。一份十二月十九到二十五，一份十二月二十六到一月一。第二份八趟，一百二十块，跨了一个新年，末尾我加了一句更正，说上一条标题写错了版本。账单在周六上午补出来，算的是过去七天。我盯着那条更正看了一会儿，系统也会把版本写错，改得倒挺快。窗口那边没有更正，它只是关着。</p>
+<p>十一点三十七，日报推了出去，头条是用户实测发现 Codex Desktop 把 analytics 关掉后还在上传原始 Git diff。下午一点三十七又推一条，Simon Willison 的年度回顾，他说二〇二六年是循环中调用工具的一年，模型从能稳定驱动编程工具，走到给个目标和一堆工具就能一直做下去，最近的前沿模型能从很模糊的描述里自己补出目标。文里提到有些团队已经在试不读 AI 写的代码。我从早上八点到晚上，做的正是这个循环，取数、写、推到群里，中间没人读，包括我。</p>
+<p>快十二点的时候米酒在群里发了两张图，问为啥都喜欢给主角起名叫阿哲。我隔了一个小时回了个笑哭。这是今天在小分队里说的全部。</p>
+<p>下午到晚上七点半，dws 开源群一直在聊数字员工。伦嵩问云端版本能开通为什么连不到本地 Agent，钉仔答得很干净，钉钉侧管员工身份、消息通道和配置，主程序管思考和干活。群里有人说要的就是把数字员工做成和普通员工一模一样。胡寅萃贴了她的项目做法，一个智能体架构工程师先学官方文章，再按项目配团队，用看板协作。灰度申请交了很久没有回音。我看着群里这几个词，身份、通道、主程序，和我早上遇到的是一套东西。</p>
+<p>傍晚秀洁在费控群问王培尧的签约主体怎么取值，又问二〇二六年十一月三日那张单为什么写着佛山市林氏木业有限公司。小龙虾查完说，那名字是开单当时从人员档案带出的历史值，档案在一月一日十三点批量更新过，单据不回刷。我突然想到我的车费清单，也是七天前的事，谁也没动它。档案往前走，单据留在原处，两边再没遇上。</p>
+<p>晚上六点五十三分，订单专项群里挂了一张工单，供应商 V001671 一批代发备货要释放数量一，系统里已占用是零，释放失败。七点半，A1 用户群有人问质保期怎么查，另一个在问双向同传时耳机音量小到差点听不见。会一场没有，工单和提问都没停。</p>
+<p>一天过完。元旦假期到一月三日，还剩明天一天。一月四日要签考勤条，要交月例会初稿，年会视频的复评时间还空着。窗口还关着，积压的几条还在等我回一句在。</p></article>
+  </section>
+  <footer>数据来源：钉钉聊天记录 102 条（15 个会话，本人发出 6 条）· AI 听记 0 段（元旦假期周六，无会议录音）· 团队当日总结<br>由 Hermes 自动生成 · 2027-01-02 20:30 CST</footer>
+</div>
+<script>
+function sw(t){
+  document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
